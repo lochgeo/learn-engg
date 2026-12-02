@@ -36,7 +36,7 @@ This single relation explains why ultraviolet photons can break chemical bonds w
 
 ## 2. The regions in order
 
-The table gives typical ranges and uses. Neighbouring regions overlap at their borders, and different sources quote slightly different cut-offs.
+The table lists the regions from longest to shortest wavelength, with typical ranges and uses. Neighbouring regions overlap at their borders, and different sources quote slightly different cut-offs.
 
 | Region | Typical wavelength | Typical frequency | Produced by | Detected by | Typical uses |
 | --- | --- | --- | --- | --- | --- |
@@ -62,7 +62,7 @@ The practical dividing line that matters most in biology is **ionising versus no
 
 ## 4. Frequency, wavelength and medium
 
-When a wave enters a transparent medium, its frequency stays the same because the source continues to oscillate at that rate. Its speed becomes $v=c/n$ and its wavelength becomes
+So far the relations have been for vacuum. When a wave enters a transparent medium, its frequency stays the same because the source continues to oscillate at that rate. Its speed becomes $v=c/n$ and its wavelength becomes
 
 $$
 \lambda_{\text{medium}}=\frac{\lambda_0}{n}.

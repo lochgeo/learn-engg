@@ -18,7 +18,7 @@ The first is Faraday’s law; the second is the Ampère–Maxwell law with the c
 
 ## 2. Deriving the wave equation
 
-Take a plane wave travelling along $x$, with the electric field along $y$ and the magnetic field along $z$:
+To see how the coupling produces a wave, take a plane wave travelling along $x$, with the electric field along $y$ and the magnetic field along $z$:
 
 $$
 \vec E=E_y(x,t)\,\hat j,
@@ -104,9 +104,9 @@ The small numerical value of $B_0$ does **not** mean the magnetic field is unimp
 
 ## 5. Inside a material medium
 
-In a linear, isotropic, non-conducting medium, replace $\varepsilon_0$ and $\mu_0$ by $\varepsilon=\varepsilon_r\varepsilon_0$ and $\mu=\mu_r\mu_0$. The wave speed becomes $v=1/\sqrt{\mu\varepsilon}=c/\sqrt{\mu_r\varepsilon_r}=c/n$, where the refractive index is $n=\sqrt{\mu_r\varepsilon_r}$. For most transparent materials $\mu_r\approx1$, so $n\approx\sqrt{\varepsilon_r}$. The frequency is set by the source and does not change on entering the medium; the wavelength shortens as $\lambda_{\text{medium}}=\lambda_0/n$.
+So far the waves have travelled in vacuum. In a linear, isotropic, non-conducting medium, replace $\varepsilon_0$ and $\mu_0$ by $\varepsilon=\varepsilon_r\varepsilon_0$ and $\mu=\mu_r\mu_0$. The wave speed becomes $v=1/\sqrt{\mu\varepsilon}=c/\sqrt{\mu_r\varepsilon_r}=c/n$, where the refractive index is $n=\sqrt{\mu_r\varepsilon_r}$. For most transparent materials $\mu_r\approx1$, so $n\approx\sqrt{\varepsilon_r}$. The frequency is set by the source and does not change on entering the medium; the wavelength shortens as $\lambda_{\text{medium}}=\lambda_0/n$.
 
-This simple picture fails when the medium absorbs strongly, when $\varepsilon_r$ varies appreciably with frequency (dispersion), or when the material is a conductor. In those cases the refractive index must be treated as frequency-dependent and, for absorption, complex. The vacuum result remains the reference.
+This simple picture fails when the medium absorbs strongly, when $\varepsilon_r$ varies appreciably with frequency (dispersion), or when the material is a conductor. In those cases the refractive index becomes frequency-dependent, and complex when the material absorbs. The vacuum result remains the reference.
 
 ## 6. Worked example: an FM radio wave
 

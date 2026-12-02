@@ -1,6 +1,6 @@
 ## Your study plan for today
 
-Electromagnetic waves reward a small amount of careful bookkeeping. The chapter has four ideas, and each one adds a layer to the next. A focused pass takes about **25 minutes** if the concept lessons are already read:
+Electromagnetic waves reward a small amount of careful bookkeeping. The chapter has four ideas, and each one adds a layer to the next. Work through the plan below in order; each step prepares the next. A focused pass takes about **25 minutes** if the concept lessons are already read:
 
 | Step | What to do | Minutes |
 | --- | --- | --- |

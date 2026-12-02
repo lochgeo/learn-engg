@@ -1,6 +1,6 @@
 ## A circuit that seems to break Ampère’s law
 
-Take a wire carrying a steady current and charge a parallel-plate capacitor. Choose a circular loop around the wire and stretch any surface across that loop. If the surface is a flat disc cutting the wire, the current passes through it. Curve the surface instead so that it passes through the gap between the capacitor plates, and no charge crosses it at all. Ampère’s law in its original form,
+Take a wire carrying a steady current that charges a parallel-plate capacitor. Choose a circular loop around the wire and stretch any surface across that loop. If the surface is a flat disc cutting the wire, the current passes through it. Curve the surface instead so that it passes through the gap between the capacitor plates, and no charge crosses it at all. Ampère’s law in its original form,
 
 $$
 \oint \vec B\cdot d\vec l=\mu_0 I_{\text{enclosed}},
@@ -8,7 +8,7 @@ $$
 
 then gives two different magnetic fields for the same loop. Something is missing — not in the experiment, but in the equation.
 
-Maxwell’s repair is the idea in this lesson. The gap is not electrically empty of influence: while the capacitor charges, the electric field between its plates grows, and a changing electric field must be counted alongside a conduction current.
+Maxwell’s repair is the idea in this lesson. The gap is not electrically inert: while the capacitor charges, the electric field between its plates grows, and that changing field must be counted alongside a conduction current.
 
 ## 1. Electric flux through a surface
 
@@ -22,7 +22,7 @@ The vector $d\vec A$ points normally to the surface, so the flux measures how mu
 
 ## 2. Defining displacement current
 
-Maxwell defined the **displacement current** as $I_d=\varepsilon_0\,d\Phi_E/dt$, and the corresponding displacement current density as $\vec J_d=\varepsilon_0\,\partial \vec E/\partial t$. The derivative is a rate of change, so a steady field gives zero displacement current even if the field is large. The name is historical: $I_d$ is not a flow of electric charge. It is a changing electric field entered into the current side of Ampère’s law.
+Maxwell defined the **displacement current** as $I_d=\varepsilon_0\,d\Phi_E/dt$. The corresponding displacement current density is $\vec J_d=\varepsilon_0\,\partial \vec E/\partial t$. The derivative is a rate of change, so a steady field gives zero displacement current even if the field is large. The name is historical: $I_d$ is not a flow of electric charge. It is a changing electric field entered into the current side of Ampère’s law.
 
 For the charging capacitor, let the plates have area $A$ and carry charge $q$. Ignoring edge effects, the field between them is $E=\sigma/\varepsilon_0=q/(\varepsilon_0 A)$. The flux through a surface spanning the gap is $\Phi_E=EA=q/\varepsilon_0$. Therefore
 
@@ -38,7 +38,7 @@ The corrected law is $\oint \vec B\cdot d\vec l=\mu_0\left(I_c+\varepsilon_0\,d\
 
 This also restores continuity of charge. For a closed surface, whatever conduction current leaves must be balanced by the rate of change of enclosed charge, and the displacement-current term supplies exactly the missing bookkeeping.
 
-A useful application is the magnetic field inside the gap of a circular capacitor. Take a loop of radius $r$ centred on the axis, with $r$ smaller than the plate radius. By symmetry the field is tangential and constant in magnitude:
+A useful application of the corrected law is the magnetic field inside the gap of a circular capacitor. Take a loop of radius $r$ centred on the axis, with $r$ smaller than the plate radius. By symmetry the field is tangential and constant in magnitude:
 
 $$
 B(2\pi r)=\mu_0\varepsilon_0\left(\pi r^2\frac{dE}{dt}\right),

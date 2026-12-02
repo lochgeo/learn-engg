@@ -21,7 +21,7 @@ That equality is a useful check. An answer that gives all the energy to the elec
 
 ## 2. Intensity
 
-The energy in a slab of area $A$ and thickness $c\,\Delta t$ crosses that area in time $\Delta t$. The intensity is the average power per unit area, $I=c\,\langle u\rangle$. For a sinusoidal wave, $E=E_0\cos(kx-\omega t)$ and the average of $\cos^2$ over a full cycle is $\tfrac12$. Thus
+Consider a slab of area $A$ and thickness $c\,\Delta t$. The energy it contains crosses that area in time $\Delta t$. The intensity is the average power per unit area, $I=c\,\langle u\rangle$. For a sinusoidal wave, $E=E_0\cos(kx-\omega t)$ and the average of $\cos^2$ over a full cycle is $\tfrac12$. Thus
 
 $$
 \langle u\rangle=\tfrac12\varepsilon_0E_0^2,
@@ -47,7 +47,7 @@ The Poynting vector is not restricted to plane waves. For any arrangement of fie
 
 ## 4. Momentum and radiation pressure
 
-A wave that carries energy $U$ also carries momentum $p=U/c$ if it is a collimated beam in vacuum. The momentum density is $u/c$. When the wave strikes a surface, the change in momentum produces a force.
+Energy is not all the wave carries. A wave that carries energy $U$ also carries momentum $p=U/c$ if it is a collimated beam in vacuum. The momentum density is $u/c$. When the wave strikes a surface, the change in momentum produces a force.
 
 - **Perfect absorber:** the incident momentum is absorbed, so the pressure is $P_{\text{abs}}=I/c$.
 - **Perfect reflector at normal incidence:** the momentum reverses, so the change is twice as large: $P_{\text{refl}}=2I/c$.

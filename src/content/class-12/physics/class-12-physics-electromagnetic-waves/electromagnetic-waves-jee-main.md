@@ -1,6 +1,6 @@
 ## JEE Main timed practice: how to use this set
 
-This is a **50-minute, no-notes** paper on electromagnetic waves. Use the full chapter only after you have read the four concept lessons and the practice module. A sensible split is 15 minutes for Section A, 15 for Section B, 12 for Section C and 8 for Section D, leaving a few minutes to check units.
+This is a **50-minute, no-notes** paper on electromagnetic waves. Attempt it only after you have read the four concept lessons and the practice module. A sensible split is 15 minutes for Section A, 15 for Section B, 12 for Section C and 8 for Section D, leaving a few minutes to check units.
 
 Mark a question for review after 90 seconds. The paper tests recognition as much as calculation: several questions can be answered in one line if you know the relation, and several are designed to catch a factor of two or a phase error.
 
