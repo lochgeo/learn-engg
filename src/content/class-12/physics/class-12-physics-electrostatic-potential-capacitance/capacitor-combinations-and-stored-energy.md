@@ -44,7 +44,7 @@ In parallel, the shared quantity is **voltage**; charges add. In series, the sha
 
 ## 3. Energy stored in a capacitor
 
-Charge a capacitor by transferring small amounts $dq$ from one plate to the other. When the capacitor already holds charge $q$, its potential difference is $q/C$, so the work needed for the next increment is $dW=(q/C)\,dq$. Integrating from zero to $Q$,
+Charging a capacitor is work, and that work ends up stored in the field. Charge a capacitor by transferring small amounts $dq$ from one plate to the other. When the capacitor already holds charge $q$, its potential difference is $q/C$, so the work needed for the next increment is $dW=(q/C)\,dq$. Integrating from zero to $Q$,
 
 $$
 U=\int_0^Q\frac{q}{C}\,dq=\frac{Q^2}{2C}.
@@ -77,7 +77,7 @@ This is a local statement: wherever there is an electric field, there is energy 
 
 ## 4. Sharing charge between capacitors
 
-Connect a capacitor $C_1$ carrying initial voltage $V_1$ to a capacitor $C_2$ carrying $V_2$. Charge is conserved, so the common final voltage is
+A related question: what happens when two charged capacitors are joined? Connect a capacitor $C_1$ carrying initial voltage $V_1$ to a capacitor $C_2$ carrying $V_2$. Charge is conserved, so the common final voltage is
 
 $$
 V=\frac{C_1V_1+C_2V_2}{C_1+C_2}.
@@ -141,6 +141,8 @@ $$
 matching the direct calculation. Energy fell, and the missing amount is small enough to be carried by a brief spark and heating of the wires.
 
 ## 6. A practical method for networks
+
+A reliable procedure for an unfamiliar network is:
 
 1. Mark the nodes and identify which capacitors are directly across the same pair of nodes: those are in parallel.
 2. Identify capacitors that carry the same charge because they are in a single branch with no junction between them: those are in series.

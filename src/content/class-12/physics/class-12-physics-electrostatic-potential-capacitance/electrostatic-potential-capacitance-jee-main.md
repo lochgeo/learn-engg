@@ -6,6 +6,8 @@ The aim is not only the answer. Before writing an equation, identify what is fix
 
 ## Conditions sheet
 
+Read this sheet once before starting the clock. It is a reference for method choice, not a substitute for understanding the setup.
+
 | Situation | Start with | Check before using it |
 | --- | --- | --- |
 | Potential at a point from point charges | $V=\sum kq_i/r_i$ | Add scalars with their signs; zero is at infinity. |

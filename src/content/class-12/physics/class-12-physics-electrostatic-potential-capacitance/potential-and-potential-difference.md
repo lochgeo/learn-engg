@@ -22,7 +22,7 @@ For a collection of charges confined to a finite region, the zero of potential i
 
 ## 2. Potential difference and work
 
-Move a charge $q$ slowly from $A$ to $B$, keeping its kinetic energy unchanged. An external agent must do work $W_{\text{ext}}$, and the **potential difference** is defined by
+Now move a charge $q$ slowly from a point $A$ to a point $B$, keeping its kinetic energy unchanged. An external agent must do work $W_{\text{ext}}$, and the **potential difference** between the two points is defined by
 
 $$
 V_B-V_A=\frac{W_{\text{ext}}(A\to B)}{q}.
@@ -72,7 +72,7 @@ No components are needed. This is often much faster than adding field vectors, b
 
 ## 4. Worked example: moving a charge between two radii
 
-A point charge $Q=+5.0\ \mu\text{C}$ is fixed in vacuum. Find the potential at $0.25\ \text{m}$ and at $0.50\ \text{m}$ from it, and the work an external agent does in moving a $+2.0\ \mu\text{C}$ charge from the farther point to the nearer one.
+The definitions above become concrete in a single-charge calculation. A point charge $Q=+5.0\ \mu\text{C}$ is fixed in vacuum. Find the potential at $0.25\ \text{m}$ and at $0.50\ \text{m}$ from it, and the work an external agent does in moving a $+2.0\ \mu\text{C}$ charge from the farther point to the nearer one.
 
 At $0.25\ \text{m}$,
 
@@ -99,6 +99,8 @@ $$
 **Sanity check.** The field does $-0.18\ \text{J}$, so the charge gains $0.18\ \text{J}$ of potential energy when pushed closer to the positive source. A potential of order $10^5\ \text{V}$ at a few tens of centimetres from a microcoulomb charge is typical: $kQ$ is about $4.5\times10^4\ \text{V}\,\text{m}$.
 
 ## 5. Reading signs without a formula sheet
+
+The following rules let you judge a situation before reaching for a formula:
 
 - Near a positive charge, potential is positive and decreases as you move away.
 - Near a negative charge, potential is negative and rises towards zero as you move away.

@@ -4,7 +4,7 @@ Push two positive charges together and you must do work against their repulsion.
 
 ## 1. Potential energy of two point charges
 
-Bring a charge $q_2$ from infinity to a distance $r$ from a fixed charge $q_1$. At the final point the potential due to $q_1$ is $V_1=kq_1/r$, so the external work is $q_2V_1$. With the zero of energy at infinite separation,
+Bring a charge $q_2$ from infinity to a fixed charge $q_1$, ending at separation $r$. At the final point the potential due to $q_1$ is $V_1=kq_1/r$, so the external work is $q_2V_1$. With the zero of energy at infinite separation,
 
 $$
 U=\frac{kq_1q_2}{r}.
@@ -48,6 +48,8 @@ Do not apply $U=qV$ to a charge that is itself one of the sources creating $V$; 
 
 ## 4. Equipotential surfaces
 
+Energy accounting describes a configuration by the work it stores. A complementary picture comes from marking every point that shares the same potential.
+
 An **equipotential surface** is a surface on which every point has the same potential. Moving a charge along such a surface requires no work, because $\Delta V=0$. Three consequences follow:
 
 1. **Equipotentials are perpendicular to field lines.** If the field had a component along an equipotential, moving along it would change the potential.
@@ -66,7 +68,7 @@ so the field points in the direction in which potential decreases most rapidly. 
 
 ## 5. Worked example: two charges released from rest
 
-Two $+2.0\ \mu\text{C}$ charges, each of mass $1.0\ \text{g}$, are held $0.20\ \text{m}$ apart and then released. Find the initial potential energy, and the speed of each charge when the separation has grown to $0.40\ \text{m}$.
+A release problem shows the energy bookkeeping at work. Two $+2.0\ \mu\text{C}$ charges, each of mass $1.0\ \text{g}$, are held $0.20\ \text{m}$ apart and then released. Find the initial potential energy, and the speed of each charge when the separation has grown to $0.40\ \text{m}$.
 
 The constant $kq_1q_2$ is
 

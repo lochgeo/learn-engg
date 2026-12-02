@@ -51,11 +51,11 @@ where $\sigma$ is the free charge density on the adjacent plate. Then the net fi
 
 ## 3. Dielectric strength
 
-Every dielectric breaks down if the field is too large: electrons are torn free and a spark passes. The maximum field a material can tolerate is its **dielectric strength**. Air breaks down at roughly $3\times10^6\ \text{V/m}$ near room conditions, while solid dielectrics tolerate more. This is why high-voltage capacitors use thin solid films rather than air gaps: the film both raises the capacitance and withstands a larger field.
+There is a practical limit to how much a dielectric can help. Every dielectric breaks down if the field is too large: electrons are torn free and a spark passes. The maximum field a material can tolerate is its **dielectric strength**. Air breaks down at roughly $3\times10^6\ \text{V/m}$ near room conditions, while solid dielectrics tolerate more. This is why high-voltage capacitors use thin solid films rather than air gaps: the film both raises the capacitance and withstands a larger field.
 
 ## 4. Worked example: field and potential with a dielectric
 
-A parallel-plate capacitor has a free surface charge density $\sigma=2.0\ \mu\text{C/m}^2$ on its plates and a plate separation $d=1.0\ \text{mm}$. Find the field and potential difference with air between the plates, then repeat for a dielectric of $K=2.5$ that fills the gap.
+A numerical example ties the field, the potential and the bound charge together. A parallel-plate capacitor has a free surface charge density $\sigma=2.0\ \mu\text{C/m}^2$ on its plates and a plate separation $d=1.0\ \text{mm}$. Find the field and potential difference with air between the plates, then repeat for a dielectric of $K=2.5$ that fills the gap.
 
 For air, take $K\approx1$:
 
@@ -90,7 +90,7 @@ so the net charge density is $0.80\ \mu\text{C/m}^2$ and the field is $(0.80\tim
 
 ## 5. Connecting this to capacitance
 
-For an isolated charged capacitor, the free charge $Q$ cannot change when a dielectric is inserted. The field and the potential difference both fall by $K$, so the ratio $Q/V$ rises by $K$. That ratio is the capacitance, which the next module defines and calculates. In one sentence: a dielectric makes a capacitor store more charge for the same voltage by weakening the field that the charge must sustain.
+This is the link to the rest of the chapter. For an isolated charged capacitor, the free charge $Q$ cannot change when a dielectric is inserted. The field and the potential difference both fall by $K$, so the ratio $Q/V$ rises by $K$. That ratio is the capacitance, which the next module defines and calculates. In one sentence: a dielectric makes a capacitor store more charge for the same voltage by weakening the field that the charge must sustain.
 
 <learning-block type="mistake" title="Conductors and dielectrics: three traps">
 

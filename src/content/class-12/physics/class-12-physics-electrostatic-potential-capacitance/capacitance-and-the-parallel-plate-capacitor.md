@@ -22,7 +22,7 @@ For a fixed geometry, $C$ is a constant: doubling $Q$ doubles $V$, and the ratio
 
 ## 2. The parallel-plate capacitor
 
-Take two large plates of area $A$ separated by a small distance $d$, with vacuum or air between them. Far from the edges the field is uniform, and the surface charge density on the inner faces has magnitude $\sigma=Q/A$. The field between the plates is
+The simplest geometry shows where the definition leads. Take two large plates of area $A$ separated by a small distance $d$, with vacuum or air between them. Far from the edges the field is uniform, and the surface charge density on the inner faces has magnitude $\sigma=Q/A$. The field between the plates is
 
 $$
 E=\frac{\sigma}{\varepsilon_0}=\frac{Q}{\varepsilon_0A}.
@@ -66,7 +66,7 @@ The isolated-sphere result follows from $V=kQ/R$: then $C=Q/V=4\pi\varepsilon_0R
 
 ## 4. Worked example: a parallel-plate capacitor
 
-A parallel-plate capacitor has plate area $A=0.020\ \text{m}^2$ and separation $d=1.0\ \text{mm}$, with air between the plates. Find its capacitance and the charge on each plate at $100\ \text{V}$. Then find the charge if a dielectric of $K=5.0$ fills the gap while the battery remains connected, and the new potential difference if the capacitor had instead been disconnected before inserting the dielectric.
+A single device shows how the formulas behave in both circuit conditions. A parallel-plate capacitor has plate area $A=0.020\ \text{m}^2$ and separation $d=1.0\ \text{mm}$, with air between the plates. Find its capacitance and the charge on each plate at $100\ \text{V}$. Then find the charge if a dielectric of $K=5.0$ fills the gap while the battery remains connected, and the new potential difference if the capacitor had instead been disconnected before inserting the dielectric.
 
 With air,
 
@@ -103,6 +103,8 @@ $$
 **Sanity check.** In the battery case the charge rises by exactly the factor $K=5$, while the field stays $V/d$. In the isolated case the charge is fixed and the voltage falls by the same factor. Both results are consistent with $C=Q/V$ and with the field reduction $E=E_0/K$ inside the dielectric.
 
 ## 5. Choosing the right picture
+
+The results above fit into three practical rules:
 
 - **Battery connected:** $V$ is fixed. Inserting a dielectric raises $C$ and $Q$ by $K$; $E=V/d$ is unchanged.
 - **Battery disconnected:** $Q$ is fixed. Inserting a dielectric raises $C$ by $K$ and lowers $V$ and $E$ by $K$.

@@ -15,6 +15,8 @@ After each lesson, close the explanation and redo its worked example from a blan
 
 ## First choose the tool
 
+Most lost marks in this chapter come from picking the wrong relation, not from arithmetic. Use this table as a decision aid when a question does not announce its method.
+
 | Clue in the question | Start with |
 | --- | --- |
 | Potential at a point from several point charges | Scalar sum $V=\sum kq_i/r_i$ |
