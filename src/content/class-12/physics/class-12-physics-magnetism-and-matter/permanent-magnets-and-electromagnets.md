@@ -18,7 +18,7 @@ For a bar magnet of length $2l$ and cross-section $A$, with $M_s\approx1.5\times
 
 ## 2. Electromagnets
 
-An electromagnet is a coil (solenoid) carrying current, usually with a **soft** iron core to amplify the field. Because soft iron has high permeability and low coercivity, it magnetises strongly while current flows and loses nearly all magnetisation when the current stops. The field is
+The other route is to generate the field on demand. An electromagnet is a coil (solenoid) carrying current, usually with a **soft** iron core to amplify the field. Because soft iron has high permeability and low coercivity, it magnetises strongly while current flows and loses nearly all magnetisation when the current stops. The field is
 
 $$
 B = \mu_0\mu_r n I
@@ -35,6 +35,8 @@ The magnetomotive force is $\mathcal{F}=NI$ (ampere-turns); the field in a magne
 
 ## 3. Comparing the two
 
+The table sets the two side by side, feature by feature.
+
 | Feature | Permanent magnet | Electromagnet |
 | --- | --- | --- |
 | Power needed | None | Continuous current |
@@ -46,7 +48,7 @@ The magnetomotive force is $\mathcal{F}=NI$ (ampere-turns); the field in a magne
 
 ## 4. Magnetic shielding
 
-A high-permeability enclosure (soft iron) provides a low-reluctance path for field lines, diverting them around a protected region. This is how sensitive instruments are shielded from stray fields. The effectiveness depends on the material's $\mu_r$ and on the geometry: a closed shell shields better than an open sheet, and DC fields are easier to shield than AC fields, which require laminated cores to reduce eddy-current losses.
+Magnetic fields can also be kept out of a region. A high-permeability enclosure (soft iron) provides a low-reluctance path for field lines, diverting them around a protected region. This is how sensitive instruments are shielded from stray fields. The effectiveness depends on the material's $\mu_r$ and on the geometry: a closed shell shields better than an open sheet, and DC fields are easier to shield than AC fields, which require laminated cores to reduce eddy-current losses.
 
 ## 5. Worked example: lifting electromagnet
 

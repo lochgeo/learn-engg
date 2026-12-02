@@ -6,6 +6,8 @@ The goal is not only an answer. Before writing an equation, name the object: a d
 
 ## Conditions sheet
 
+Keep this sheet in mind while you work: each row is a question type you have already met in the chapter lessons.
+
 | Situation | Start with | Check before using it |
 | --- | --- | --- |
 | Short bar magnet field | $B_{\text{axial}}=\frac{\mu_0}{4\pi}\frac{2M}{r^3}$, $B_{\text{eq}}=\frac{\mu_0}{4\pi}\frac{M}{r^3}$ | $r\gg$ magnet length; axial is twice equatorial |

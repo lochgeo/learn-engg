@@ -28,7 +28,7 @@ After each lesson, close the notes and re-derive the key formula from a blank pa
 
 ## Mastery check
 
-Use $g=10\ \text{m/s}^2$? Not needed here; use $\mu_0/(4\pi)=10^{-7}$ and standard constants. Try each without looking at the answer first.
+Use $\mu_0/(4\pi)=10^{-7}$ and standard constants; no gravitational data is needed. Try each question without looking at the answer first.
 
 ### 1. Short magnet field
 
@@ -52,9 +52,9 @@ $\tau=MB\sin45^\circ=(3.0)(0.40)(0.707)=0.849\ \text{N}\,\text{m}$.
 
 $U=-MB\cos45^\circ=-(3.0)(0.40)(0.707)=-0.849\ \text{J}$.
 
-$W_{\text{field}}=MB(\cos45^\circ-\cos0^\circ)=1.2(0.707-1)=-0.351\ \text{J}$? Wait: $W_{\text{field}} = -\Delta U = MB(\cos\theta_i-\cos\theta_f) = 1.2(0.707-1) = -0.351\ \text{J}$. Negative because the field does negative work when the angle *increases*; here rotating from $45^\circ$ to $0^\circ$ decreases the angle, so the field does *positive* work: $W=MB(\cos45^\circ-\cos0^\circ)$? Let me recompute carefully.
+For the work, track the potential energy. With $MB=1.2\ \text{J}$, the initial and final energies are $U_i=-0.849\ \text{J}$ and $U_f=-MB\cos0^\circ=-1.2\ \text{J}$, so $\Delta U=U_f-U_i=-0.351\ \text{J}$.
 
-$U_i=-MB\cos45^\circ=-0.849\ \text{J}$. $U_f=-MB\cos0^\circ=-1.2\ \text{J}$. $\Delta U=U_f-U_i=-0.351\ \text{J}$. Work by field $=-\Delta U=+0.351\ \text{J}$. So the field does $+0.35\ \text{J}$ of work, consistent with the dipole moving toward stable alignment.
+The field does work $-\Delta U=+0.351\ \text{J}$. The positive sign makes sense: the dipole moves toward stable alignment and loses potential energy.
 
 </details>
 

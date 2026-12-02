@@ -38,7 +38,7 @@ where $\mu_r=1+\chi_m$ is the **relative permeability**.
 
 ## 3. Magnetic susceptibility
 
-For many materials $M$ is proportional to $H$:
+To classify materials, we need to know how strongly $M$ responds to $H$. For many materials $M$ is proportional to $H$:
 
 $$
 \vec M = \chi_m \vec H,
@@ -54,11 +54,11 @@ The relative permeability $\mu_r=1+\chi_m$ is the factor by which the material a
 
 ## 4. Boundary and continuity
 
-Across an interface between two media, the normal component of $\vec B$ is continuous ($B_{1n}=B_{2n}$) and the tangential component of $\vec H$ is continuous in the absence of surface currents ($H_{1t}=H_{2t}$). These boundary conditions are what determine how field lines bend when entering a high-permeability material — the basis of magnetic shielding.
+These relations hold inside a single medium. At an interface between two media, two rules decide how the fields behave: the normal component of $\vec B$ is continuous ($B_{1n}=B_{2n}$) and the tangential component of $\vec H$ is continuous in the absence of surface currents ($H_{1t}=H_{2t}$). These boundary conditions are what determine how field lines bend when entering a high-permeability material — the basis of magnetic shielding.
 
 ## 5. Worked example: iron core in a solenoid
 
-A long solenoid with $n=1000$ turns per metre carries $I=2.0\ \text{A}$. Its core is soft iron with $\mu_r=5000$. Find $H$, $M$ and $B$ inside the core.
+Let us put the formulas to work. A long solenoid with $n=1000$ turns per metre carries $I=2.0\ \text{A}$. Its core is soft iron with $\mu_r=5000$. Find $H$, $M$ and $B$ inside the core.
 
 The free-current field is
 
@@ -71,10 +71,10 @@ Then
 $$
 B = \mu_0\mu_r H
 = (4\pi\times10^{-7})(5000)(2.0\times10^3)
-\approx 12.57\ \text{T}? 
+= 12.57\ \text{T}.
 $$
 
-Wait — compute carefully: $4\pi\times10^{-7}\times5000 = 6.283\times10^{-3}$; times $2.0\times10^3 = 12.57\ \text{T}$. That exceeds saturation for iron, so the linear formula is being pushed past its limit; real iron saturates near $1.5$–$2\ \text{T}$. This is itself a useful lesson: the linear relation $B=\mu_0\mu_r H$ holds only for unsaturated materials.
+That value exceeds saturation for iron, so the linear formula is being pushed past its limit; real iron saturates near $1.5$–$2\ \text{T}$. This is itself a useful lesson: the linear relation $B=\mu_0\mu_r H$ holds only for unsaturated materials.
 
 Using the linear value for illustration, the magnetisation would be
 

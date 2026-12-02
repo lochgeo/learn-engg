@@ -40,7 +40,7 @@ $$
 
 ## 4. Hysteresis loop
 
-Cycle $H$ from 0 up to $+H_{\max}$, down to $-H_{\max}$, and back to 0. The $B$–$H$ (or $M$–$H$) curve traces a loop rather than a single line. Key features:
+The loop is the ferromagnet's fingerprint, and its shape decides what the material is good for. Cycle $H$ from 0 up to $+H_{\max}$, down to $-H_{\max}$, and back to 0. The $B$–$H$ (or $M$–$H$) curve traces a loop rather than a single line. Key features:
 
 - **Saturation**: flat top/bottom at $B_{\text{sat}}$.
 - **Retentivity (remanence) $B_r$**: the field remaining when $H$ is reduced to 0 after saturation.
@@ -51,7 +51,7 @@ Hard magnetic materials (steel, alnico) have high $H_c$ and $B_r$ — good for p
 
 ## 5. Worked example: paramagnet susceptibility
 
-A paramagnetic salt has Curie constant $C=0.50\ \text{K}$ (in SI units such that $\chi=C/T$). At $T=300\ \text{K}$ and $H=1.0\times10^4\ \text{A}/\text{m}$, find $\chi_m$, $M$ and $B$.
+A quick numerical example shows how small the response of a paramagnet is. A paramagnetic salt has Curie constant $C=0.50\ \text{K}$ (in SI units such that $\chi=C/T$). At $T=300\ \text{K}$ and $H=1.0\times10^4\ \text{A}/\text{m}$, find $\chi_m$, $M$ and $B$.
 
 $$
 \chi_m = \frac{C}{T} = \frac{0.50}{300}=1.67\times10^{-3}.

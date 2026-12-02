@@ -2,9 +2,11 @@
 
 A bar magnet attracts iron filings most strongly near its two ends and seems to possess two separate "poles". Yet no one has ever isolated a single magnetic pole: cut a magnet in two and each piece becomes a smaller magnet with its own north and south pole. A bar magnet is therefore not a monopole but a **magnetic dipole** — the magnetic analogue of an electric dipole — and its field is the field of two opposite poles held a fixed distance apart.
 
+In this lesson we turn that picture into formulas: the dipole moment, the field it produces, and the torque it feels in an external field. These are the tools the rest of the chapter builds on.
+
 <learning-block type="concept" title="Magnetic dipole moment">
 
-For a bar magnet with pole strength $m$ (measured in ampere-metre, A·m) and length $2l$ between the poles, the **magnetic dipole moment** is
+For a bar magnet with pole strength $m$ — a measure of how strong each pole is, in ampere-metre (A·m) — and length $2l$ between the poles, the **magnetic dipole moment** is
 
 $$
 \vec M = m(2l)\,\hat n,
@@ -26,7 +28,7 @@ Unlike electric field lines, magnetic field lines have no starting or ending poi
 
 ## 2. Field of a short bar magnet
 
-Treat the magnet as two poles $\pm m$ separated by $2l$, and use the inverse-square law for each pole (valid when the observation distance $r$ is much larger than $l$). By superposition:
+So far the field lines are only a picture. To get numbers, treat the magnet as two poles $\pm m$ separated by $2l$, and use the inverse-square law for each pole (valid when the observation distance $r$ is much larger than $l$). By superposition:
 
 - **On the axial line** (end-on, along the magnet's axis, distance $r$ from the centre):
 
@@ -46,11 +48,11 @@ These are "short magnet" (dipole) approximations: they assume $r\gg l$. Close to
 
 ## 3. Direction of the field
 
-On the axis beyond the north pole, $\vec B$ points away from the magnet (north to south externally); on the axis beyond the south pole it points toward the magnet. On the equatorial plane it points opposite to $\vec M$. A compass needle aligns with $\vec B$, so its north-seeking end points along the field direction — which is why a compass placed near a bar magnet points away from the magnet's north pole.
+On the axis beyond the north pole, $\vec B$ points away from the magnet — outside the magnet the field runs from north to south; on the axis beyond the south pole it points toward the magnet. On the equatorial plane it points opposite to $\vec M$. A compass needle aligns with $\vec B$, so its north-seeking end points along the field direction — which is why a compass placed near a bar magnet points away from the magnet's north pole.
 
 ## 4. Torque on a magnetic dipole
 
-A magnetic dipole $\vec M$ in a uniform field $\vec B$ experiences a torque
+The same moment also decides how the magnet behaves in an applied field. A magnetic dipole $\vec M$ in a uniform field $\vec B$ experiences a torque
 
 $$
 \vec\tau = \vec M\times\vec B,\qquad \tau = MB\sin\theta,
@@ -62,7 +64,7 @@ $$
 U = -\vec M\cdot\vec B = -MB\cos\theta,
 $$
 
-so the stable equilibrium is at $\theta=0^\circ$ (aligned) and the unstable one at $\theta=180^\circ$ (anti-aligned). The work done by the field in rotating from $\theta_i$ to $\theta_f$ is $W = MB(\cos\theta_i-\cos\theta_f)$.
+so the stable equilibrium is at $\theta=0^\circ$ (aligned) and the unstable one at $\theta=180^\circ$ (anti-aligned). Rotating from $\theta_i$ to $\theta_f$ changes the potential energy by $\Delta U = MB(\cos\theta_i-\cos\theta_f)$, so the field does work $-\Delta U$ during that rotation.
 
 ## 5. Worked example: field and torque of a bar magnet
 

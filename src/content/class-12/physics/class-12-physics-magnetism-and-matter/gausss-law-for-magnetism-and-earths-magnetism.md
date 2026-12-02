@@ -16,11 +16,11 @@ Contrast with electrostatics: $\oint \vec E\cdot d\vec A = Q_{\text{enc}}/\varep
 
 ## 2. A practical use: counting field lines
 
-Because flux through a closed surface vanishes, the flux through any open surface attached to a curve is well defined only once a boundary curve is chosen. For a bar magnet, the flux leaving the north-pole face equals the flux entering the south-pole face, which is a useful consistency check when sketching field patterns. It also explains why a magnetic field line cannot terminate on a surface charge — it must close on itself or extend to infinity and close at infinity.
+Because the flux through any closed surface vanishes, two open surfaces that share the same boundary curve must carry the same flux — the difference between them is a closed surface, with zero net flux. So the flux through an open surface depends only on its boundary, not on which particular surface you choose. For a bar magnet, the flux leaving the north-pole face equals the flux entering the south-pole face, which is a useful consistency check when sketching field patterns. It also explains why a magnetic field line cannot terminate on a surface charge — it must close on itself or extend to infinity and close at infinity.
 
 ## 3. Earth's magnetism
 
-Earth behaves approximately as a giant bar magnet tilted about $11^\circ$ from the rotation axis. Its "magnetic north pole" (near geographic north) is actually a south magnetic pole in the physical sense, because it attracts the north pole of a compass. The field at the surface has magnitude $B\approx 3\times10^{-5}\ \text{T}$ to $6\times10^{-5}\ \text{T}$, varying with latitude.
+Earth is the most familiar example of a dipole field on a grand scale. It behaves approximately as a giant bar magnet tilted about $11^\circ$ from the rotation axis. Its "magnetic north pole" (near geographic north) is actually a south magnetic pole in the physical sense, because it attracts the north pole of a compass. The field at the surface has magnitude $B\approx 3\times10^{-5}\ \text{T}$ to $6\times10^{-5}\ \text{T}$, varying with latitude.
 
 Three quantities describe Earth's field at a place:
 
@@ -37,6 +37,8 @@ $$
 Here $B_V$ is the vertical component (downward in the northern hemisphere). From these, the total field is $B=\sqrt{B_H^2+B_V^2}$ and the dip is $I=\tan^{-1}(B_V/B_H)$.
 
 ## 4. Variation of Earth's field
+
+None of these quantities is the same everywhere on the planet.
 
 - The field is not uniform: it is stronger near the poles than at the equator (roughly $6\times10^{-5}\ \text{T}$ vs $3\times10^{-5}\ \text{T}$).
 - Declination varies from place to place and changes slowly with time (secular variation).
