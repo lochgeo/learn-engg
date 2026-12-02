@@ -1,6 +1,8 @@
 ## From a flat surface to a curved one
 
-A curved refracting surface can converge or diverge light. The same idea as a mirror, but now light crosses a boundary between two media. The general result for a single spherical surface, plus the thin-lens combination of two such surfaces, gives every standard lens formula.
+A curved refracting surface can converge or diverge light, much as a curved mirror does — except that here the light crosses a boundary between two media instead of bouncing off one. The general result for a single spherical surface, plus the thin-lens combination of two such surfaces, gives every standard lens formula.
+
+In other words, this lesson takes the single flat boundary from the last lesson, bends it into a curve, and arrives at the lens equations you will use for the rest of the chapter.
 
 ## 1. Refraction at a spherical surface
 
@@ -14,7 +16,7 @@ The sign convention is the same Cartesian one: light left to right, $u<0$ for a 
 
 ## 2. Thin lenses
 
-A thin lens is two spherical surfaces close together. Combining two surface refractions and taking the lens thickness to be negligible gives the **thin-lens formula**
+A thin lens is two spherical surfaces close together. Combining the two surface refractions above and taking the lens thickness to be negligible gives the **thin-lens formula**
 
 $$
 \frac{1}{v}-\frac{1}{u}=\frac{1}{f},
@@ -41,7 +43,7 @@ $$
 
 ## 3. Power of a lens
 
-The power $P$ is the reciprocal of focal length in metres:
+Focal length is convenient for geometry, but awkward when lenses are stacked. Opticians therefore use a related quantity that simply adds. The power $P$ is the reciprocal of focal length in metres:
 
 $$
 P=\frac{1}{f\ (\text{m})},

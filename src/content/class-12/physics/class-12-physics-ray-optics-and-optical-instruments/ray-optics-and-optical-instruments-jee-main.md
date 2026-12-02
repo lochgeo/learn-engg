@@ -26,6 +26,8 @@ If your answer gives a real image from a convex mirror, a virtual image from a s
 
 ## Section A — 10 rapid MCQs
 
+These should take about 90 seconds each. Read the stem, name the system, then compute.
+
 ### 1. Concave mirror image
 
 A concave mirror has focal length $20\ \text{cm}$. An object is placed $30\ \text{cm}$ in front of it. The image is:
@@ -326,6 +328,8 @@ Which of the following statements are correct?
 </details>
 
 ## Review by error, not by score
+
+Your score matters far less than the pattern of your misses. Use the table below to turn each wrong answer into one specific thing to revise.
 
 | If you missed… | Revisit | Then retry |
 | --- | --- | --- |

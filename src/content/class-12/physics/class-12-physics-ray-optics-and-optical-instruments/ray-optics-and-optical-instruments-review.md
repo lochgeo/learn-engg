@@ -15,6 +15,8 @@ After this core pass, use the optional **JEE Main timed practice** module for a 
 
 ## First choose the tool
 
+Most marks in this chapter are lost before any algebra starts — by reaching for the lens formula when the question is really about a mirror, or for the mirror formula when the light is crossing a boundary. Use this table to make that first decision quickly.
+
 | Clue in the question | Start with |
 | --- | --- |
 | Mirror, real object, image location | Mirror formula $1/v+1/u=1/f$, $f=R/2$ |
@@ -149,4 +151,4 @@ You are ready to move on when you can:
 - compute magnifications for a magnifying glass, microscope and telescope;
 - state the diffraction limit and why aperture matters.
 
-If one item still feels shaky, revisit that module and redo its questions without the reveal.<|end|><|start|>write to=assistant<|channel|>analysis<|message|>Created file successfully: src/content/class-12/physics/class-12-physics-ray-optics-and-optical-instruments/ray-optics-and-optical-instruments-review.md
+If one item still feels shaky, revisit that module and redo its questions without the reveal.

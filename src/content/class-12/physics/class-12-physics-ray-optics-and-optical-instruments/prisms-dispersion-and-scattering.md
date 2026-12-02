@@ -2,6 +2,8 @@
 
 A prism is a transparent block with two plane refracting surfaces inclined at an angle. It deviates light and, because refractive index varies with wavelength, it also **disperses** white light into colours. A third phenomenon — **scattering** — explains why the sky is blue and sunsets are red, even though no prism is involved.
 
+The first two ideas are closely linked: the same refraction that bends the beam also sorts its colours, because each colour bends by a slightly different amount.
+
 ## 1. Deviation by a thin prism
 
 For a prism of small refracting angle $A$, a ray is deviated by approximately
@@ -28,7 +30,7 @@ This is the standard experimental method for measuring refractive index.
 
 ## 2. Dispersion
 
-Refractive index is not constant: $n$ is larger for shorter wavelengths. Violet light is bent more than red. The **angular dispersion** between two colours is
+So far we have treated $n$ as a single number. In reality it is not constant: $n$ is larger for shorter wavelengths, so violet light is bent more than red. The **angular dispersion** between two colours is
 
 $$
 \Delta\delta=(n_v-n_r)A
@@ -48,7 +50,7 @@ White light entering a prism spreads into a spectrum: red, orange, yellow, green
 
 ## 4. Scattering of light
 
-When light meets particles much smaller than its wavelength, it is **scattered**. Rayleigh scattering gives an intensity
+Scattering is a different mechanism from dispersion: no prism is needed, only particles. When light meets particles much smaller than its wavelength, it is **scattered**. Rayleigh scattering gives an intensity
 
 $$
 I_{\text{scattered}}\propto \frac{1}{\lambda^4}.

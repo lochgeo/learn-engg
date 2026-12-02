@@ -1,8 +1,10 @@
 ## A mirror is a controlled bounce
 
-When light meets a polished surface, it reflects. The two laws of reflection are simple but powerful: the incident ray, the reflected ray and the normal at the point of incidence all lie in one plane, and the angle of incidence equals the angle of reflection. A **plane mirror** uses this to form an image that is virtual, erect, the same size as the object, laterally inverted, and as far behind the mirror as the object is in front.
+When light meets a polished surface, it reflects. The two laws of reflection are simple but powerful: the incident ray, the reflected ray and the normal at the point of incidence all lie in one plane, and the angle of incidence equals the angle of reflection.
 
-Spherical mirrors curve the reflecting surface. A **concave** mirror curves inward (toward the incoming light) and can converge rays; a **convex** mirror curves outward and always diverges them. Both are described by the same geometry and the same formula once a sign convention is fixed.
+A **plane mirror** uses these laws to form an image that is virtual, erect, the same size as the object, laterally inverted, and as far behind the mirror as the object is in front.
+
+Spherical mirrors curve the reflecting surface. A **concave** mirror curves inward (toward the incoming light) and can converge rays; a **convex** mirror curves outward and always diverges them. Both are described by the same geometry and the same formula once a sign convention is fixed. That formula is the whole point of this lesson: it lets you predict where an image will appear without drawing a single ray.
 
 ## 1. The geometry of a spherical mirror
 
@@ -14,6 +16,8 @@ For a spherical mirror of radius of curvature $R$:
 - **Focal length** $f$: distance $PF$. For a spherical mirror, $f=R/2$.
 
 Only rays close to the principal axis (paraxial rays) behave this neatly; rays far from the axis suffer spherical aberration and do not meet at one point.
+
+To use the geometry, we need a consistent set of signs. That is the job of the next section.
 
 ## 2. Sign convention (Cartesian)
 
@@ -34,7 +38,7 @@ Here $u$ is the object distance, $v$ the image distance, $f$ the focal length. A
 
 ## 3. Magnification
 
-The linear magnification is
+The mirror formula tells us *where* the image is. Magnification tells us *how big* it is and which way up. The linear magnification is
 
 $$
 m=\frac{h_i}{h_o}=-\frac{v}{u}.

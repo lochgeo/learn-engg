@@ -2,6 +2,8 @@
 
 Every optical instrument — magnifying glass, microscope, telescope — is an application of the lens and mirror formulas from the previous lessons. The only new ideas are **angular magnification** (how much larger the image appears to the eye) and **resolving power** (the finest detail the instrument can separate).
 
+So this lesson is mostly bookkeeping on top of physics you already know: the hard part is deciding which magnification formula applies, and remembering that no amount of magnification can recover detail the aperture never collected.
+
 ## 1. The simple microscope (magnifying glass)
 
 A converging lens of short focal length held close to an object produces a virtual, erect, enlarged image. With the image at the near point ($D=25\ \text{cm}$), the angular magnification is
@@ -30,7 +32,7 @@ for the image at the near point, or $\frac{L}{f_o}\frac{D}{f_e}$ for the image a
 
 ## 3. The astronomical telescope
 
-A telescope views distant objects. The objective (long focal length $f_o$) forms a real image in its focal plane; the eyepiece (short $f_e$) magnifies it. The angular magnification in normal adjustment (final image at infinity) is
+A telescope uses the same two-lens idea as the microscope, but arranges it for a distant object rather than a nearby one. The objective (long focal length $f_o$) forms a real image in its focal plane; the eyepiece (short $f_e$) magnifies it. The angular magnification in normal adjustment (final image at infinity) is
 
 $$
 M=\frac{f_o}{f_e}.

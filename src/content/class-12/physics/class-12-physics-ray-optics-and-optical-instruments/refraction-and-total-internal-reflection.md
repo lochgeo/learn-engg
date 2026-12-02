@@ -8,6 +8,8 @@ $$
 
 Here $i$ is the angle of incidence and $r$ the angle of refraction, both measured from the normal. When light goes from a rarer to a denser medium ($n_2>n_1$), it bends toward the normal; going denser to rarer, it bends away.
 
+That one rule explains a surprising range of everyday sights — a pool that looks shallower than it is, a straw that seems to bend at the waterline, and the mirror-like surface of a hot road. This lesson builds each of them from Snell’s law.
+
 ## 1. Refractive index and its forms
 
 For two media, the relative refractive index is $n_{21}=n_2/n_1=v_1/v_2$. Snell’s law can be written $n_{21}=\sin i/\sin r$. A useful relation for a slab of thickness $t$ is the **lateral shift**
@@ -20,7 +22,7 @@ the sideways displacement of a ray that emerges parallel to its original directi
 
 ## 2. Apparent depth
 
-Viewed from air, an object in water appears closer to the surface. For near-normal viewing,
+Refraction also changes where things *appear* to be, not just where the light actually goes. Viewed from air, an object in water appears closer to the surface. For near-normal viewing,
 
 $$
 \text{apparent depth}=\frac{\text{real depth}}{n},
@@ -30,7 +32,7 @@ where $n$ is the refractive index of the denser medium relative to air. A swimmi
 
 ## 3. Total internal reflection
 
-When light travels from a denser to a rarer medium, the refracted ray bends away from the normal. As the angle of incidence grows, the angle of refraction approaches $90^\circ$. The incidence angle at which $r=90^\circ$ is the **critical angle** $C$, given by
+Push the bending to its limit and something new happens. When light travels from a denser to a rarer medium, the refracted ray bends away from the normal. As the angle of incidence grows, the angle of refraction approaches $90^\circ$. The incidence angle at which $r=90^\circ$ is the **critical angle** $C$, given by
 
 $$
 \sin C=\frac{n_2}{n_1}\qquad (n_1>n_2).
@@ -41,6 +43,8 @@ For $i>C$, no refracted ray escapes; all the light is reflected back into the de
 Conditions for TIR: light must go from denser to rarer medium, and $i>C$.
 
 ## 4. Applications of TIR
+
+TIR is not just a textbook limit — it is the working principle behind several technologies and a few familiar natural effects.
 
 - **Optical fibres**: a glass core of higher refractive index is surrounded by cladding of lower index. Light entering within the acceptance cone undergoes repeated TIR and travels long distances with little loss.
 - **Mirage**: on a hot road, air near the surface is rarer; rays from the sky undergo TIR and create an image of the sky that looks like water.
