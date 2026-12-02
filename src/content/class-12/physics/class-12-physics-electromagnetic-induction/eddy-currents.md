@@ -31,7 +31,9 @@ The force grows with speed, so eddy-current braking is gentle at low speed and s
 
 Where does the energy go? The eddy currents flow through the resistance of the metal, so electrical energy becomes **thermal energy**. The energy comes from the mechanical work done against the magnetic drag, or from the electrical supply that produces the changing field.
 
-The heating can be dramatic. In an induction furnace, a crucible of metal is placed inside a coil carrying a high-frequency alternating current. The changing field induces large eddy currents in the metal, and the metal melts in its own Joule heating. No flame touches the charge. An induction cooktop uses the same idea on a smaller scale: the alternating field induces currents in the base of a steel or iron pan, heating the pan while the ceramic surface stays relatively cool.
+The heating can be dramatic. In an induction furnace, a crucible of metal is placed inside a coil carrying a high-frequency alternating current. The changing field induces large eddy currents in the metal, and the metal melts in its own Joule heating. No flame touches the charge.
+
+An induction cooktop uses the same idea on a smaller scale: the alternating field induces currents in the base of a steel or iron pan, heating the pan while the ceramic surface stays relatively cool.
 
 ## 4. Reducing unwanted eddy currents
 
@@ -49,7 +51,9 @@ $$
 
 where $\rho$ is the resistivity of the material. The exact numerical factor depends on geometry, but the dependencies are reliable: doubling the frequency quadruples the loss, and halving the thickness reduces the loss to about one quarter. This is why high-frequency cores are made of very thin laminations or of ferrite.
 
-The $t^2$ dependence follows from Faraday’s law applied to a loop of size about $t$ inside the sheet. Around such a loop, $E(4t)\sim t^2\,dB/dt$, so the induced field is $E\sim t\,dB/dt$. The current density is $J=E/\rho$, and the power dissipated per unit volume is $J^2\rho\sim t^2(dB/dt)^2/\rho$. For a sinusoidal field, $dB/dt$ has amplitude $\omega B$, which gives the stated scaling.
+The $t^2$ dependence follows from Faraday’s law applied to a loop of size about $t$ inside the sheet. Around such a loop, $E(4t)\sim t^2\,dB/dt$, so the induced field is $E\sim t\,dB/dt$.
+
+The current density is $J=E/\rho$, and the power dissipated per unit volume is $J^2\rho\sim t^2(dB/dt)^2/\rho$. For a sinusoidal field, $dB/dt$ has amplitude $\omega B$, which gives the stated scaling.
 
 ## 5. Worked example: lamination saves power
 
@@ -67,7 +71,9 @@ $$
 P_{\text{new}}\approx\frac{36}{16}=2.25\ \text{W}.
 $$
 
-**Sanity check.** A reduction from $36\ \text{W}$ to about $2.3\ \text{W}$ is large but not miraculous; it is exactly what the $t^2$ scaling predicts for a fourfold thinner sheet. The remaining loss is not zero, because each lamination still has a finite thickness and can carry small currents. In a real transformer, hysteresis loss in the core also remains and is not reduced by lamination.
+**Sanity check.** A reduction from $36\ \text{W}$ to about $2.3\ \text{W}$ is large but not miraculous; it is exactly what the $t^2$ scaling predicts for a fourfold thinner sheet.
+
+The remaining loss is not zero, because each lamination still has a finite thickness and can carry small currents. In a real transformer, hysteresis loss in the core also remains and is not reduced by lamination.
 
 ## 6. Applications where eddy currents are the point
 

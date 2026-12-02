@@ -26,7 +26,9 @@ $$
 
 This is the **motional emf**. It is present even if the circuit is open; in that case the rod acts like a charged battery with no current. Connect the circuit through a resistor and the separated charge can flow.
 
-The geometry matters. The formula $\varepsilon=B\ell v$ applies when the field, the rod and the velocity are mutually perpendicular. If $\vec v$ has a component along the rod, that component does not push charge along the rod. If $\vec B$ is parallel to the rod, $\vec v\times\vec B$ is perpendicular to the rod and produces no emf along it. In general the emf is the component of $\vec v\times\vec B$ along the rod, multiplied by $\ell$.
+The geometry matters. The formula $\varepsilon=B\ell v$ applies when the field, the rod and the velocity are mutually perpendicular.
+
+If $\vec v$ has a component along the rod, that component does not push charge along the rod. If $\vec B$ is parallel to the rod, $\vec v\times\vec B$ is perpendicular to the rod and produces no emf along it. In general the emf is the component of $\vec v\times\vec B$ along the rod, multiplied by $\ell$.
 
 ## 2. The flux picture: the same result
 
@@ -82,11 +84,13 @@ $$
 P_{\text{elec}}=I^2R=\frac{(B\ell v)^2}{R}=\frac{B^2\ell^2v^2}{R}.
 $$
 
-The two are equal. Mechanical work done against the magnetic drag becomes Joule heat in the resistor. If the external push is removed, the rod slows down, and the kinetic energy it already has is converted into heat until it stops. No arrangement of magnets and wires can extract more electrical energy than the mechanical energy put in.
+The two are equal. Mechanical work done against the magnetic drag becomes Joule heat in the resistor.
+
+If the external push is removed, the rod slows down, and the kinetic energy it already has is converted into heat until it stops. No arrangement of magnets and wires can extract more electrical energy than the mechanical energy put in.
 
 ## 4. Worked example: a complete rod-and-rails circuit
 
-A rod of length $\ell=0.50\ \text{m}$ slides at a constant $v=3.0\ \text{m/s}$ on frictionless rails. A uniform field $B=0.40\ \text{T}$ is perpendicular to the plane of the rails, and the total circuit resistance is $R=2.0\ \Omega$. Find the emf, current, magnetic force, and the power balance.
+Here is the full calculation for a rod-and-rails circuit. A rod of length $\ell=0.50\ \text{m}$ slides at a constant $v=3.0\ \text{m/s}$ on frictionless rails. A uniform field $B=0.40\ \text{T}$ is perpendicular to the plane of the rails, and the total circuit resistance is $R=2.0\ \Omega$. Find the emf, current, magnetic force, and the power balance.
 
 The emf is
 

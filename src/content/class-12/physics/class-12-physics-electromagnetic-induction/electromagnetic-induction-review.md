@@ -1,6 +1,8 @@
 ## Your study plan for today
 
-This chapter is a chain of consequences. A changing flux produces an emf; the emf drives a current whose direction opposes the change; motion can create the flux change; the same physics appears in bulk metal and in a coil’s own current; finally, a rotating coil turns it into an AC supply. A focused first pass takes about **2 hours 30 minutes**, including a short break:
+This chapter is a chain of consequences. A changing flux produces an emf; the emf drives a current whose direction opposes the change; motion can create the flux change; the same physics appears in bulk metal and in a coil’s own current; finally, a rotating coil turns it into an AC supply.
+
+A focused first pass takes about **2 hours 30 minutes**, including a short break:
 
 1. **Magnetic flux and Faraday’s experiments** — 22 min
 2. **Faraday’s law and Lenz’s law** — 22 min

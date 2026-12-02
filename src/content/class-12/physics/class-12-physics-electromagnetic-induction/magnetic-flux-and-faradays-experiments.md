@@ -12,7 +12,7 @@ $$
 \Phi_B=\vec B\cdot\vec A=BA\cos\theta,
 $$
 
-where $\theta$ is the angle between $\vec B$ and the **area vector** (the normal to the surface). The area vector has magnitude $A$ and points perpendicular to the surface; for an open surface such as a coil, you may choose either normal, but you must keep that choice throughout a calculation.
+where $\theta$ is the angle between $\vec B$ and the **area vector** (the normal to the surface). The area vector has magnitude $A$ and points perpendicular to the surface. For an open surface such as a coil, you may choose either normal, but you must keep that choice throughout a calculation.
 
 The SI unit of flux is the **weber**:
 
@@ -20,7 +20,9 @@ $$
 1\ \text{Wb}=1\ \text{T}\cdot\text{m}^2.
 $$
 
-Flux is a scalar, but it can be positive or negative because the normal direction is a choice. A field parallel to the surface gives zero flux; a field along the normal gives the maximum flux $BA$. For a coil of $N$ turns, each turn sees nearly the same flux, so the **flux linkage** is $N\Phi_B$.
+Flux is a scalar, but it can be positive or negative because the normal direction is a choice. A field parallel to the surface gives zero flux; a field along the normal gives the maximum flux $BA$.
+
+For a coil of $N$ turns, each turn sees nearly the same flux, so the **flux linkage** is $N\Phi_B$.
 
 <learning-block type="concept" title="Flux is not field strength">
 
@@ -67,7 +69,7 @@ In real devices, two or three of these changes may happen at once. The law we me
 
 ## 4. Worked example: average emf from a changing field
 
-A coil has $N=200$ turns and area $A=0.020\ \text{m}^2$. Its plane is perpendicular to a uniform field. The field rises uniformly from $0.10\ \text{T}$ to $0.50\ \text{T}$ in $0.40\ \text{s}$. Find the change in flux and the average emf induced.
+We can now put the pieces together in a typical calculation. A coil has $N=200$ turns and area $A=0.020\ \text{m}^2$. Its plane is perpendicular to a uniform field. The field rises uniformly from $0.10\ \text{T}$ to $0.50\ \text{T}$ in $0.40\ \text{s}$. Find the change in flux and the average emf induced.
 
 The normal is parallel to the field, so $\cos\theta=1$. Initially,
 
@@ -100,7 +102,9 @@ $$
 =200(2.0\times10^{-2})=4.0\ \text{V}.
 $$
 
-**Sanity check.** A few volts from a few milliwebers changing in under half a second is reasonable for a laboratory coil. The result scales the way it should: doubling the number of turns doubles the emf, and halving the time doubles it again. The direction of the induced current is not given by this magnitude alone; Lenz’s law supplies it in the next module.
+**Sanity check.** A few volts from a few milliwebers changing in under half a second is reasonable for a laboratory coil. The result scales the way it should: doubling the number of turns doubles the emf, and halving the time doubles it again.
+
+The direction of the induced current is not given by this magnitude alone; Lenz’s law supplies it in the next module.
 
 ## 5. A common mistake: confusing flux with its rate of change
 
@@ -108,7 +112,9 @@ A coil can sit in a very strong field for hours with a perfectly steady flux thr
 
 <learning-block type="mistake" title="“Big flux, big emf”">
 
-A student sees a coil in a $2\ \text{T}$ field, computes a large flux, and predicts a large induced emf. The prediction fails if the field is constant. A stationary coil in a steady field has zero emf no matter how large the flux. Conversely, a small flux that changes quickly can produce a large emf.
+A student sees a coil in a $2\ \text{T}$ field, computes a large flux, and predicts a large induced emf. The prediction fails if the field is constant. A stationary coil in a steady field has zero emf no matter how large the flux.
+
+Conversely, a small flux that changes quickly can produce a large emf.
 
 The same error appears with angles: using the angle between the field and the **plane** of the loop instead of the angle between the field and the **normal** gives $\sin\theta$ where $\cos\theta$ belongs.
 

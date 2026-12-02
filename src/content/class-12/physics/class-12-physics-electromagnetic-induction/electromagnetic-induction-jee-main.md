@@ -1,6 +1,8 @@
 ## JEE Main sprint: how to use this set
 
-This is a **50-minute, no-notes** practice paper for after you have completed the chapter. Use $g=10\ \text{m/s}^2$ where a question needs it, and take $\mu_0=4\pi\times10^{-7}\ \text{T}\cdot\text{m/A}$. Spend roughly $12$ minutes on Section A, $18$ on Section B, $8$ on Section C and $8$ on Section D, leaving $4$ minutes to review. If a question takes longer than $90$ seconds, mark it and move on.
+This is a **50-minute, no-notes** practice paper for after you have completed the chapter. Use $g=10\ \text{m/s}^2$ where a question needs it, and take $\mu_0=4\pi\times10^{-7}\ \text{T}\cdot\text{m/A}$. Spend roughly $12$ minutes on Section A, $18$ on Section B, $8$ on Section C and $8$ on Section D, leaving $4$ minutes to review.
+
+If a question takes longer than $90$ seconds, mark it and move on.
 
 The paper tests selection as much as calculation. Before writing an equation, name the quantity that is changing and choose the relation that links it to the emf. For direction questions, write down whether the flux is increasing or decreasing before choosing a current direction.
 

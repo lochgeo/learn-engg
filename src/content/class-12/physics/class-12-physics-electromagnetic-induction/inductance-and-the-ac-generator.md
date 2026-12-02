@@ -12,7 +12,9 @@ $$
 N\Phi_B=LI,
 $$
 
-where $L$ is the **self-inductance** of the coil. For a coil wound on a non-magnetic core, $L$ depends only on geometry — number of turns, area, length — and not on the current. A magnetic core can increase $L$ by a large factor, but only while the core remains below saturation.
+where $L$ is the **self-inductance** of the coil. For a coil wound on a non-magnetic core, $L$ depends only on geometry — number of turns, area, length — and not on the current.
+
+A magnetic core can increase $L$ by a large factor, but only while the core remains below saturation.
 
 Differentiate the flux linkage:
 
@@ -75,7 +77,9 @@ $$
 L=\frac{N\Phi_B}{I}=\mu_0n^2A\ell=\frac{\mu_0N^2A}{\ell}.
 $$
 
-The assumptions are the usual ones for a long solenoid: the length is much greater than the diameter, end effects are neglected, and the core is not saturated. A core of relative permeability $\mu_r$ multiplies $L$ by $\mu_r$, provided the core remains linear.
+The assumptions are the usual ones for a long solenoid: the length is much greater than the diameter, end effects are neglected, and the core is not saturated.
+
+A core of relative permeability $\mu_r$ multiplies $L$ by $\mu_r$, provided the core remains linear.
 
 ## 4. Worked example: solenoid inductance and stored energy
 
@@ -155,13 +159,15 @@ $$
 \varepsilon_0=NAB\omega.
 $$
 
-The frequency is $f=\omega/(2\pi)$. The emf is zero when $\sin\omega t=0$, which occurs when the flux is maximum (coil plane perpendicular to the field). It is maximum when $\sin\omega t=\pm1$, which occurs when the flux is zero (coil plane parallel to the field). This is the opposite of what many students expect: the emf depends on how fast the flux is changing, not on how much flux there is.
+The frequency is $f=\omega/(2\pi)$. The emf is zero when $\sin\omega t=0$, which occurs when the flux is maximum (coil plane perpendicular to the field). It is maximum when $\sin\omega t=\pm1$, which occurs when the flux is zero (coil plane parallel to the field).
+
+This is the opposite of what many students expect: the emf depends on how fast the flux is changing, not on how much flux there is.
 
 A generator with **slip rings** delivers alternating current to the external circuit. Replacing the slip rings with a split-ring commutator reverses the connections every half-turn and produces a unidirectional, pulsating output — a simple DC generator.
 
 ### Worked example: generator output
 
-A generator coil has $N=120$ turns, area $A=0.020\ \text{m}^2$, and rotates at $50\ \text{Hz}$ in a field $B=0.50\ \text{T}$. Find the peak and rms emf.
+We can now apply the generator relation to a representative coil. A generator coil has $N=120$ turns, area $A=0.020\ \text{m}^2$, and rotates at $50\ \text{Hz}$ in a field $B=0.50\ \text{T}$. Find the peak and rms emf.
 
 The angular frequency is
 

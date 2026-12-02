@@ -66,13 +66,15 @@ Now reverse the change: let the same inward field decrease. The flux into the pa
 
 ## 4. Why Lenz’s law has to be true
 
-Lenz’s law is energy conservation in disguise. Suppose the induced current helped the change instead of opposing it. Push a magnet towards a coil: the coil would attract the magnet, accelerating it, which would increase the flux faster, which would increase the current, which would pull harder. The magnet and current would grow without any external work. That is a perpetual-motion machine.
+Lenz’s law is energy conservation in disguise. Suppose the induced current helped the change instead of opposing it.
+
+Push a magnet towards a coil: the coil would attract the magnet, accelerating it, which would increase the flux faster, which would increase the current, which would pull harder. The magnet and current would grow without any external work. That is a perpetual-motion machine.
 
 In reality, pushing a magnet into a coil requires work against the magnetic repulsion. That mechanical work becomes electrical energy, and then usually heat in the coil’s resistance. Pulling the magnet out also requires work, because the coil now attracts the departing magnet. The direction of the force always resists the relative motion.
 
 ## 5. Worked example: emf, current and direction
 
-A coil has $N=100$ turns and radius $r=5.0\ \text{cm}$. It lies perpendicular to a magnetic field that points into the page. The field increases uniformly from zero to $0.20\ \text{T}$ in $0.10\ \text{s}$. The coil resistance is $2.0\ \Omega$. Find the average emf, the current, and the direction of the current.
+The next example combines the magnitude from Faraday’s law with the direction from Lenz’s law. A coil has $N=100$ turns and radius $r=5.0\ \text{cm}$. It lies perpendicular to a magnetic field that points into the page. The field increases uniformly from zero to $0.20\ \text{T}$ in $0.10\ \text{s}$. The coil resistance is $2.0\ \Omega$. Find the average emf, the current, and the direction of the current.
 
 The area is
 
@@ -101,7 +103,9 @@ $$
 
 For the direction: the external field into the page is increasing, so the induced field must point **out of the page**. Viewed from the front, the right-hand grip rule gives an **anticlockwise** current.
 
-**Sanity check.** A $1.6\ \text{V}$ emf across $2.0\ \Omega$ gives about $0.8\ \text{A}$, consistent with the calculation. The current lasts only while the field is changing. Once the field is steady at $0.20\ \text{T}$, the flux is constant and the current falls to zero.
+**Sanity check.** A $1.6\ \text{V}$ emf across $2.0\ \Omega$ gives about $0.8\ \text{A}$, consistent with the calculation.
+
+The current lasts only while the field is changing. Once the field is steady at $0.20\ \text{T}$, the flux is constant and the current falls to zero.
 
 ## 6. A useful connection: flux from area change
 
