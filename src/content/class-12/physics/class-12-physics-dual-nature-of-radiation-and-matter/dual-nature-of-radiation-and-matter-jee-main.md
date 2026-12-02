@@ -26,6 +26,8 @@ If your answer gives a threshold wavelength shorter than the incident wavelength
 
 ## Section A — 10 rapid MCQs
 
+These reward quick recognition. If a question needs more than a line of algebra, mark it and come back.
+
 ### 1. Threshold wavelength
 
 A metal has work function $2.0\ \text{eV}$. Its threshold wavelength is closest to:

@@ -1,6 +1,8 @@
 ## Metals do not give up their electrons easily
 
-In a metal, the outer (valence) electrons are shared in a “sea”, but they are still bound to the material. Pulling one out through the surface costs energy. That minimum energy is called the **work function** $\phi$ of the metal, measured in electron-volts (eV). Different metals have different $\phi$; for example, sodium is about $2.3\ \text{eV}$ and platinum about $5.6\ \text{eV}$. Electron emission is any process that supplies at least this much energy to an electron at the surface so that it escapes.
+In a metal, the outer (valence) electrons are shared in a “sea”, but they are still bound to the material. Pulling one out through the surface costs energy. That minimum energy is called the **work function** $\phi$ of the metal, measured in electron-volts (eV).
+
+Different metals have different $\phi$; for example, sodium is about $2.3\ \text{eV}$ and platinum about $5.6\ \text{eV}$. Electron emission is any process that supplies at least this much energy to an electron at the surface so that it escapes.
 
 ## 1. Four common routes to electron emission
 
@@ -13,7 +15,7 @@ All four are governed by the same idea: an electron escapes only when the energy
 
 ## 2. The photoelectric experiment
 
-A typical arrangement: a photosensitive metal plate (emitter) and a collector plate are sealed in an evacuated glass tube. Monochromatic light of known frequency $\nu$ and intensity $I$ falls on the emitter. A variable potential difference $V$ is applied between emitter and collector, and the resulting **photocurrent** is measured.
+To study photoelectric emission, we need to measure the electrons it produces. A typical arrangement: a photosensitive metal plate (emitter) and a collector plate are sealed in an evacuated glass tube. Monochromatic light of known frequency $\nu$ and intensity $I$ falls on the emitter. A variable potential difference $V$ is applied between emitter and collector, and the resulting **photocurrent** is measured.
 
 By making the collector negative relative to the emitter, electrons are repelled. The potential at which the photocurrent just falls to zero is the **stopping potential** $V_0$; it measures the maximum kinetic energy of the emitted electrons.
 
@@ -22,7 +24,7 @@ By making the collector negative relative to the emitter, electrons are repelled
 Experiments give four laws that any theory must explain.
 
 1. **Threshold frequency.** Emission occurs only if the light frequency $\nu$ is at least a minimum $\nu_0$ (the threshold frequency). Below $\nu_0$, no electrons are emitted, however intense the light. Each metal has its own $\nu_0$.
-2. **Intensity and number.** For $\nu\ge\nu_0$, the photocurrent is directly proportional to the light intensity: doubling the intensity doubles the number of photoelectrons emitted per second.
+2. **Intensity and number.** For $\nu\ge\nu_0$, the photocurrent is directly proportional to the light intensity: doubling the intensity doubles the number of **photoelectrons** (the emitted electrons) per second.
 3. **Frequency and energy.** The maximum kinetic energy of a photoelectron depends on the frequency of the light and on the metal’s work function, but **not** on the intensity.
 4. **Instantaneous emission.** There is no measurable time lag between the arrival of light and the emission of electrons, even at very low intensities.
 

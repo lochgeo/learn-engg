@@ -14,6 +14,8 @@ After this core pass, use the **JEE Main timed practice** module for a 50-minute
 
 ## First choose the tool
 
+Most lost marks in this chapter come from picking the wrong relation, not from arithmetic. Use this table as a lookup: name the quantity the question gives, then read across.
+
 | Clue in the question | Start with |
 | --- | --- |
 | Work function or threshold given | $\phi=h\nu_0=hc/\lambda_0$ |

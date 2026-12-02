@@ -22,11 +22,13 @@ $$
 n\lambda = 2d\sin\theta,
 $$
 
-where $\theta$ is the angle between the incident beam and the planes (the Bragg angle) and $n$ is the order. For the first order, $n=1$.
+where $\theta$ is the angle between the incident beam and the planes (the Bragg angle) and $n$ is the order. For the first order, $n=1$. This relation is the bridge between the crystal spacing and the wavelength we want to test.
 
 In the Davisson–Germer geometry the observed scattering angle of $50^{\circ}$ corresponds to a Bragg angle of about $65^{\circ}$ (the supplement, because the planes are oriented obliquely to the incident beam). Thus the test uses $\theta\approx 65^{\circ}$.
 
 ## 4. The verification
+
+Two independent estimates of the wavelength can now be compared: one from de Broglie, one from the crystal itself.
 
 Step 1 — de Broglie wavelength for $V=54\ \text{V}$:
 $$

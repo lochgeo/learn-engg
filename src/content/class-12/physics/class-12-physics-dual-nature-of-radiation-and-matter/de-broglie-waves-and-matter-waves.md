@@ -16,7 +16,7 @@ This is the **de Broglie wavelength**. It is not a property of the particle alon
 
 ## 1. Electrons accelerated through a potential difference
 
-An electron accelerated from rest through a potential difference $V$ gains kinetic energy $K=eV$. Its momentum is $p=\sqrt{2m_e K}=\sqrt{2m_e eV}$, so
+The most important practical case is an electron accelerated from rest through a potential difference $V$. It gains kinetic energy $K=eV$. Its momentum is $p=\sqrt{2m_e K}=\sqrt{2m_e eV}$, so
 
 $$
 \lambda=\frac{h}{\sqrt{2m_e eV}}.
@@ -67,7 +67,7 @@ which is exactly Bohr’s angular-momentum quantisation. The allowed orbits are 
 
 A matter wave has a phase velocity $v_p=\omega/k$ and a group velocity $v_g=d\omega/dk$. Using $E=h\nu$ and $p=h/\lambda$ (so $\omega=E/\hbar$, $k=p/\hbar$):
 
-- $v_p=\omega/k=E/p$. For a free particle $E=p^2/(2m)$, so $v_p=p/(2m)=v/2$ in the non-relativistic case? Wait—let us be careful. With the relativistic relation $E^2=(pc)^2+(mc^2)^2$, the phase velocity is $E/p$, which exceeds $c$; it carries no information.
+- $v_p=\omega/k=E/p$. In the non-relativistic case, $E=p^2/(2m)$, so $v_p=p/(2m)=v/2$. With the relativistic relation $E^2=(pc)^2+(mc^2)^2$, the phase velocity is still $E/p$, which exceeds $c$; it carries no information.
 - The group velocity is $v_g=dE/dp=p/m=v$, the actual speed of the particle.
 
 The particle is associated with the **group** (the envelope) of the wave, not with individual crests. The group velocity equals the classical particle velocity, which is why a wave packet follows the classical trajectory.

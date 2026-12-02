@@ -39,6 +39,8 @@ $$
 
 ## 3. What the equation predicts
 
+Each of the four experimental laws from the previous module now follows from one equation:
+
 - $K_{\max}$ is a linear function of $\nu$ with slope $h$ (Planck’s constant).
 - A graph of stopping potential $V_0$ against frequency $\nu$ is a straight line with slope $h/e$.
 - Neither $K_{\max}$ nor $V_0$ depends on intensity; intensity changes only the photocurrent.
@@ -50,7 +52,7 @@ Because a photon carries momentum $p=h/\lambda=E/c$, a beam of intensity $I$ (po
 
 ## 5. Worked example: sodium in ultraviolet light
 
-Sodium: $\phi=2.3\ \text{eV}$. Light of wavelength $\lambda=300\ \text{nm}$ falls on it.
+Sodium: $\phi=2.3\ \text{eV}$. Light of wavelength $\lambda=300\ \text{nm}$ falls on it. We want the photon energy, the maximum kinetic energy and the stopping potential in turn.
 
 Photon energy:
 $$
