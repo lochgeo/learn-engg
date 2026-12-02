@@ -55,7 +55,7 @@ A common, reliable procedure:
 3. Your thumb points along $\vec v\times\vec B$.
 4. If $q<0$, flip the direction.
 
-Equivalently, for a wire, point the thumb along the current and the fingers curl in the direction of $\vec B$ produced by that current. The same rule applies to the force on a moving charge.
+A related rule gives the field that a current produces: point your right thumb along the current, and your fingers curl in the direction of $\vec B$. For the *force* on a charge, use the $\vec v\times\vec B$ version above.
 
 ## 4. Worked example
 

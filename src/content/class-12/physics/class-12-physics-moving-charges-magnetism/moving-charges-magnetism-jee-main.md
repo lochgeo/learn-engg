@@ -340,4 +340,4 @@ Which statements are correct?
 | 9, 14 or 20 | Moving-coil galvanometer | Re-check shunt parallel, multiplier series |
 | 10, 15–18 | Crossed fields; cyclotron | Re-check $v=E/B$ and independence of period |
 
-Aim for at least 18 correct out of 20 with a written method choice for every question. Questions you solve correctly but cannot justify are revision targets, not mastered topics.<|end|><|start|>write to=assistant<|channel|>analysis<|message|>Created file successfully: src/content/class-12/physics/class-12-physics-moving-charges-magnetism/moving-charges-magnetism-jee-main.md
+Aim for at least 18 correct out of 20 with a written method choice for every question. Questions you solve correctly but cannot justify are revision targets, not mastered topics.

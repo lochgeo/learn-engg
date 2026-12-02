@@ -38,7 +38,7 @@ $$
 p = v_\parallel\,T = v_\parallel\frac{2\pi m}{|q|B}.
 $$
 
-The magnetic force never changes $v_\parallel$ or $v_\perp$ individually; it only rotates the perpendicular component.
+The magnetic force changes neither the magnitude of $v_\parallel$ nor that of $v_\perp$; it only rotates the perpendicular component.
 
 ## 3. Crossed fields: the velocity selector
 

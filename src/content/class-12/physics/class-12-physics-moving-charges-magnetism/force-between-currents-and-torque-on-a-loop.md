@@ -10,11 +10,13 @@ $$
 \frac{F}{L} = \frac{\mu_0 I_1 I_2}{2\pi d}.
 $$
 
-The force is **attractive** if the currents are in the same direction and **repulsive** if they are opposite. It follows from combining the field of one wire, $B_1=\mu_0 I_1/(2\pi d)$, with the force on the other, $F=I_2 L B_1$. The SI definition of the ampere uses this force: $1\ \text{A}$ is the current that, in two parallel conductors $1\ \text{m}$ apart in vacuum, produces a force of $2\times10^{-7}\ \text{N/m}$.
+The force is **attractive** if the currents are in the same direction and **repulsive** if they are opposite. It follows from combining the field of one wire, $B_1=\mu_0 I_1/(2\pi d)$, with the force on the other, $F=I_2 L B_1$.
+
+The SI definition of the ampere uses this force: $1\ \text{A}$ is the current that, in two parallel conductors $1\ \text{m}$ apart in vacuum, produces a force of $2\times10^{-7}\ \text{N/m}$.
 
 ## 2. Torque on a current loop
 
-A rectangular loop of area $A=Nab$? More generally, a planar loop of area $A$ carrying current $I$ in a uniform field $B$ has magnetic moment
+A rectangular loop with side lengths $a$ and $b$ has area $A=ab$. More generally, a planar loop of area $A$ carrying current $I$ in a uniform field $B$ has magnetic moment
 
 $$
 \vec m = N I \vec A,

@@ -121,4 +121,4 @@ In a radial field, $\vec B$ stays in the plane of the coil and perpendicular to 
 - Voltmeter multiplier (series): $R=V/I_g-R_g$.
 - Radial field makes the torque independent of deflection, giving a linear scale.
 
-This completes the concept modules; the review and JEE Main modules consolidate them.<|end|><|start|>write to=assistant<|channel|>analysis<|message|>Created file successfully: src/content/class-12/physics/class-12-physics-moving-charges-magnetism/moving-coil-galvanometer.md
+This completes the concept modules; the review and JEE Main modules consolidate them.

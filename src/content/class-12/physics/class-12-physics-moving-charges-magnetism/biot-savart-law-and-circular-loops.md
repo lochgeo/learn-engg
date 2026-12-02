@@ -44,7 +44,7 @@ $$
 B = \frac{\mu_0 I}{4\pi R}\,\theta,
 $$
 
-with direction perpendicular to the plane of the arc. A straight segment contributes nothing at a point on its perpendicular bisector through the midpoint? More generally, the field of a finite straight wire at perpendicular distance $a$ from its midpoint is
+with direction perpendicular to the plane of the arc. A straight segment contributes nothing to the field along its own line. More generally, the field of a finite straight wire at perpendicular distance $a$ from its midpoint is
 
 $$
 B = \frac{\mu_0 I}{4\pi a}(\sin\theta_1+\sin\theta_2),
@@ -111,7 +111,7 @@ $B=\mu_0 I R^2/[2(R^2+x^2)^{3/2}]=(4\pi\times10^{-7})(2.0)(0.05)^2/[2(0.0025+0.0
 
 <details><summary>Show the reasoning</summary>
 
-$\theta=\pi$ radians. $B=\mu_0 I\theta/(4\pi R)=(4\pi\times10^{-7})(3.0)(\pi)/(4\pi\times0.08)= (3.0\times10^{-7}\pi? )$ compute: numerator $\mu_0 I \theta = 4\pi\times10^{-7}\times3\times\pi = 12\pi^2\times10^{-7}=1.184\times10^{-5}$; denominator $4\pi R=4\pi\times0.08=1.005$; $B=1.18\times10^{-5}\ \text{T}$.
+A semicircle subtends $\theta=\pi$ radians. Numerator: $\mu_0 I\theta=4\pi\times10^{-7}\times3.0\times\pi=1.184\times10^{-5}$; denominator: $4\pi R=4\pi\times0.08=1.005$. So $B=1.184\times10^{-5}/1.005=1.18\times10^{-5}\ \text{T}$.
 
 </details>
 
