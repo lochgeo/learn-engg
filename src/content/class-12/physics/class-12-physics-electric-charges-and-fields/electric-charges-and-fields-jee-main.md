@@ -170,6 +170,8 @@ Two large parallel conducting plates carry equal and opposite surface charge den
 
 ## Section B — 5 numerical-value questions
 
+Here there are no options to eliminate, so the setup and the units matter more than ever.
+
 ### 11. Force between microcoulomb charges
 
 Charges of $+2.0\ \mu\text{C}$ and $+5.0\ \mu\text{C}$ are $0.10\ \text{m}$ apart in air. Find the force magnitude in newtons.
@@ -243,6 +245,8 @@ The maximum torque for this dipole and field is $2.4\times10^{-4}\ \text{N}\,\te
 </details>
 
 ## Section C — 3 assertion–reason questions
+
+For each pair, decide whether the Assertion and the Reason are true independently, then ask whether the Reason actually explains the Assertion.
 
 Use these options:
 
@@ -327,6 +331,8 @@ A point charge $Q$ sits at the centre of a cube. Which statements are correct?
 </details>
 
 ## Review by error, not by score
+
+Marking the paper is only useful if it changes what you do next. Find the row that matches each miss, reread that module, then retry the question without the answer.
 
 | If you missed… | Revisit | Then retry |
 | --- | --- | --- |

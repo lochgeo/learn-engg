@@ -14,7 +14,7 @@ If step 3 fails, Gauss's law is still true but it will not give $E$ by simple di
 
 ## 2. Infinite line of charge
 
-Let an infinite line carry a uniform linear charge density $\lambda$, in coulombs per metre. Take a coaxial cylinder of radius $r$ and length $L$ as the Gaussian surface.
+The first standard shape is a long line. Let an infinite line carry a uniform linear charge density $\lambda$, in coulombs per metre. Take a coaxial cylinder of radius $r$ and length $L$ as the Gaussian surface.
 
 The field must point radially away from the line (for $\lambda>0$) by symmetry. On the curved surface, $\vec E$ is parallel to $d\vec A$ and has constant magnitude; on the two flat end caps, $\vec E$ is parallel to the surface, so the flux through them is zero. Therefore
 
@@ -34,7 +34,7 @@ The field falls as $1/r$, not $1/r^2$, because the charge is spread along a line
 
 ## 3. Infinite plane sheet of charge
 
-Let a large thin sheet carry a uniform surface charge density $\sigma$, in coulombs per square metre. Take a small pillbox that crosses the sheet, with two faces of area $A$ parallel to the sheet.
+The next shape is a flat sheet, where the symmetry is planar rather than cylindrical. Let a large thin sheet carry a uniform surface charge density $\sigma$, in coulombs per square metre. Take a small pillbox that crosses the sheet, with two faces of area $A$ parallel to the sheet.
 
 By symmetry, the field is perpendicular to the sheet and points away from it on both sides if $\sigma>0$. The curved side of the pillbox is parallel to the field, so its flux is zero. Each flat face contributes $EA$, and the enclosed charge is $\sigma A$. Thus
 
@@ -58,7 +58,7 @@ Two large parallel sheets with charges $+\sigma$ and $-\sigma$ give a field $\si
 
 ## 4. Spherical shell
 
-A thin spherical shell of radius $R$ carries total charge $Q$ spread uniformly.
+The third symmetry is spherical. A thin spherical shell of radius $R$ carries total charge $Q$ spread uniformly.
 
 **Outside the shell ($r>R$).** A concentric Gaussian sphere of radius $r$ encloses all the charge:
 
@@ -96,7 +96,7 @@ where $\rho$ is the volume charge density. Inside, the field grows linearly from
 
 ## 5. Worked example: an infinite line
 
-A long wire carries a uniform linear charge density $\lambda=2.0\ \mu\text{C/m}$. Find the field $5.0\ \text{cm}$ from the wire.
+Numbers make the $1/r$ dependence concrete. A long wire carries a uniform linear charge density $\lambda=2.0\ \mu\text{C/m}$. Find the field $5.0\ \text{cm}$ from the wire.
 
 Use the line result with SI units:
 

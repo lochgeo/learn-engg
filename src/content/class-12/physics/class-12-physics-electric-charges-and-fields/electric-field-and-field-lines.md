@@ -20,7 +20,7 @@ The second form becomes useful when potential is introduced in the next chapter.
 
 ## 2. Field of a point charge
 
-For a point charge $Q$ at the origin, the force on a test charge $q_0$ at distance $r$ is $kQq_0/r^2$. Dividing by $q_0$ gives
+The simplest source is a single point charge. For a point charge $Q$ at the origin, the force on a test charge $q_0$ at distance $r$ is $kQq_0/r^2$. Dividing by $q_0$ gives
 
 $$
 E=\frac{1}{4\pi\varepsilon_0}\frac{|Q|}{r^2}.
@@ -36,7 +36,7 @@ where $\hat r$ points from the charge to the field point. The field obeys an inv
 
 ## 3. Superposition of fields
 
-Fields add as vectors:
+Real situations usually have more than one source, and then the fields add as vectors:
 
 $$
 \vec E=\vec E_1+\vec E_2+\cdots.
@@ -70,7 +70,7 @@ A field line shows the direction of the force on a positive charge at each point
 
 ## 5. Worked example: field at the midpoint of two charges
 
-Charges $q_1=+2.0\ \mu\text{C}$ and $q_2=-2.0\ \mu\text{C}$ are $0.40\ \text{m}$ apart. Find the electric field at the midpoint between them.
+A midpoint between a positive and a negative charge shows superposition at work. Charges $q_1=+2.0\ \mu\text{C}$ and $q_2=-2.0\ \mu\text{C}$ are $0.40\ \text{m}$ apart. Find the electric field at the midpoint between them.
 
 Each charge is $0.20\ \text{m}$ from the midpoint. The field due to $q_1$ has magnitude
 
@@ -91,7 +91,7 @@ directed from the positive charge towards the negative charge.
 
 ## 6. A charge in a uniform field
 
-If a particle of charge $q$ and mass $m$ sits in a uniform field $\vec E$, the electric force is $\vec F=q\vec E$ and the acceleration is
+The field earns its keep when we ask how a charge moves. If a particle of charge $q$ and mass $m$ sits in a uniform field $\vec E$, the electric force is $\vec F=q\vec E$ and the acceleration is
 
 $$
 \vec a=\frac{q\vec E}{m}.

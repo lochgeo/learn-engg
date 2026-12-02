@@ -4,7 +4,7 @@ Rub a balloon on a woollen sleeve and it will cling to a wall for hours. Nothing
 
 ## 1. Charge is quantised, conserved and additive
 
-The SI unit of charge is the **coulomb** (C). Charge comes in two signs, conventionally called positive and negative. Two positive charges repel, two negative charges repel, and a positive and a negative charge attract.
+To make charge useful, we need a unit and a few rules. The SI unit is the **coulomb** (C), and charge comes in two signs, conventionally called positive and negative. Two positive charges repel, two negative charges repel, and a positive and a negative charge attract.
 
 Charge is **quantised**: every isolated charge is an integer multiple of the elementary charge
 
@@ -28,7 +28,7 @@ electrons. Everyday charged objects hold enormous numbers of electrons but a ver
 
 ## 2. Conductors, insulators and charging
 
-In a **conductor** — a metal, graphite, or an electrolyte — some electrons are free to move through the material. In an **insulator** — glass, rubber, dry air, most plastics — electrons are bound to individual atoms or molecules. A semiconductor sits between these extremes.
+The material decides how charge can move. In a **conductor** — a metal, graphite, or an electrolyte — some electrons are free to move through the material. In an **insulator** — glass, rubber, dry air, most plastics — electrons are bound to individual atoms or molecules. A semiconductor sits between these extremes.
 
 That single difference controls how objects become charged:
 
@@ -40,7 +40,7 @@ In electrostatic equilibrium, the electric field inside a conductor is zero. If 
 
 ## 3. Coulomb's law
 
-For two point charges $q_1$ and $q_2$ separated by a distance $r$ in vacuum, the magnitude of the force on either charge is
+Knowing that charges push and pull, the next question is how hard. For two point charges $q_1$ and $q_2$ separated by a distance $r$ in vacuum, the magnitude of the force on either charge is
 
 $$
 F=\frac{1}{4\pi\varepsilon_0}\frac{|q_1q_2|}{r^2},
@@ -64,7 +64,7 @@ Coulomb's law is an **inverse-square law**. Doubling either charge doubles the f
 
 ## 4. Superposition: many charges at once
 
-For three or more charges, the force on one charge is the **vector sum** of the forces from each of the others:
+Coulomb's law handles a single pair. Real problems rarely stop at two charges, so for three or more, the force on one charge is the **vector sum** of the forces from each of the others:
 
 $$
 \vec F=\vec F_{12}+\vec F_{13}+\cdots.
@@ -74,7 +74,7 @@ Each pair obeys Coulomb's law as if the other charges were absent. A third charg
 
 ## 5. Worked example: force between two small spheres
 
-Two small charged spheres carry $q_1=+2.0\ \mu\text{C}$ and $q_2=-3.0\ \mu\text{C}$. Their centres are $30\ \text{cm}$ apart in air.
+Put the law to work on a concrete pair. Two small charged spheres carry $q_1=+2.0\ \mu\text{C}$ and $q_2=-3.0\ \mu\text{C}$. Their centres are $30\ \text{cm}$ apart in air.
 
 Convert to SI first: $q_1=2.0\times10^{-6}\ \text{C}$, $q_2=-3.0\times10^{-6}\ \text{C}$, $r=0.30\ \text{m}$. For the magnitude, use the absolute values:
 

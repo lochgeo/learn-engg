@@ -30,7 +30,7 @@ For a **closed** surface, outward flux is positive and inward flux is negative.
 
 ## 2. Flux from a point charge through a sphere
 
-Place a point charge $Q$ at the centre of a sphere of radius $r$. The field is radial and has the same magnitude everywhere on the sphere:
+The simplest calculation puts a point charge $Q$ at the centre of a sphere of radius $r$. The field is radial and has the same magnitude everywhere on the sphere:
 
 $$
 E=\frac{1}{4\pi\varepsilon_0}\frac{Q}{r^2}.
@@ -48,7 +48,7 @@ The radius cancels. This is the central result: the flux through a closed surfac
 
 ## 3. Gauss's law
 
-For **any** closed surface,
+The sphere result is a special case of a general law. For **any** closed surface,
 
 $$
 \oint \vec E\cdot d\vec A=\frac{q_{\text{encl}}}{\varepsilon_0},
@@ -88,7 +88,7 @@ A related standard case: if the same charge sits at one **corner** of a cube, on
 
 ## 5. Gauss's law and conductors
 
-Take a Gaussian surface entirely inside a conductor in electrostatic equilibrium. The field is zero everywhere on that surface, so the flux is zero. Gauss's law then gives
+One useful application returns to the conductors from the first module. Take a Gaussian surface entirely inside a conductor in electrostatic equilibrium. The field is zero everywhere on that surface, so the flux is zero. Gauss's law then gives
 
 $$
 q_{\text{encl}}=0.

@@ -13,6 +13,8 @@ After each lesson, close the explanation and redo its worked example from a blan
 
 ## First choose the tool
 
+Before calculating, read the question for the situation it describes. The table maps the usual clues to a first method.
+
 | Clue in the question | Start with |
 | --- | --- |
 | Two or more point charges and a force | Coulomb's law, then vector addition |
@@ -28,7 +30,7 @@ After each lesson, close the explanation and redo its worked example from a blan
 
 ## Mastery check
 
-Try each question without looking at the answer. Take $k=9.0\times10^9\ \text{N}\,\text{m}^2/\text{C}^2$ and $\varepsilon_0=8.85\times10^{-12}\ \text{C}^2/(\text{N}\,\text{m}^2)$.
+Try each question without looking at the answer. Work at exam pace, and write down the method you chose before doing any algebra. Take $k=9.0\times10^9\ \text{N}\,\text{m}^2/\text{C}^2$ and $\varepsilon_0=8.85\times10^{-12}\ \text{C}^2/(\text{N}\,\text{m}^2)$.
 
 ### 1. Force between two small charges
 

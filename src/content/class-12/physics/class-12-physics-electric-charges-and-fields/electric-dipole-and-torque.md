@@ -16,7 +16,9 @@ For a molecule, the dipole moment is measured as a whole and may be quoted in de
 
 ## 2. Field on the axial line
 
-Put $+q$ at $x=+a$ and $-q$ at $x=-a$, and evaluate the field at a point $P$ on the axis at distance $r$ from the centre, with $r>a$. Both fields are along the axis. The positive charge gives $kq/(r-a)^2$ pointing away from it, and the negative charge gives $kq/(r+a)^2$ pointing towards it; on the far side of the positive charge these two contributions point in opposite directions, and the positive one is larger. Thus
+Put $+q$ at $x=+a$ and $-q$ at $x=-a$, and evaluate the field at a point $P$ on the axis at distance $r$ from the centre, with $r>a$. Both fields are along the axis.
+
+The positive charge gives $kq/(r-a)^2$ pointing away from it, and the negative charge gives $kq/(r+a)^2$ pointing towards it. On the far side of the positive charge these two contributions point in opposite directions, and the positive one is larger. Thus
 
 $$
 E_{\text{axial}}=kq\left[\frac{1}{(r-a)^2}-\frac{1}{(r+a)^2}\right]
@@ -57,7 +59,7 @@ directed **opposite** to $\vec p$. At the same large distance, the axial field i
 
 ## 4. Torque on a dipole in a uniform field
 
-In a uniform field $\vec E$, the forces on the two charges are $+q\vec E$ and $-q\vec E$. They are equal and opposite, so the net force is zero. They do not share a line of action unless the dipole is aligned with the field, so they form a **couple** that tends to rotate the dipole.
+A dipole in a field feels forces, and because those forces act at different points, they can also twist it. In a uniform field $\vec E$, the forces on the two charges are $+q\vec E$ and $-q\vec E$. They are equal and opposite, so the net force is zero. They do not share a line of action unless the dipole is aligned with the field, so they form a **couple** that tends to rotate the dipole.
 
 If $\theta$ is the angle between $\vec p$ and $\vec E$, the perpendicular separation between the two forces is $2a\sin\theta$. Each force has magnitude $qE$, so the torque magnitude is
 
@@ -124,7 +126,7 @@ The equatorial field at the same distance would be half of this, $3.6\times10^4\
 
 ## 7. Dipoles in non-uniform fields
 
-In a uniform field, a dipole feels torque but no net force. In a non-uniform field, the two charges sit in regions of different field strength, so the forces no longer cancel. A dipole is then pulled towards the region of stronger field if it is aligned with the field, and pushed away if it is anti-aligned. This is why a charged rod attracts small neutral scraps of paper: the scraps become induced dipoles and are drawn into the stronger field near the rod.
+So far the field has been uniform. In a uniform field, a dipole feels torque but no net force. In a non-uniform field, the two charges sit in regions of different field strength, so the forces no longer cancel. A dipole is then pulled towards the region of stronger field if it is aligned with the field, and pushed away if it is anti-aligned. This is why a charged rod attracts small neutral scraps of paper: the scraps become induced dipoles and are drawn into the stronger field near the rod.
 
 <learning-block type="mistake" title="Dipole pitfalls">
 
