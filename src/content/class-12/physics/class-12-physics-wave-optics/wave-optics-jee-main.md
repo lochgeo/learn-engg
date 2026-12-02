@@ -1,6 +1,6 @@
 ## JEE Main timed practice: wave optics
 
-This is a **50-minute, no-notes** practice set for after you complete the chapter lessons. Spend roughly 15 minutes on Section A, 20 on Section B, 10 on Section C, and 5 on Section D. Mark a question for review after 90 seconds; do not let one calculation consume the paper.
+This is a **50-minute, no-notes** practice set for after you complete the chapter lessons. If you have not yet worked through those lessons, use the mastery check first; this set assumes you can already choose the right formula from memory. Spend roughly 15 minutes on Section A, 20 on Section B, 10 on Section C, and 5 on Section D. Mark a question for review after 90 seconds; do not let one calculation consume the paper.
 
 Use $c=3.0\times10^8\ \text{m/s}$ and take refractive indices as given. Before writing an equation, name the phenomenon: boundary bending, interference, diffraction or polarisation.
 

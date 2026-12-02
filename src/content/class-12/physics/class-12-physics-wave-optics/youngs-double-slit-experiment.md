@@ -1,6 +1,6 @@
 ## Two slits turn phase into position
 
-Young’s double-slit experiment is the canonical demonstration of light’s wave nature. A single wavefront is split by two narrow slits into two coherent sources. On a distant screen, the path difference from the two slits varies with position, so the phase difference varies too, and a pattern of bright and dark fringes appears.
+Young’s double-slit experiment is the canonical demonstration of light’s wave nature. The previous module set out when two waves reinforce or cancel; here those rules produce a visible pattern. A single wavefront is split by two narrow slits into two coherent sources. On a distant screen, the path difference from the two slits varies with position, so the phase difference varies too, and a pattern of bright and dark fringes appears.
 
 ## 1. Geometry
 

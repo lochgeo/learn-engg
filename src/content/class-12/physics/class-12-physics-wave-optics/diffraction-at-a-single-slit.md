@@ -1,6 +1,6 @@
 ## One slit is enough to spread a wave
 
-Diffraction is the spreading of a wave when it passes through an aperture or around an obstacle. In the double-slit experiment the slits were narrow; if only **one** slit of finite width is open, the wavelets from different points across that width interfere with one another. The result is not uniform illumination but a pattern of a broad central maximum with weaker side maxima.
+Diffraction is the spreading of a wave when it passes through an aperture or around an obstacle; it is the reason shadows are never perfectly sharp. In the double-slit experiment the slits were narrow; if only **one** slit of finite width is open, the wavelets from different points across that width interfere with one another. The result is not uniform illumination but a pattern of a broad central maximum with weaker side maxima.
 
 ## 1. Conditions for minima
 

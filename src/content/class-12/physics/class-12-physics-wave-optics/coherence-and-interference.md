@@ -1,5 +1,7 @@
 ## Two waves can add or cancel
 
+Interference is one of the clearest signs that light behaves as a wave, and it is the mechanism behind the fringes in Young’s experiment.
+
 When two waves meet, the displacement at each point is the sum of the individual displacements. Whether that sum is large or small depends on the phase difference, which in turn depends on path lengths, frequencies and the starting phases. **Interference** is the spatial pattern of reinforcement and cancellation that results. It is only steady if the sources are **coherent**.
 
 ## 1. Superposition
@@ -43,7 +45,9 @@ where $\delta_0$ is any initial phase difference between the sources.
 
 ## 3. Coherence
 
-Two sources are **coherent** if they have the same frequency and a constant phase difference. Ordinary light sources (sodium lamps, incandescent bulbs) emit wave trains of finite length with random phase jumps; two independent sources are **incoherent**, and their interference pattern changes too fast to observe. A single source split into two paths (as in Young’s experiment) gives coherent sources. Lasers are coherent over long times and distances.
+Two sources are **coherent** if they have the same frequency and a constant phase difference. Ordinary light sources (sodium lamps, incandescent bulbs) emit wave trains of finite length with random phase jumps; two independent sources are **incoherent**, and their interference pattern changes too fast to observe.
+
+A single source split into two paths (as in Young’s experiment) gives coherent sources. Lasers are coherent over long times and distances.
 
 Spatial coherence concerns phase correlation across a wavefront; temporal coherence concerns how long the phase stays predictable. Both matter for observing interference.
 

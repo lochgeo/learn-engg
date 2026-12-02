@@ -1,6 +1,6 @@
 ## Light is transverse, and polarisation proves it
 
-A longitudinal wave has oscillations along its direction of travel; a transverse wave has oscillations perpendicular to it. Sound in air is longitudinal and cannot be polarised. Light can be polarised, which is direct evidence that it is a transverse wave: its electric field oscillates in a plane perpendicular to the propagation direction.
+A longitudinal wave has oscillations along its direction of travel; a transverse wave has oscillations perpendicular to it. Sound in air is longitudinal and cannot be polarised. Light can be polarised, which is direct evidence that it is a transverse wave: its electric field oscillates in a plane perpendicular to the propagation direction. This module shows how polarisers and reflection reveal that direction, and how to calculate the intensity that gets through.
 
 ## 1. Unpolarised and polarised light
 

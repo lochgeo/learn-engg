@@ -16,6 +16,8 @@ After this core pass, use the optional **JEE Main timed practice** module for a 
 
 ## First choose the tool
 
+Most wave-optics errors come from choosing the wrong formula, so use this table before you start calculating.
+
 | Clue in the question | Start with |
 | --- | --- |
 | Wavefront meets a boundary; angles from the normal | Reflection: $\angle i=\angle r$; refraction: $n_1\sin i=n_2\sin r$ |

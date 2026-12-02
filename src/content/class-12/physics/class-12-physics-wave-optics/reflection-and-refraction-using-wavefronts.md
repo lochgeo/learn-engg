@@ -34,7 +34,7 @@ This is **Snell’s law**. When $v_2<v_1$ (entering a denser medium), $r<i$: the
 
 ## 3. Total internal reflection
 
-If light travels from a denser to a rarer medium ($n_1>n_2$), Snell’s law gives
+The same wave-speed reasoning explains when light cannot leave a dense medium at all. If light travels from a denser to a rarer medium ($n_1>n_2$), Snell’s law gives
 
 $$
 \sin r=\frac{n_1}{n_2}\sin i.

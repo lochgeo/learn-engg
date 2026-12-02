@@ -1,6 +1,8 @@
 ## A wavefront is where the phase is the same
 
-In ray optics, light is drawn as straight lines. That picture works when apertures and obstacles are much larger than the wavelength. When they are comparable, light bends, spreads and interferes. Wave optics starts from the idea that light is a wave: a **wavefront** is the set of all points that share the same phase at a given instant, and a **ray** is simply a line drawn perpendicular to wavefronts, pointing in the direction the wave travels. Huygens’ principle is the construction that lets a wavefront advance through space.
+In ray optics, light is drawn as straight lines. That picture works when apertures and obstacles are much larger than the wavelength. When they are comparable, light bends, spreads and interferes, and the ray picture is no longer enough.
+
+Wave optics starts from the idea that light is a wave: a **wavefront** is the set of all points that share the same phase at a given instant, and a **ray** is simply a line drawn perpendicular to wavefronts, pointing in the direction the wave travels. Huygens’ principle is the construction that lets a wavefront advance through space.
 
 ## 1. Wavefronts and rays
 
