@@ -27,6 +27,8 @@ After each lesson, close the explanation and redo its questions from a blank pag
 
 ## Mastery check
 
+These ten questions cover every method in the chapter. Work each one from a blank page before opening the reveal.
+
 Use $h=6.63\times10^{-34}\ \text{J·s}$, $e=1.6\times10^{-19}\ \text{C}$, $1/(4\pi\varepsilon_0)=9.0\times10^9$, $R_{\!H}=1.097\times10^7\ \text{m}^{-1}$, $a_0=0.529\times10^{-10}\ \text{m}$, and $g$ is not needed here.
 
 ### 1. Closest approach

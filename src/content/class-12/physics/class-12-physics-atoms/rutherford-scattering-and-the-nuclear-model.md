@@ -2,7 +2,9 @@
 
 For a decade after Thomson’s plum-pudding model, the accepted picture was a sphere of positive charge with electrons embedded in it, like raisins in a pudding. That model predicts that a fast, heavy, positively charged projectile shot through a thin foil should be deflected only slightly, because the positive charge is spread out and never concentrated.
 
-Rutherford’s group tested this by firing alpha particles (helium nuclei, charge $+2e$, mass $4\ \text{u}$) from a radium source at a gold foil only a few hundred atoms thick. Most particles passed straight through, but a small fraction were deflected through large angles, and roughly $1$ in $8000$ bounced back toward the source. A diffuse positive charge cannot produce such large deflections; the only explanation is that the atom’s positive charge and nearly all its mass are concentrated in a tiny central **nucleus**, with electrons orbiting in the surrounding empty space.
+Rutherford’s group tested this by firing alpha particles (helium nuclei, charge $+2e$, mass $4\ \text{u}$) from a radium source at a gold foil only a few hundred atoms thick. Most particles passed straight through, but a small fraction were deflected through large angles, and roughly $1$ in $8000$ bounced back toward the source.
+
+A diffuse positive charge cannot produce such large deflections. The only explanation is that the atom’s positive charge and nearly all its mass are concentrated in a tiny central **nucleus**, with electrons orbiting in the surrounding empty space.
 
 ## 1. The scattering geometry
 
@@ -41,6 +43,8 @@ Small $b$ gives large $\theta$; large $b$ gives small $\theta$. The number of pa
 A **nuclear model** of the atom therefore replaces the pudding with a heavy, tiny, positively charged core plus orbiting electrons. It explains scattering but leaves two problems for later modules: classical orbiting electrons should radiate and spiral in, and the spectrum should be continuous. Bohr resolved both with quantisation.
 
 ## 3. Worked example: distance of closest approach
+
+Now let us put the formula to work with realistic numbers.
 
 An alpha particle of kinetic energy $5.0\ \text{MeV}$ heads straight for a gold nucleus ($Z=79$). Take $1/(4\pi\varepsilon_0)=9.0\times10^9\ \text{N·m}^2/\text{C}^2$ and $e=1.6\times10^{-19}\ \text{C}$. Find the distance of closest approach.
 

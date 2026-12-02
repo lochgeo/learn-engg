@@ -44,7 +44,7 @@ Thus the Rydberg constant is not an empirical fudge; it is a combination of $m$,
 
 ## 3. The hydrogen series
 
-Grouping by the final level $n_f$:
+A series is named after where the electron lands, so the natural way to group transitions is by the final level $n_f$:
 
 | Series | $n_f$ | Region | Example line |
 | --- | --- | --- | --- |

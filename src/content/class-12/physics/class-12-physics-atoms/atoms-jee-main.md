@@ -1,6 +1,8 @@
 ## JEE Main sprint: atoms — how to use this set
 
-This is a **50-minute, no-notes** practice set for after you complete the chapter lessons. Use the constants $h=6.63\times10^{-34}\ \text{J·s}$, $e=1.6\times10^{-19}\ \text{C}$, $1/(4\pi\varepsilon_0)=9.0\times10^9\ \text{N·m}^2/\text{C}^2$, $R_{\!H}=1.097\times10^7\ \text{m}^{-1}$, $a_0=0.529\times10^{-10}\ \text{m}$, $m_e=9.11\times10^{-31}\ \text{kg}$. Spend roughly 15 minutes on Section A, 20 on Section B, 10 on Section C, and 5 on Section D. Mark a question for review after 90 seconds; do not let one calculation consume the paper.
+This is a **50-minute, no-notes** practice set for after you complete the chapter lessons. Use the constants $h=6.63\times10^{-34}\ \text{J·s}$, $e=1.6\times10^{-19}\ \text{C}$, $1/(4\pi\varepsilon_0)=9.0\times10^9\ \text{N·m}^2/\text{C}^2$, $R_{\!H}=1.097\times10^7\ \text{m}^{-1}$, $a_0=0.529\times10^{-10}\ \text{m}$, $m_e=9.11\times10^{-31}\ \text{kg}$.
+
+Spend roughly 15 minutes on Section A, 20 on Section B, 10 on Section C, and 5 on Section D. Mark a question for review after 90 seconds; do not let one calculation consume the paper.
 
 The goal is not only an answer. Before writing an equation, name the system and choose the tool: scattering geometry, Bohr orbit, energy level, spectral series, or standing wave.
 

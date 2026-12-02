@@ -1,6 +1,8 @@
 ## Why atoms emit light in lines, not colours
 
-If you pass the light from a glowing gas through a prism, you do not get a rainbow. You get a handful of bright lines at definite wavelengths — a **line spectrum**. A hot solid gives a continuous spectrum, but a gas of atoms gives lines. That single observation tells us that the internal energy of an atom is not continuous: an atom can hold only certain, discrete amounts of energy, and light is emitted or absorbed only when it jumps between these allowed amounts.
+If you pass the light from a glowing gas through a prism, you do not get a rainbow. You get a handful of bright lines at definite wavelengths — a **line spectrum**. A hot solid gives a continuous spectrum, but a gas of atoms gives lines.
+
+That single observation tells us that the internal energy of an atom is not continuous: an atom can hold only certain, discrete amounts of energy, and light is emitted or absorbed only when it jumps between these allowed amounts.
 
 ## 1. Atomic spectra
 
@@ -35,6 +37,8 @@ Bohr kept Rutherford’s nucleus but added three postulates for the electron:
 Combining postulate 2 with the Coulomb force law gives the whole hydrogen atom.
 
 ## 3. Deriving the orbit radius and speed
+
+The postulates only become useful once they predict measurable quantities. So let us extract the radius and speed of each allowed orbit.
 
 For a hydrogen-like atom of nuclear charge $+Ze$ and one electron, the centripetal force is the Coulomb attraction:
 

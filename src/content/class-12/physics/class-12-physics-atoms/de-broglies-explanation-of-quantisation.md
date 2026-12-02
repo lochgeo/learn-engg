@@ -34,6 +34,8 @@ A useful consequence: the number of wavelengths around the $n$-th orbit is $n$. 
 
 ## 3. Worked example: wavelength of an orbiting electron
 
+The claim is easy to check in the simplest case, the ground state.
+
 For hydrogen in the ground state, find the de Broglie wavelength of the electron and check that one wavelength fits the circumference.
 
 The ground-state speed is $v_1\approx2.19\times10^6\ \text{m/s}$ and the radius is $r_1=a_0=0.529\times10^{-10}\ \text{m}$.
@@ -82,7 +84,7 @@ Two wavelengths fit the $n=2$ orbit, as expected.
 $\lambda=h/(mv)$. Then $2\pi r=n h/(mv)$, so $mv(2\pi r)=n h$, i.e. $mvr=n h/(2\pi)=n\hbar$.
 </details>
 
-**C.** Why does the de Broglie wavelength of the electron decrease as $n$ increases is false — actually state how $\lambda$ changes with $n$ and explain.
+**C.** State how the de Broglie wavelength of the electron changes as $n$ increases, and explain why.
 
 <details><summary>Show the reasoning</summary>
 
