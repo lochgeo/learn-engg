@@ -32,7 +32,7 @@ Some representative values at room temperature are enough to show the enormous r
 
 The reciprocal of resistivity is the **conductivity** $\sigma=1/\rho$, measured in siemens per metre.
 
-Geometry and resistivity together have a useful consequence. If a wire is stretched so that its volume $AL$ stays constant, then $A$ falls as $L$ rises. Writing $R=\rho L/A=\rho L^2/(AL)=\rho L^2/V$, the resistance grows as the **square** of the length. Doubling the length of a stretched wire quadruples its resistance; doubling its diameter at fixed length quarters it.
+Geometry and resistivity together have a useful consequence. If a wire is stretched so that its volume $AL$ stays constant, then $A$ falls as $L$ rises. Writing $R=\rho L/A=\rho L^2/(AL)=\rho L^2/\text{volume}$, the resistance grows as the **square** of the length. Doubling the length of a stretched wire quadruples its resistance; doubling its diameter at fixed length quarters it.
 
 ## 2. How temperature changes resistance
 
@@ -57,13 +57,15 @@ $$
 
 at $80^\circ\text{C}$.
 
-The physical reason is that a hotter lattice vibrates more strongly, so electrons collide more often and $\tau$ falls. In a semiconductor the carrier density rises rapidly with temperature, which usually wins: its resistivity **falls** as it warms. Alloys such as manganin and constantan are engineered to have very small $\alpha$, which is why they are used for standard resistors and meter coils. Below a critical temperature, some materials become superconductors and their resistivity drops abruptly to zero.
+The physical reason is that a hotter lattice vibrates more strongly, so electrons collide more often and $\tau$ falls. In a semiconductor the carrier density rises rapidly with temperature, which usually wins: its resistivity **falls** as it warms.
+
+Alloys such as manganin and constantan are engineered to have very small $\alpha$, which is why they are used for standard resistors and meter coils. Below a critical temperature, some materials become superconductors and their resistivity drops abruptly to zero.
 
 The linear formula is an approximation. It fails near melting, over very wide temperature ranges, and wherever $\alpha$ itself changes with temperature.
 
 ## 3. Electrical power and energy
 
-When charge $\Delta Q$ moves through a potential difference $V$, the electrical energy transferred is $\Delta Q\,V$. If this happens in time $\Delta t$, the power is
+Resistance and current describe how a device constrains charge; power describes the rate at which energy is transferred. When charge $\Delta Q$ moves through a potential difference $V$, the electrical energy transferred is $\Delta Q\,V$. If this happens in time $\Delta t$, the power is
 
 $$
 P=\frac{\Delta Q\,V}{\Delta t}=VI.

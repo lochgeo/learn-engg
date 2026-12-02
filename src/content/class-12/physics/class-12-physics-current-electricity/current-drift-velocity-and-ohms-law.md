@@ -4,7 +4,7 @@ Close a switch and a lamp across the room lights almost at once. The free electr
 
 ## 1. Current and current density
 
-If charge $\Delta Q$ crosses a chosen cross-section of a conductor in time $\Delta t$, the average current is
+Everything in this chapter starts from one definition. If charge $\Delta Q$ crosses a chosen cross-section of a conductor in time $\Delta t$, the average current is
 
 $$
 I=\frac{\Delta Q}{\Delta t}.
@@ -26,7 +26,9 @@ with SI unit $\text{A/m}^2$. It points along the conventional current. For a uni
 
 ## 2. Drift velocity
 
-Free electrons in a metal move rapidly in random directions, with speeds around $10^6\ \text{m/s}$, but the random directions cancel and there is no net flow. When an electric field $\vec E$ is applied, each electron also accelerates in the direction opposite to $\vec E$ between collisions. Collisions with the lattice randomise the motion, so the electron does not accelerate without limit; it acquires a small average velocity along the wire called the **drift velocity** $\vec v_d$.
+Free electrons in a metal move rapidly in random directions, with speeds around $10^6\ \text{m/s}$, but the random directions cancel and there is no net flow.
+
+When an electric field $\vec E$ is applied, each electron also accelerates in the direction opposite to $\vec E$ between collisions. Collisions with the lattice randomise the motion, so the electron does not accelerate without limit; it acquires a small average velocity along the wire called the **drift velocity** $\vec v_d$.
 
 To relate drift velocity to current, count the charge crossing a section. Suppose $n$ carriers per unit volume each carry charge magnitude $e$ and drift with speed $v_d$. In time $\Delta t$ they move a distance $v_d\Delta t$, so all carriers inside a cylinder of length $v_d\Delta t$ cross the section:
 
@@ -46,7 +48,7 @@ Because $n$ is enormous in a metal, a small drift speed still means a large curr
 
 ## 3. Ohm's law
 
-For many conductors at constant temperature, the potential difference across the conductor is proportional to the current through it:
+Drift describes the current inside a conductor; Ohm's law relates that current to the voltage across it. For many conductors at constant temperature, the potential difference across the conductor is proportional to the current through it:
 
 $$
 V\propto I \qquad\Longrightarrow\qquad V=IR.
@@ -62,7 +64,7 @@ A graph of $V$ against $I$ for an ohmic conductor at fixed temperature is a stra
 
 ## 4. Where resistance comes from
 
-Between collisions, an electron of mass $m$ has acceleration $a=eE/m$. If the average time between collisions is $\tau$, called the **relaxation time**, the drift speed reached is of order
+The resistance $R$ in $V=IR$ is not a fundamental constant; it emerges from the microscopic motion of the carriers. Between collisions, an electron of mass $m$ has acceleration $a=eE/m$. If the average time between collisions is $\tau$, called the **relaxation time**, the drift speed reached is of order
 
 $$
 v_d=\frac{eE\tau}{m}.
@@ -111,6 +113,8 @@ $$
 **Sanity check.** The drift speed is about $0.15\ \text{mm/s}$, so a given electron takes roughly $1/(1.5\times10^{-4})\approx6.7\times10^{3}\ \text{s}$, nearly two hours, to move one metre along the wire. The lamp still lights immediately because the field, not a particular electron, travels quickly through the circuit.
 
 ## 6. A reliable calculation routine
+
+These steps keep the two pictures—carrier motion and circuit behaviour—in order.
 
 1. List $I$, $A$, $n$ and the carrier charge; convert every area to $\text{m}^2$. Remember $1\ \text{mm}^2=10^{-6}\ \text{m}^2$.
 2. Use $I=nAev_d$ for carrier motion and $V=IR$ for the circuit as a whole.

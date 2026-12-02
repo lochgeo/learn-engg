@@ -4,7 +4,7 @@ Switch on a car's starter motor and the headlights often dim for a moment. The b
 
 ## 1. Series: one path for the current
 
-When resistors are connected one after another, the same current passes through each, because charge has nowhere else to go. The potential differences add:
+Two basic connections cover most networks. When resistors are connected one after another, the same current passes through each, because charge has nowhere else to go. The potential differences add:
 
 $$
 V=V_1+V_2+\cdots=I(R_1+R_2+\cdots).
@@ -48,7 +48,9 @@ $$
 R_{\text{eq}}=\frac{R_1R_2}{R_1+R_2}.
 $$
 
-The parallel equivalent is always **smaller** than the smallest branch resistance. That may feel counter-intuitive, but each added branch gives charge another route. The current divides in inverse proportion to resistance: the smaller branch resistance carries more current. For two branches,
+The parallel equivalent is always **smaller** than the smallest branch resistance. That may feel counter-intuitive, but each added branch gives charge another route.
+
+The current divides in inverse proportion to resistance: the smaller branch resistance carries more current. For two branches,
 
 $$
 I_1=\frac{R_2}{R_1+R_2}I,
@@ -84,7 +86,9 @@ $$
 P=\frac{\varepsilon^2R}{(R+r)^2}.
 $$
 
-For a fixed emf and internal resistance, this is largest when the external resistance equals the internal resistance, $R=r$. The **maximum-power transfer** value is $P_{\max}=\varepsilon^2/(4r)$. This is the condition for maximum power in the load, not for maximum efficiency: at $R=r$ half the power is wasted inside the source. Power grids therefore do not operate at this condition.
+For a fixed emf and internal resistance, this is largest when the external resistance equals the internal resistance, $R=r$. The **maximum-power transfer** value is $P_{\max}=\varepsilon^2/(4r)$.
+
+This is the condition for maximum power in the load, not for maximum efficiency: at $R=r$ half the power is wasted inside the source. Power grids therefore do not operate at this condition.
 
 ## 5. Combining cells
 

@@ -4,7 +4,9 @@ A voltmeter measures a potential difference by drawing a small current, so it in
 
 ## 1. The Wheatstone bridge
 
-Four resistances $P$, $Q$, $R$ and $S$ form a quadrilateral. A battery is connected across one diagonal, and a galvanometer across the other. Label the left node $A$, the right node $C$, with $B$ between $P$ and $Q$ and $D$ between $R$ and $S$. The battery drives current from $A$ to $C$ along both upper and lower paths; the galvanometer connects $B$ to $D$.
+Four resistances $P$, $Q$, $R$ and $S$ form a quadrilateral. A battery is connected across one diagonal, and a galvanometer across the other.
+
+Label the left node $A$, the right node $C$, with $B$ between $P$ and $Q$ and $D$ between $R$ and $S$. The battery drives current from $A$ to $C$ along both upper and lower paths; the galvanometer connects $B$ to $D$.
 
 The bridge is **balanced** when the galvanometer shows no deflection, which means no current flows through it and therefore $V_B=V_D$.
 
@@ -88,7 +90,9 @@ $$
 \varepsilon=k\,l.
 $$
 
-The potentiometer therefore measures the emf itself, not a terminal voltage reduced by internal resistance. Its accuracy depends on a uniform wire, a steady driver current, clean contacts and the requirement that the driver's emf exceeds the emf being measured.
+The potentiometer therefore measures the emf itself, not a terminal voltage reduced by internal resistance.
+
+Its accuracy depends on a uniform wire, a steady driver current, clean contacts and the requirement that the driver's emf exceeds the emf being measured.
 
 The same null idea compares two cells. If they balance at lengths $l_1$ and $l_2$ under the same potential gradient,
 

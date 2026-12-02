@@ -17,6 +17,8 @@ Save the optional **JEE Main timed practice** for a separate session. Its purpos
 
 ## First choose the tool
 
+Use the wording of the question to pick the relation before substituting any numbers.
+
 | Clue in the question | Start with |
 | --- | --- |
 | Charge and time are given | $I=Q/t$ |

@@ -6,6 +6,8 @@ Before writing an equation, name the tool: charge flow, drift, resistivity, powe
 
 ## Conditions and formula sheet
 
+The table below collects the relations you should be able to recall without notes.
+
 | Quantity or situation | Relation | Check before using it |
 | --- | --- | --- |
 | Steady current | $I=Q/t$ | Time in seconds; charge in coulombs. |

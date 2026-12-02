@@ -22,7 +22,9 @@ $$
 \sum \Delta V=0.
 $$
 
-The rule follows from the conservative nature of the electrostatic field: after a complete trip, a charge returns to the same potential. A source's emf is the non-electrostatic work per unit charge that raises the charge's potential inside the source, so it appears as a potential rise when traversed in the direction of the emf.
+The rule follows from the conservative nature of the electrostatic field: after a complete trip, a charge returns to the same potential.
+
+A source's emf is the non-electrostatic work per unit charge that raises the charge's potential inside the source, so it appears as a potential rise when traversed in the direction of the emf.
 
 Use one sign convention and apply it without exception. A workable one is:
 
