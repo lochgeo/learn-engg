@@ -26,7 +26,7 @@ $$
 v_C=I_0X_C\sin\left(\omega t-\frac{\pi}{2}\right).
 $$
 
-The source voltage is the sum $v=v_R+v_L+v_C$, but the three terms cannot be added as ordinary numbers because they peak at different times. Draw them as phasors with the current along the reference direction:
+The source voltage is the sum $v=v_R+v_L+v_C$, but the three terms cannot be added as ordinary numbers because they peak at different times. Draw them as phasors of their peak values, with the current along the reference direction:
 
 - $V_R$ lies along $I$;
 - $V_L$ is $90^\circ$ ahead of $I$;

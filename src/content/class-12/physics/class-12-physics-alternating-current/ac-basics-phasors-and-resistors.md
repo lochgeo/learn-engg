@@ -1,6 +1,6 @@
 ## The supply that keeps changing its mind
 
-A battery pushes charge one way with a steady emf. The mains supply does not. Its emf rises, falls, reverses, and repeats, completing fifty full cycles every second in India. A filament lamp on this supply looks perfectly steady because the filament cannot cool and reheat within a hundredth of a second; the light output is an average over many cycles. That gap between the instantaneous behaviour and what we actually measure is the central problem of alternating current.
+A battery pushes charge one way with a steady emf (electromotive force). The mains supply does not. Its emf rises, falls, reverses, and repeats, completing fifty full cycles every second in India. A filament lamp on this supply looks perfectly steady because the filament cannot cool and reheat within a hundredth of a second; the light output is an average over many cycles. That gap between the instantaneous behaviour and what we actually measure is the central problem of alternating current.
 
 An alternating voltage or current is one whose direction reverses periodically. The most important case, produced by a coil rotating at constant speed in a magnetic field, is sinusoidal:
 
@@ -23,7 +23,7 @@ The same notation applies to current, with $I_0$ as the peak. Because a sine wav
 
 ## 2. RMS: the value that heats like a battery
 
-The heating power in a resistor depends on the square of the current, $i^2R$, so the square never changes sign. Average the square over one cycle:
+The heating power in a resistor depends on the square of the instantaneous current $i$, namely $i^2R$, so the square never changes sign. Average the square over one cycle:
 
 $$
 i^2=I_0^2\sin^2\omega t
@@ -73,7 +73,7 @@ The absolute phase $\phi$ depends on where you set $t=0$, so it has no physical 
 
 ## 4. A resistor on an alternating supply
 
-For a pure resistor, Ohm’s law holds at every instant:
+With the phasor picture in hand, we can analyse the simplest element. For a pure resistor, Ohm’s law holds at every instant:
 
 $$
 v=iR.

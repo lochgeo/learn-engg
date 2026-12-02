@@ -35,7 +35,7 @@ Keep the optional **JEE Main timed practice** for a separate sitting. Its purpos
 
 ## Mastery check
 
-Try each question without looking at the answer. Use $g=10\ \text{m/s}^2$ where relevant; the questions below do not need it.
+Work through the questions in order, without looking at the answers. Use $g=10\ \text{m/s}^2$ where relevant, though none of the questions below needs it.
 
 ### 1. Peak, rms and instantaneous value
 

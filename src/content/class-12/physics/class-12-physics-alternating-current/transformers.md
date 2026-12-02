@@ -6,7 +6,7 @@ The transformer is one of the reasons AC won the early battle over DC for power 
 
 ## 1. Construction and principle
 
-A transformer has two coils wound on a common **laminated soft-iron core**. The coil connected to the supply is the **primary**; the coil connected to the load is the **secondary**. The core provides a low-reluctance path so that most of the magnetic flux produced by the primary also links the secondary.
+A transformer has two coils wound on a common **laminated soft-iron core**. The coil connected to the supply is the **primary**; the coil connected to the load is the **secondary**. The core provides a low-reluctance path — an easy route for magnetic flux — so that most of the flux produced by the primary also links the secondary.
 
 The sequence is:
 

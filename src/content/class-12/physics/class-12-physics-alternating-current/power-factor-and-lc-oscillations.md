@@ -46,7 +46,7 @@ This confirms that only the resistance dissipates energy. The inductor and capac
 
 ## 2. Active, reactive and apparent power
 
-Three related quantities are worth separating:
+The average power is only part of the story. Three related quantities are worth separating:
 
 $$
 S=V_{\text{rms}}I_{\text{rms}}

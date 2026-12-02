@@ -18,7 +18,7 @@ $$
 \frac{di}{dt}=\frac{V_0}{L}\sin\omega t,
 $$
 
-and integrating in the steady state gives
+and integrating in the steady state (after any switch-on transient has died away) gives
 
 $$
 i=-\frac{V_0}{\omega L}\cos\omega t
@@ -45,7 +45,7 @@ $$
 
 It looks like Ohm’s law, but $X_L$ is not a resistance. It depends on frequency and it does not turn electrical energy into heat.
 
-The lag has a physical reading. When the current tries to rise, the changing magnetic flux induces a back emf that opposes the rise; when the current tries to fall, the induced emf tries to keep it going. The current is always playing catch-up with the driving voltage.
+The lag has a physical explanation. When the current tries to rise, the changing magnetic flux induces a back emf that opposes the rise; when the current tries to fall, the induced emf tries to keep it going. The current is always playing catch-up with the driving voltage.
 
 ## 2. The capacitor: current leads the voltage
 

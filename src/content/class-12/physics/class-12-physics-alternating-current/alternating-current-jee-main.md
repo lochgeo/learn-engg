@@ -8,6 +8,8 @@ All voltages and currents are rms unless a question says otherwise. No question 
 
 ## Conditions sheet
 
+Use this sheet while you practise; in the exam you should be able to recall it from memory.
+
 | Situation | Formula | Check before using it |
 | --- | --- | --- |
 | Peak and rms of a sine wave | $V_{\text{rms}}=V_0/\sqrt2$ | Valid only for a sinusoid; not for a square or distorted wave. |
