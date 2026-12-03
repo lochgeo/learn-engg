@@ -16,6 +16,8 @@ After this core pass, use the **JEE Main timed practice** module for a 50-minute
 
 ## First choose the tool
 
+Before you calculate, decide which tool the question is asking for. The clues below point to the right starting formula.
+
 | Clue in the question | Start with |
 | --- | --- |
 | Two half-reactions, standard states | $E^\circ_\text{cell}=E^\circ_\text{cathode}-E^\circ_\text{anode}$; $\Delta G^\circ=-nFE^\circ$ |
@@ -148,4 +150,4 @@ You are ready to move on when you can:
 - choose and justify a corrosion-protection method using reduction potentials;
 - check that an answer has the right sign, units and physical magnitude.
 
-If one item still feels shaky, revisit that module and redo its questions without the reveal.<|end|><|start|>write to=assistant<|channel|>analysis<|message|>Created file successfully: src/content/class-12/chemistry/class-12-chemistry-electrochemistry/electrochemistry-review.md
+If one item still feels shaky, revisit that module and redo its questions without the reveal.

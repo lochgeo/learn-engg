@@ -31,6 +31,8 @@ The $\mathrm{Fe^{2+}}$ and $\mathrm{OH^-}$ combine to form $\mathrm{Fe(OH)_2}$, 
 
 ## 4. Prevention
 
+Every method works in one of two ways: block the reactants from the metal, or redirect the electrochemistry so the metal is no longer the anode.
+
 - **Barrier protection**: paint, oil, grease, plastic coatings — keep oxygen and water away. Requires maintenance; a scratch can localise corrosion.
 - **Galvanising**: coat iron with zinc. Zinc is more reactive ($E^\circ_\mathrm{Zn^{2+}/Zn}=-0.76\ \text{V}$) and corrodes sacrificially; even a scratch is protected because zinc becomes the anode.
 - **Tinning**: coat with tin. Tin is less reactive, so it protects only while intact; a scratch exposes iron, which then corrodes faster (iron becomes the anode).

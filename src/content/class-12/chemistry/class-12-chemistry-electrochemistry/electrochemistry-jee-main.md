@@ -6,6 +6,8 @@ The goal is not only an answer. Before writing an equation, name the process: ce
 
 ## Conditions sheet
 
+Keep this table beside you as you work — it condenses the whole chapter into one view.
+
 | Situation | Start with | Check before using it |
 | --- | --- | --- |
 | Standard cell emf | $E^\circ_\text{cell}=E^\circ_\text{cathode}-E^\circ_\text{anode}$ | Both values are reduction potentials; result positive for galvanic. |

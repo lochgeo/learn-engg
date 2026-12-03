@@ -44,6 +44,8 @@ Advantages: high efficiency (no Carnot limit, since it is not heat-engine based)
 
 ## 4. Comparison
 
+Putting the designs side by side makes the trade-offs clear.
+
 | Type | Rechargeable? | Typical voltage (V) | Key limitation |
 | --- | --- | --- | --- |
 | Dry cell | no | 1.5 | voltage sags; leaks |

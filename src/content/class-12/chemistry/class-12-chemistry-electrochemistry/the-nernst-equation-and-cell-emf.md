@@ -4,7 +4,7 @@ A standard cell potential $E^\circ_\text{cell}$ applies only when all solutes ar
 
 ## 1. Deriving the Nernst equation
 
-For a reaction, $\Delta G=\Delta G^\circ+RT\ln Q$. Since $\Delta G=-nFE$ and $\Delta G^\circ=-nFE^\circ$,
+Start from the Gibbs energy relation you already know for a reaction: $\Delta G=\Delta G^\circ+RT\ln Q$. Since $\Delta G=-nFE$ and $\Delta G^\circ=-nFE^\circ$,
 
 $$
 -nFE=-nFE^\circ+RT\ln Q.
@@ -47,7 +47,7 @@ Because the product ion is relatively dilute, the forward reaction is slightly m
 
 ## 4. Equilibrium constant from $E^\circ$
 
-At equilibrium the net reaction stops, so $E=0$ and $Q=K$. Substituting into the Nernst equation:
+A cell stops delivering current at equilibrium, which gives a neat link between $E^\circ$ and $K$. At equilibrium the net reaction stops, so $E=0$ and $Q=K$. Substituting into the Nernst equation:
 
 $$
 0=E^\circ-\frac{RT}{nF}\ln K
@@ -61,7 +61,7 @@ For the Daniel cell, $\log_{10}K=2(1.10)/0.059=37.3$, so $K\approx2\times10^{37}
 
 ## 5. Concentration cells
 
-If both electrodes are the same metal but the ion concentrations differ, $E^\circ_\text{cell}=0$ and the entire emf comes from the concentration difference:
+So far the two electrodes have been different metals. If both electrodes are the same metal but the ion concentrations differ, $E^\circ_\text{cell}=0$ and the entire emf comes from the concentration difference:
 
 $$
 E=-\frac{0.059}{n}\log_{10}Q.

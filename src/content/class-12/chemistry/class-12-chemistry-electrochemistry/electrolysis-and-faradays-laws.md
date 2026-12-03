@@ -11,7 +11,7 @@ An electrolytic cell has two electrodes in an electrolyte, connected to a DC sou
 
 Ions migrate: cations to the cathode, anions to the anode. The external voltage must exceed the cell’s decomposition potential. Products depend on the electrolyte and on competing reactions (overpotential).
 
-Examples:
+Two familiar cases show how the electrolyte decides the products:
 
 - Molten NaCl: $\mathrm{Na^+}$ reduced to Na at cathode; $\mathrm{Cl^-}$ oxidised to $\mathrm{Cl_2}$ at anode.
 - Aqueous NaCl: at cathode water is reduced to $\mathrm{H_2}$ (Na is too reactive); at anode $\mathrm{Cl^-}$ is oxidised to $\mathrm{Cl_2}$ if concentrated, otherwise water to $\mathrm{O_2}$.
@@ -38,7 +38,7 @@ $$
 
 ## 3. Faraday’s second law
 
-When the same charge passes through different electrolytes, the masses deposited are proportional to their **equivalent masses** $M/n$:
+The first law fixes how much material a given charge deposits. The second law lets you compare different electrolytes. When the same charge passes through different electrolytes, the masses deposited are proportional to their **equivalent masses** $M/n$:
 
 $$
 \frac{m_1}{m_2}=\frac{M_1/n_1}{M_2/n_2}.

@@ -30,6 +30,8 @@ In SI ($c$ in mol m$^{-3}$, $\kappa$ in S m$^{-1}$), $\Lambda_m=\kappa/c$ in S m
 
 ## 3. Variation with concentration
 
+How $\Lambda_m$ changes with concentration is a fingerprint of the electrolyte type.
+
 - **Strong electrolytes** (KCl, NaCl, HCl) are fully dissociated; $\Lambda_m$ increases slowly on dilution because ion–ion interactions weaken (Kohlrausch: $\Lambda_m=\Lambda^\circ_m-A\sqrt{c}$).
 - **Weak electrolytes** (CH$_3$COOH, NH$_4$OH) are only partly dissociated; on dilution the degree of dissociation rises sharply, so $\Lambda_m$ increases steeply.
 
@@ -72,6 +74,8 @@ $$
 This is a classic experimental route to $K_a$ without pH measurement.
 
 ## 6. Worked examples
+
+The three examples below move from a strong electrolyte to a weak acid, then to a single ion’s contribution.
 
 **Example 1 — cell constant and conductivity.** A cell with electrodes $1.0\ \text{cm}$ apart and area $1.0\ \text{cm}^2$ has cell constant $l/A=1.0\ \text{cm}^{-1}$. The resistance of $0.10\ \text{M}$ KCl in it is $77.6\ \Omega$. Then $G=1/77.6=0.0129\ \text{S}$ and $\kappa=G\times(l/A)=0.0129\ \text{S cm}^{-1}$, close to the tabulated $0.01288\ \text{S cm}^{-1}$. The molar conductivity is $\Lambda_m=1000\kappa/c=1000(0.0129)/0.10=129\ \text{S cm}^2\text{ mol}^{-1}$.
 

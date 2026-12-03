@@ -1,6 +1,8 @@
 ## Electricity from chemistry, and chemistry from electricity
 
-A redox reaction that is thermodynamically spontaneous can be made to do electrical work if its oxidation and reduction half-reactions are physically separated and connected by a wire. The device that does this is a **galvanic (voltaic) cell**. Run in the opposite direction, the same hardware uses an external power supply to force a non-spontaneous reaction — an **electrolytic cell**. This module sets up the vocabulary, the cell notation and the way electrode potentials are combined.
+A redox reaction that is thermodynamically spontaneous can be made to do electrical work if its oxidation and reduction half-reactions are physically separated and connected by a wire. The device that does this is a **galvanic (voltaic) cell**. Run in the opposite direction, the same hardware uses an external power supply to force a non-spontaneous reaction — an **electrolytic cell**. The reward is a voltage you can measure and use, the same principle behind every battery.
+
+This module sets up the vocabulary, the cell notation and the way electrode potentials are combined, then puts them to work on the classic zinc–copper cell.
 
 ## 1. Half-reactions, electrodes and electron flow
 
@@ -62,7 +64,7 @@ A more positive $E^\circ$ means a stronger tendency to be reduced; the species o
 
 ## 5. Combining potentials
 
-For a cell written with anode on the left and cathode on the right,
+We now have individual electrode potentials. To find the emf of a cell, combine the two electrodes that make it up. For a cell written with anode on the left and cathode on the right,
 
 $$
 E^\circ_\text{cell}=E^\circ_\text{cathode}-E^\circ_\text{anode},
@@ -80,7 +82,7 @@ where $n$ is the number of electrons transferred in the balanced overall reactio
 
 ## 6. Worked example
 
-Find $E^\circ_\text{cell}$ and $\Delta G^\circ$ for
+Let us apply the method to a cell that pairs zinc with silver. Find $E^\circ_\text{cell}$ and $\Delta G^\circ$ for
 
 $$
 \mathrm{Zn(s)\,|\,Zn^{2+}(aq)\,||\,Ag^+(aq)\,|\,Ag(s)}.
