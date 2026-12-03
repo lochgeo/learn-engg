@@ -6,7 +6,9 @@ A single amino acid is a small, fairly ordinary molecule. Join a few dozen to a 
 
 A standard $\alpha$-amino acid has a central carbon bonded to an amino group ($-NH_2$), a carboxyl group ($-COOH$), a hydrogen and a side chain $R$ that distinguishes one amino acid from another. Proline is the exception: its side chain loops back to the nitrogen, making it an imino acid.
 
-Twenty amino acids are encoded by the genetic code. They are grouped as **essential** (the body cannot make them, so they must be eaten — for example leucine, lysine and tryptophan) and **non-essential** (they can be synthesised). Both kinds carry an amino group and a carboxyl group, so in the solid state and in neutral solution they exist as **zwitterions**, with $-NH_3^+$ and $-COO^-$ and no net charge.
+Twenty amino acids are encoded by the genetic code. They are grouped as **essential** (the body cannot make them, so they must be eaten — for example leucine, lysine and tryptophan) and **non-essential** (they can be synthesised).
+
+Both kinds carry an amino group and a carboxyl group, so in the solid state and in neutral solution they exist as **zwitterions**, with $-NH_3^+$ and $-COO^-$ and no net charge.
 
 Because the two groups can each gain or lose a proton, amino acids are **amphoteric**. At the **isoelectric point** ($pI$) the net charge is zero and the molecule migrates in neither direction in an electric field. Below the $pI$ it is net positive; above it, net negative.
 
@@ -43,13 +45,15 @@ An **enzyme** is a biological catalyst — in almost all cases a globular protei
 
 Two models describe the fit. The lock-and-key model pictures a rigid match; the more accurate **induced-fit** model has the active site change shape when the substrate binds. Either way, specificity follows: an enzyme acts on one substrate or one class of closely related substrates.
 
-An enzyme lowers the activation energy $E_a$ by stabilising the transition state. It speeds up both forward and reverse reactions, so it **does not change the equilibrium constant or $\Delta G$**, and it is **not consumed**. It can be inhibited, and it works best at an optimum pH and temperature; away from the optimum the rate drops, and high temperature denatures the protein.
+An enzyme lowers the activation energy $E_a$ by stabilising the transition state. It speeds up both forward and reverse reactions, so it **does not change the equilibrium constant or $\Delta G$**, and it is **not consumed**.
+
+It can be inhibited, and it works best at an optimum pH and temperature; away from the optimum the rate drops, and high temperature denatures the protein.
 
 Some enzymes need a non-protein **cofactor**: a metal ion such as $Zn^{2+}$ or $Mg^{2+}$, or an organic **coenzyme** often derived from a vitamin. The inactive protein alone is the apoenzyme; protein plus cofactor is the active holoenzyme.
 
 ## 6. Deriving the rate law
 
-For the simplest scheme
+The derivation starts from the simplest possible mechanism:
 
 $$
 E+S \;\rightleftharpoons\; ES \;\rightarrow\; E+P,

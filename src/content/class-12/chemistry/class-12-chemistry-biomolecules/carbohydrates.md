@@ -1,6 +1,8 @@
 ## More than "hydrates of carbon"
 
-The sugar in ripe fruit and the cellulose in a cotton shirt share a superficial formula pattern: carbon combined with hydrogen and oxygen in roughly $1:2:1$. That is why the family was once called the "hydrates of carbon", $C_n(H_2O)_m$. The name is a first guess, not a definition. Deoxyribose ($C_5H_{10}O_4$) and rhamnose ($C_6H_{12}O_5$) do not fit the pattern yet are carbohydrates, while a few compounds that do fit it are not.
+The sugar in ripe fruit and the cellulose in a cotton shirt share a superficial formula pattern: carbon combined with hydrogen and oxygen in roughly $1:2:1$. That is why the family was once called the "hydrates of carbon", $C_n(H_2O)_m$.
+
+The name is a first guess, not a definition. Deoxyribose ($C_5H_{10}O_4$) and rhamnose ($C_6H_{12}O_5$) do not fit the pattern yet are carbohydrates, while a few compounds that do fit it are not.
 
 The structural definition is what matters: a **carbohydrate** is a polyhydroxy aldehyde, a polyhydroxy ketone, or a substance that hydrolyses to one of these. Many $-OH$ groups plus one carbonyl group explain the water solubility, the ring formation, the sweetness and the ability to link into polymers.
 
@@ -12,11 +14,11 @@ The structural definition is what matters: a **carbohydrate** is a polyhydroxy a
 | Disaccharide | two monosaccharides joined | gives two monosaccharides | sucrose, maltose, lactose |
 | Polysaccharide | many monosaccharides joined | gives many monosaccharides | starch, cellulose, glycogen |
 
-Two further labels describe a monosaccharide. If the carbonyl is at the end of the chain it is an **aldose** (glucose); if it is inside the chain it is a **ketose** (fructose). The carbon count gives the rest of the name: triose (3 C), tetrose (4 C), pentose (5 C), hexose (6 C). Glucose is therefore an aldohexose and fructose a ketohexose, even though both have formula $C_6H_{12}O_6$ — they are structural isomers.
+Within the monosaccharide family, two further labels describe each sugar. If the carbonyl is at the end of the chain it is an **aldose** (glucose); if it is inside the chain it is a **ketose** (fructose). The carbon count gives the rest of the name: triose (3 C), tetrose (4 C), pentose (5 C), hexose (6 C). Glucose is therefore an aldohexose and fructose a ketohexose, even though both have formula $C_6H_{12}O_6$ — they are structural isomers.
 
 ## 2. Chiral centres and the $2^n$ count
 
-Open-chain glucose has an aldehyde at C1, then four carbons C2–C5 each carrying $-H$ and $-OH$, and a $CH_2OH$ at C6. Those four internal carbons are **chiral centres**: four stereogenic centres give a maximum of
+Open-chain glucose has an aldehyde at C1, then four carbons C2–C5 each carrying $-H$ and $-OH$, and a $CH_2OH$ at C6. Those four internal carbons are **chiral centres**, each bonded to four different groups. Four such centres give a maximum of
 
 $$
 \text{number of stereoisomers}=2^n=2^4=16,
@@ -50,6 +52,8 @@ A **glycosidic bond** joins the anomeric carbon of one sugar to an $-OH$ of anot
 In sucrose **both** anomeric carbons are tied up in the bond, so no ring can open to expose an aldehyde. That is why sucrose is non-reducing, while maltose and lactose each retain one free anomeric carbon.
 
 ## 5. Polysaccharides
+
+The same glucose monomer can build very different polymers.
 
 - **Starch** is the plant storage polymer. Amylose is largely linear with $\alpha(1\to4)$ links; amylopectin adds $\alpha(1\to6)$ branch points roughly every 24–30 glucose units.
 - **Cellulose** is the structural polymer of plant cell walls: linear chains joined by $\beta(1\to4)$ links. Human digestive enzymes recognise $\alpha$ links, not $\beta$ links, so cellulose passes through as dietary fibre.

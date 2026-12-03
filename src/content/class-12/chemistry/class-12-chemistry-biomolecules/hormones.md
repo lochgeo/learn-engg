@@ -1,6 +1,8 @@
 ## Chemical messages with a destination
 
-A hormone is a chemical messenger made by an endocrine gland, released into the blood and carried to **target cells** that carry the matching receptor. The message is not nutrition and not information in the genetic sense; it is a regulation signal. Insulin tells cells to take up glucose; adrenaline prepares the body for sudden effort. Same molecule, different tissues respond according to the receptors they display.
+A hormone is a chemical messenger made by an endocrine gland, released into the blood and carried to **target cells** that carry the matching receptor. The message is not nutrition and not information in the genetic sense; it is a regulation signal.
+
+Insulin tells cells to take up glucose; adrenaline prepares the body for sudden effort. A single hormone can therefore affect different tissues in different ways, according to the receptors they display.
 
 Endocrine glands are **ductless**: they secrete directly into the bloodstream, unlike sweat or salivary glands, which empty through ducts. Because the signal travels in blood, it reaches many tissues but affects only those with the right receptor — which is why hormones can be powerful at tiny concentrations.
 
@@ -14,7 +16,9 @@ The class determines where the receptor sits and how quickly the response appear
 | Steroid (from cholesterol) | cortisol, aldosterone, testosterone, oestrogen, progesterone | lipid soluble | intracellular (cytoplasmic or nuclear) |
 | Amino-acid derived | adrenaline, thyroxine, melatonin | varies | adrenaline: cell surface; thyroxine: nuclear |
 
-Peptide hormones cannot cross the lipid membrane, so they bind a **cell-surface receptor** and trigger a **second messenger** such as cAMP inside the cell. The effect is fast — seconds to minutes — because it changes the activity of proteins already present. Steroid hormones diffuse through the membrane, bind an intracellular receptor and regulate **gene transcription**, so their effects appear more slowly but last longer.
+Peptide hormones cannot cross the lipid membrane, so they bind a **cell-surface receptor** and trigger a **second messenger** such as cAMP inside the cell. The effect is fast — seconds to minutes — because it changes the activity of proteins already present.
+
+Steroid hormones diffuse through the membrane, bind an intracellular receptor and regulate **gene transcription**, so their effects appear more slowly but last longer.
 
 ## 2. Glands and what they signal
 

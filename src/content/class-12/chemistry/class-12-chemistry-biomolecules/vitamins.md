@@ -1,6 +1,8 @@
 ## Small molecules with outsized jobs
 
-Scurvy killed sailors on long voyages centuries before anyone knew why, yet a few weeks of citrus fruit cured it. The responsible compound is ascorbic acid, needed in milligrams rather than grams — a **vitamin**. Vitamins are organic compounds that an organism requires in small amounts for normal metabolism but cannot synthesise in sufficient quantity, so they must come from the diet. They are not fuels and not building blocks; they are chemical helpers, and the previous lesson already showed where many of them work: as enzyme coenzymes.
+Scurvy killed sailors on long voyages centuries before anyone knew why, yet a few weeks of citrus fruit cured it. The responsible compound is ascorbic acid, needed in milligrams rather than grams — a **vitamin**.
+
+Vitamins are organic compounds that an organism requires in small amounts for normal metabolism but cannot synthesise in sufficient quantity, so they must come from the diet. They are not fuels and not building blocks; they are chemical helpers, and the previous lesson already showed where many of them work: as enzyme coenzymes.
 
 ## 1. Two solubility classes
 
@@ -17,6 +19,8 @@ The single most useful division is by solubility, because it predicts storage, d
 The mnemonic "ADEK" separates the two groups. Because fat-soluble vitamins are stored, taking far more than the recommended amount can cause **hypervitaminosis** — excess vitamin A and D are the classic hazards. Water-soluble vitamins generally need regular intake because the body does not hold a large reserve.
 
 ## 2. The fat-soluble four
+
+Within this group, each vitamin has a distinct job.
 
 | Vitamin | Other name | Key role | Deficiency sign |
 | --- | --- | --- | --- |

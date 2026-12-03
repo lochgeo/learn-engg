@@ -12,7 +12,9 @@ A **nucleoside** is a nitrogenous base joined to a pentose sugar. Add a phosphat
 | Purine bases | adenine (A), guanine (G) | adenine (A), guanine (G) |
 | Pyrimidine bases | cytosine (C), thymine (T) | cytosine (C), uracil (U) |
 
-Purines (A, G) have a fused two-ring system; pyrimidines (C, T, U) have a single six-membered ring. The base attaches to the sugar's $C1'$ through an **N-glycosidic bond** — at $N9$ of a purine, at $N1$ of a pyrimidine. Phosphate links the $3'$ carbon of one sugar to the $5'$ carbon of the next through a **phosphodiester bond**, giving the chain a direction written $5'\to3'$. Names follow the base: adenosine plus phosphate gives AMP; add two more phosphates and you reach ATP, the cell's energy currency.
+Purines (A, G) have a fused two-ring system; pyrimidines (C, T, U) have a single six-membered ring.
+
+The base attaches to the sugar's $C1'$ through an **N-glycosidic bond** — at $N9$ of a purine, at $N1$ of a pyrimidine. Phosphate links the $3'$ carbon of one sugar to the $5'$ carbon of the next through a **phosphodiester bond**, giving the chain a direction written $5'\to3'$. Names follow the base: adenosine plus phosphate gives AMP; add two more phosphates and you reach ATP, the cell's energy currency.
 
 The sole difference between the sugars is an $-OH$ at the $2'$ position: present in ribose, absent (hence *deoxy*) in DNA. That single oxygen makes RNA far more prone to hydrolysis, which is one reason DNA is the long-term archive.
 
@@ -39,7 +41,7 @@ The first two equalities follow directly from the pairing rules: every A faces a
 
 ## 4. RNA and the genetic code
 
-RNA is usually single-stranded and uses uracil in place of thymine. Three functional kinds are worth naming:
+DNA stores the code; RNA puts it to work. RNA is usually single-stranded and uses uracil in place of thymine. Three functional kinds are worth naming:
 
 - **mRNA** carries a copied coding sequence from DNA to the ribosome;
 - **tRNA** carries an amino acid and reads the code with its anticodon;

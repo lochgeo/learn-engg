@@ -1,6 +1,8 @@
 ## Your study plan for today
 
-Biomolecules is five connected ideas: sugars as polyhydroxy carbonyls, amino acids as protein monomers with folding and catalysis, vitamins as diet-derived helpers, nucleotides as information units, and hormones as chemical signals. A focused first pass takes about **2 hours**:
+Biomolecules is five connected ideas: sugars as polyhydroxy carbonyls, amino acids as protein monomers with folding and catalysis, vitamins as diet-derived helpers, nucleotides as information units, and hormones as chemical signals.
+
+A focused first pass takes about **2 hours**:
 
 1. **Carbohydrates** — 22 min
 2. **Proteins and enzymes** — 22 min
@@ -14,6 +16,8 @@ Work through each lesson, close it, then answer its "Try it yourself" questions 
 When this check feels comfortable, use the optional **JEE Main timed practice** module. Its value is in choosing among tools quickly under exam conditions; save it until the individual ideas are secure.
 
 ## First choose the tool
+
+Read the clue, choose the method, then calculate. The table maps the most common question openings to their starting tool.
 
 | Clue in the question | Start with |
 | --- | --- |

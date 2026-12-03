@@ -345,6 +345,8 @@ Which statements about nucleic acids are correct?
 
 ## Review by error, not by score
 
+Use this table to turn each miss into a specific revision task.
+
 | If you missed… | Revisit | Then retry |
 | --- | --- | --- |
 | 1–3 or 11–12 | Carbohydrates | Fix carbonyl position, chiral centres and glycosidic links before counting |
