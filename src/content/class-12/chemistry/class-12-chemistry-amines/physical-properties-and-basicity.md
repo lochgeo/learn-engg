@@ -26,6 +26,8 @@ Small amines mix freely with water because their N–H bonds donate hydrogen bon
 
 ## 2. Basicity in aqueous solution
 
+Basicity is an equilibrium, so it is measured with an equilibrium constant.
+
 An amine accepts a proton from water:
 
 $$
@@ -148,6 +150,8 @@ $$
 **Sanity check.** The approximation $x\approx\sqrt{K_bC}$ would give $x=6.63\times10^{-3}$, only about $3\%$ away, but $x/C=6.4\%$ is larger than the usual $5\%$ test, so the quadratic is the safer choice. A pH of $11.8$ is reasonable for a moderately weak base: below the $14$ of a strong base such as sodium hydroxide and well above $7$.
 
 ## 6. Comparing base strengths from $pK_a$ values
+
+A direct comparison uses the conjugate acids of the two bases.
 
 The conjugate acid of aniline, $\mathrm{C_6H_5NH_3^+}$, has $pK_a=4.6$. The conjugate acid of methylamine, $\mathrm{CH_3NH_3^+}$, has $pK_a=10.6$. Since the stronger base has the stronger conjugate acid,
 

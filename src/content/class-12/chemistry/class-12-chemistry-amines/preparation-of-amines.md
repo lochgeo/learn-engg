@@ -41,6 +41,8 @@ Combining the two steps converts an alkyl halide with $n$ carbons into a primary
 
 ## 3. Reductive amination
 
+So far the nitrogen has come from a nitro, nitrile or amide group. Reductive amination instead builds the C–N bond from a carbonyl compound.
+
 An aldehyde or ketone condenses with ammonia to give an imine, which is reduced in situ:
 
 $$
@@ -105,6 +107,8 @@ Hofmann degradation is therefore the standard way to **descend** by one carbon. 
 
 ## 7. Worked example: yield of a Hofmann degradation
 
+The carbon-count bookkeeping is easiest to see in a full yield calculation.
+
 Propanamide, $\mathrm{CH_3CH_2CONH_2}$, has molar mass $73.1\ \text{g mol}^{-1}$. A $2.00\ \text{g}$ sample is treated with excess bromine and sodium hydroxide, and $1.10\ \text{g}$ of ethanamine is isolated. Find the percentage yield.
 
 **Moles of amide:**
@@ -128,6 +132,8 @@ $$
 **Sanity check.** The product has lost $\mathrm{CO}$: $73.1-45.1=28.0\ \text{g mol}^{-1}$, exactly the molar mass of carbon monoxide. A yield below $100\%$ is physically sensible, and the carbon count has fallen by one as Hofmann degradation requires.
 
 ## 8. Choosing a route
+
+The routes above are easiest to compare as a table.
 
 | Target | Best starting point | Why |
 | --- | --- | --- |

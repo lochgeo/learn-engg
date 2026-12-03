@@ -45,7 +45,7 @@ $$
 \mathrm{ArN_2^+X^-+Nu^- \rightarrow Ar{-}Nu+N_2+X^-}.
 $$
 
-The table collects the standard replacements.
+The table below collects the standard replacements.
 
 | Reagent and conditions | Product | Name of reaction |
 | --- | --- | --- |
@@ -65,6 +65,8 @@ Three details are worth fixing in memory:
 - **Reduction is different from substitution.** Tin(II) chloride does not replace the diazonium group; it reduces it to a hydrazine.
 
 ## 4. Coupling reactions
+
+So far the diazonium group has been replaced. Coupling instead keeps both rings and joins them together.
 
 A diazonium ion is a weak electrophile. It attacks only rings that are strongly activated, such as phenols, phenol ethers and aromatic amines. The attack occurs at the para position, or at the ortho position if para is blocked.
 

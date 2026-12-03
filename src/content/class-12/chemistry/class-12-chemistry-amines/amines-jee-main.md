@@ -384,6 +384,8 @@ Which of the following statements are correct?
 
 ## Review by error, not by score
 
+Use the table to turn each miss into a specific revision target.
+
 | If you missed… | Revisit | Then retry |
 | --- | --- | --- |
 | 1, 11 or 20(ii) | Structure, classification and nomenclature | Count isomers by class after finding the degree of unsaturation. |

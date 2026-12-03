@@ -30,6 +30,8 @@ The label primary, secondary or tertiary describes how many carbon groups are bo
 
 ## 2. Classification
 
+Amines are first sorted by how many carbon groups are bonded to nitrogen.
+
 | Class | General formula | Example | Name |
 | --- | --- | --- | --- |
 | Primary ($1^\circ$) | $\mathrm{RNH_2}$ | $\mathrm{CH_3CH_2NH_2}$ | ethanamine |
@@ -42,7 +44,7 @@ A second classification cuts across the first:
 - **Aliphatic amines** have only alkyl groups on nitrogen, for example ethylamine.
 - **Aromatic amines** have the nitrogen bonded directly to an aromatic ring, for example aniline, $\mathrm{C_6H_5NH_2}$.
 - **Mixed amines** contain both, for example N-methylaniline.
-- **Heterocyclic amines** have nitrogen inside a ring. Pyridine's lone pair lies in an $sp^2$ orbital in the ring plane and is available for protonation; pyrrole's lone pair is part of the aromatic sextet and is essentially non-basic. That contrast is a useful reminder that the lone pair's environment, not the word "amine", controls basicity.
+- **Heterocyclic amines** have nitrogen inside a ring. Pyridine's lone pair lies in an $sp^2$ orbital in the ring plane and is available for protonation. Pyrrole's lone pair, by contrast, is part of the aromatic sextet and is essentially non-basic. That contrast is a useful reminder that the lone pair's environment, not the word "amine", controls basicity.
 
 ## 3. Nomenclature
 
@@ -64,6 +66,8 @@ Substituents on nitrogen are listed with the locant **N**, and repeated substitu
 Aromatic amines with a methyl group on the ring are called toluidines; the position is shown as o-, m- or p- in common names, or by a number in IUPAC names.
 
 ## 4. Formula and degree of unsaturation
+
+Before counting isomers, it helps to know how many rings and π bonds a molecular formula can hold. That is what the degree of unsaturation measures.
 
 For a formula containing carbon, hydrogen, nitrogen and halogen, the degree of unsaturation is
 

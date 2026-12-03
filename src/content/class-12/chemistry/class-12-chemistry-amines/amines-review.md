@@ -16,6 +16,8 @@ When the chapter feels secure, use the optional **JEE Main timed practice** modu
 
 ## First choose the tool
 
+Before calculating, decide which idea the question is testing.
+
 | Clue in the question | Start with |
 | --- | --- |
 | "Classify this amine" | Count carbon groups bonded to nitrogen, not branches in the skeleton |
@@ -35,7 +37,7 @@ When the chapter feels secure, use the optional **JEE Main timed practice** modu
 
 ## Mastery check
 
-Try each question without looking at the answer first.
+Try each question without looking at the answer first. The ten questions follow the chapter in order, so a wrong answer points directly to the module to revisit.
 
 ### 1. Classify and name
 

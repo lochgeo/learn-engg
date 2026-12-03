@@ -22,6 +22,8 @@ The same trick purifies an amine: dissolve it in acid, extract neutral impuritie
 
 ## 2. Alkylation
 
+The same nucleophilic attack that makes an amine can also add more carbon groups to it.
+
 The free amine can attack an alkyl halide:
 
 $$
@@ -33,6 +35,8 @@ The product is a secondary amine, which can react again. Successive alkylation g
 Quaternary salts are useful in their own right as phase-transfer catalysts and cationic surfactants. They have no lone pair, so they are not basic.
 
 ## 3. Acylation
+
+Acylation uses the same nucleophilic nitrogen, but it leaves the product far less reactive.
 
 Acid chlorides and acid anhydrides convert amines into amides:
 

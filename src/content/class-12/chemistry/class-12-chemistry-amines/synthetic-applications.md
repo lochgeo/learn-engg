@@ -34,7 +34,7 @@ The same logic applies to the synthesis of dyes: a free amine may couple with a 
 
 ## 3. Directing effects decide the order
 
-The order of steps is often fixed by the directing effect of the substituent already on the ring.
+With a protecting group available, the next decision is the order of ring substitutions. That order is usually fixed by the directing effect of the substituent already on the ring.
 
 - $-\mathrm{NH_2}$ and $-\mathrm{NHCOCH_3}$ are ortho/para directing.
 - $-\mathrm{NO_2}$ is meta directing and strongly deactivating.
