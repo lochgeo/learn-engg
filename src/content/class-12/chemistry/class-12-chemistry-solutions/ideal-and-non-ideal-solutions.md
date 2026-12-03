@@ -1,6 +1,8 @@
 ## When mixing is “perfect”
 
-An **ideal solution** is one in which every intermolecular interaction is the same strength: A–A, B–B and A–B interactions are all equal. In such a solution the molecules mix without any heat effect and without any volume change, and Raoult’s law holds for both components over the entire composition range. Real solutions are ideal only in the limit of very similar molecules (benzene + toluene, hexane + heptane, or a component in very dilute solution).
+An **ideal solution** is one in which every intermolecular interaction is the same strength: A–A, B–B and A–B interactions are all equal. In such a solution the molecules mix without any heat effect and without any volume change, and Raoult’s law holds for both components over the entire composition range.
+
+Real solutions are ideal only in the limit of very similar molecules (benzene + toluene, hexane + heptane, or a component in very dilute solution).
 
 This module classifies solutions as ideal or non-ideal, explains the two kinds of deviation, and introduces azeotropes — the mixtures that refuse to be separated by ordinary distillation.
 

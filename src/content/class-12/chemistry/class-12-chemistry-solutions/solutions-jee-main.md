@@ -176,6 +176,8 @@ A solute that associates in solution (for example, dimerises) has a van’t Hoff
 
 ## Section B — 5 numerical-value questions
 
+There are no options to eliminate here, so write the formula and the units before substituting.
+
 ### 11. Molarity from mass
 
 $5.85\ \text{g}$ of NaCl ($M=58.5$) is dissolved in water and the solution made up to $250\ \text{mL}$. Find the molarity.

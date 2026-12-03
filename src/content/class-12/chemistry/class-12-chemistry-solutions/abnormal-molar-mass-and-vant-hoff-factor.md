@@ -58,6 +58,8 @@ So 10 % of the acid is dissociated at this concentration.
 
 ## 4. Degree of association
 
+Association is the mirror image of dissociation: particles combine, so $i$ falls below 1.
+
 For a solute that associates, for example forming dimers, let $n$ be the number of molecules per aggregate and $\alpha$ the **degree of association**. Then
 
 $$
@@ -153,4 +155,4 @@ At high concentration, ions are close enough to attract each other and form ion 
 - $i=1+\alpha(n-1)$ for dissociation; $i=1-\alpha(1-1/n)$ for association.
 - Compute $i$ from measured data when possible; it varies with concentration.
 
-The chapter review now ties all five modules together.<|end|><|start|>write to=assistant<|channel|>analysis<|message|>Created file successfully: src/content/class-12/chemistry/class-12-chemistry-solutions/abnormal-molar-mass-and-vant-hoff-factor.md
+The chapter review now ties all five modules together.

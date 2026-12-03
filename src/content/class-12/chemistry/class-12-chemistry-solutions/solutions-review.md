@@ -1,5 +1,7 @@
 ## Your study plan for today
 
+This is a checkpoint module: it gathers the tools from the five concept modules and tests whether you can use them without prompts.
+
 A focused first pass through Solutions takes about **3 hours**, plus a short break:
 
 1. **Types of solutions and concentration** — 25 min
@@ -14,6 +16,8 @@ After each lesson, close the notes and redo its questions from a blank page. Mar
 After this core pass, use the optional **JEE Main timed practice** module for a 50-minute mixed set. Save it for when you can already solve the chapter tools one at a time; its value is in choosing the right tool under time pressure.
 
 ## First choose the tool
+
+Half the battle is recognising which formula a question is asking for. Use this table to go from the wording to the right starting point:
 
 | Clue in the question | Start with |
 | --- | --- |

@@ -1,6 +1,8 @@
 ## Why some things dissolve and others do not
 
-Solubility is not magic; it is a competition between three kinds of interactions: solute–solute, solvent–solvent and solute–solvent. When the solute–solvent interaction is strong enough to compensate for breaking the other two, dissolution happens. This “like dissolves like” rule is a useful first guess: polar and ionic solutes dissolve in polar solvents such as water, while non-polar solutes dissolve in non-polar solvents such as hexane.
+Solubility is not magic; it is a competition between three kinds of interactions: solute–solute, solvent–solvent and solute–solvent. When the solute–solvent interaction is strong enough to compensate for breaking the other two, dissolution happens.
+
+This “like dissolves like” rule is a useful first guess: polar and ionic solutes dissolve in polar solvents such as water, while non-polar solutes dissolve in non-polar solvents such as hexane.
 
 This module connects two ideas: how much solute can be held (solubility) and how the presence of a solute changes the vapour pressure of the solvent (Raoult’s law). Both are needed for the colligative properties later.
 
@@ -42,6 +44,8 @@ That tiny value explains why water carries little dissolved oxygen and why aquat
 
 ## 3. Vapour pressure of a pure liquid
 
+Solubility tells us how much solute can dissolve. The next question is how a dissolved solute changes the solvent itself, starting with the pressure of its vapour.
+
 Molecules escape from a liquid surface into the gas phase; the pressure exerted by this vapour in equilibrium with the liquid is the **vapour pressure**. It rises with temperature and depends on the strength of intermolecular forces: weak forces (ether, petrol) give high vapour pressure; strong hydrogen bonding (water, glycerol) gives low vapour pressure.
 
 ## 4. Raoult’s law
@@ -72,7 +76,7 @@ The lowering is $23.8-21.4=2.4\ \text{mmHg}$, which equals $0.10\times23.8$. The
 
 ## 5. Dalton’s law and total vapour pressure for volatile solutes
 
-If **both** components are volatile, each contributes to the vapour pressure independently. Raoult’s law applies to each:
+So far the solute has been non-volatile. If **both** components are volatile, each contributes to the vapour pressure independently, and Raoult’s law applies to each:
 
 $$
 p_1=x_1\,p_1^\circ,\qquad p_2=x_2\,p_2^\circ.

@@ -1,5 +1,7 @@
 ## What a solution really is
 
+Chemistry rarely happens in pure substances; most reactions and measurements take place in mixtures. Before we can compare those mixtures, we need a precise way to describe one.
+
 A **solution** is a homogeneous mixture of two or more substances whose composition can be varied. The component present in the larger amount is the **solvent**; the other(s) are **solutes**. Solutions are not limited to liquids: air is a gas-in-gas solution, brass is a solid-in-solid solution, and carbon dioxide dissolved in water is a gas-in-liquid solution. The defining feature is uniformity at the particle level — any sample taken from anywhere in the solution has the same composition.
 
 Solutions matter because most chemistry, biology and engineering happens in them: reactions run faster and more controllably in solution, and properties such as boiling point and freezing point shift in predictable ways. This chapter builds the quantitative language needed to describe those shifts.
@@ -82,7 +84,9 @@ $$
 m=\frac{n_{\text{solute}}}{m_{\text{solvent}}\ (\text{kg})}.
 $$
 
-Molarity depends on volume, and volume changes with temperature and pressure, so molarity is temperature-dependent. Molality depends on mass, which does not change with temperature, so molality is temperature-independent. For precise physical-chemistry work (colligative properties, thermodynamics) molality is preferred; for routine laboratory preparation molarity is preferred because volumes are easy to measure.
+Molarity depends on volume, and volume changes with temperature and pressure, so molarity is temperature-dependent. Molality depends on mass, which does not change with temperature, so molality is temperature-independent.
+
+For precise physical-chemistry work (colligative properties, thermodynamics) molality is preferred; for routine laboratory preparation molarity is preferred because volumes are easy to measure.
 
 **Worked example.** Dissolve $5.85\ \text{g}$ of NaCl (molar mass $58.5\ \text{g mol}^{-1}$) in water and make the volume up to $500\ \text{mL}$. Find the molarity.
 
@@ -94,7 +98,7 @@ If instead the $5.85\ \text{g}$ were dissolved in $500\ \text{g}$ of water, the 
 
 ## 6. Normality
 
-**Normality** $N$ counts reactive units rather than molecules: equivalents of solute per litre of solution. One equivalent is the amount that supplies or reacts with one mole of H⁺ (acid–base) or one mole of electrons (redox). For a substance of molar mass $M$ and valence factor $n$ (H⁺ per molecule, or electrons transferred),
+**Normality** $N$ counts reactive units rather than molecules: equivalents of solute per litre of solution. One equivalent is the amount that supplies or reacts with one mole of H⁺ (acid–base) or one mole of electrons (redox). For a solute of molarity $M$ and valence factor $n$ (H⁺ per molecule, or electrons transferred),
 
 $$
 N=n\times M.
@@ -104,7 +108,7 @@ Normality is convenient in titrations but is fading from modern usage; molarity 
 
 ## 7. Parts per million and trace solutes
 
-For very dilute solutions, concentrations are given in parts per million (ppm) or parts per billion (ppb):
+Percentages become awkward once the solute is only a trace component. For very dilute solutions, concentrations are given in parts per million (ppm) or parts per billion (ppb):
 
 $$
 \text{ppm}=\frac{\text{mass of solute}}{\text{mass of solution}}\times 10^6,\qquad

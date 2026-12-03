@@ -22,7 +22,7 @@ This is the simplest colligative relation and the parent of the others.
 
 ## 2. Elevation of boiling point
 
-A liquid boils when its vapour pressure equals the external (atmospheric) pressure. Because the solute lowers the vapour pressure, the solution must be heated to a higher temperature to reach atmospheric pressure. The increase $\Delta T_b$ is proportional to the molality $m$ of the solute:
+A liquid boils when its vapour pressure equals the external (atmospheric) pressure. The solute lowers that vapour pressure, so the solution must be heated above the normal boiling point before it boils. The increase $\Delta T_b$ is proportional to the molality $m$ of the solute:
 
 $$
 \Delta T_b=K_b\,m,
