@@ -13,6 +13,8 @@ After each module, close the notes and redo its “Try it yourself” questions 
 
 ## First choose the tool
 
+Most marks are lost at the very start, by reaching for the wrong rule. Use this table as a quick index: find the clue in the question, then follow the method it points to.
+
 | Clue in the question | Start with |
 | --- | --- |
 | Formula with brackets and counter ions | Separate sphere from counter ions; charge-balance the metal |
@@ -29,7 +31,7 @@ After each module, close the notes and redo its “Try it yourself” questions 
 
 ## Mastery check
 
-Use standard atomic numbers where needed (Co = 27, Fe = 26, Pt = 78, Cr = 24, Ni = 28); no value of $g$ is required in this chapter.
+Use standard atomic numbers where needed (Co = 27, Fe = 26, Pt = 78, Cr = 24, Ni = 28); no value of the Landé factor $g$ is required in this chapter.
 
 ### 1. Coordination number versus oxidation number
 

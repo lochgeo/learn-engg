@@ -9,7 +9,7 @@ A metal carbonyl is a compound in which CO is bound to a metal. They may be:
 - **Homoleptic**: only CO ligands, e.g. $\mathrm{Ni(CO)_4}$, $\mathrm{Fe(CO)_5}$, $\mathrm{Cr(CO)_6}$.
 - **Heteroleptic**: CO plus other ligands, e.g. $\mathrm{HMn(CO)_5}$, $\mathrm{Co(CO)_3NO}$.
 
-Preparation:
+Metal carbonyls are prepared in two main ways:
 
 - Direct combination: $\mathrm{Ni + 4CO \rightarrow Ni(CO)_4}$ (Mond process conditions).
 - Reductive carbonylation: a metal salt is reduced in the presence of CO, e.g. $\mathrm{Fe(CO)_5}$ from iron(II) salts with CO and a reducing agent.
@@ -25,7 +25,7 @@ The C–O stretching frequency in the IR spectrum is a direct probe of back-dona
 
 ### The 18-electron rule
 
-Stable metal carbonyls usually obey the **18-electron rule**: the metal’s valence electrons plus the electrons donated by ligands (2 per CO) total 18, matching the next noble-gas configuration.
+Stable metal carbonyls usually obey the **18-electron rule**: the metal’s valence electrons plus the electrons donated by ligands (2 per CO) total 18, matching the next noble-gas electron count.
 
 | Carbonyl | Metal valence e⁻ | CO donors | Total |
 | --- | --- | --- | --- |

@@ -18,7 +18,7 @@ VB theory explains geometry and magnetism qualitatively, but it does not explain
 
 ## 2. Crystal field theory: the electrostatic picture
 
-CFT treats ligands as point charges (or dipoles) that create an electric field around the metal. This field is not spherical; it splits the five degenerate d orbitals into sets of different energy. The size of the splitting is $\Delta$ (or $10Dq$).
+CFT treats ligands as point charges (or dipoles) that create an electric field around the metal. This field is not spherical; it splits the five degenerate d orbitals into sets of different energy. The size of the splitting is called $\Delta$ (or $10Dq$).
 
 ### Octahedral field
 
@@ -66,7 +66,7 @@ Worked example: $\mathrm{Fe^{2+}}$ is $d^6$.
 
 ## 4. Crystal field stabilisation energy (CFSE)
 
-CFSE is the net change in d-orbital energy relative to the unsplit (spherical) field. For an octahedral complex,
+CFSE is the net change in d-orbital energy relative to the unsplit (spherical) field, so it measures how much the split configuration stabilises the complex. For an octahedral complex,
 
 $$
 \mathrm{CFSE} = (-0.4\,n_{t_{2g}} + 0.6\,n_{e_g})\,\Delta_o,

@@ -4,7 +4,7 @@ Two complexes can have the same molecular formula yet differ in how their atoms 
 
 ## 1. Structural isomerism
 
-The ligands or counter ions are connected differently.
+Here the ligands or counter ions are connected differently.
 
 - **Ionisation isomerism**: a ligand and a counter ion exchange places. Example: $[\mathrm{Co(NH_3)_5SO_4}]\mathrm{Br}$ and $[\mathrm{Co(NH_3)_5Br}]\mathrm{SO_4}$. The first has free bromide and gives a precipitate with $\mathrm{AgNO_3}$; the second has free sulphate and gives a precipitate with $\mathrm{BaCl_2}$.
 - **Hydrate isomerism**: water is either a ligand or a water of crystallisation. Example: $[\mathrm{Cr(H_2O)_6}]\mathrm{Cl_3}$ (violet), $[\mathrm{Cr(H_2O)_5Cl}]\mathrm{Cl_2\cdot H_2O}$ (light green), $[\mathrm{Cr(H_2O)_4Cl_2}]\mathrm{Cl\cdot 2H_2O}$ (dark green).
@@ -24,7 +24,7 @@ Here the connectivity is the same but the spatial arrangement differs.
 
 ### Optical isomerism
 
-A complex is optically active if it is chiral — no plane or centre of symmetry. Octahedral complexes with three bidentate ligands, such as $[\mathrm{Co(en)_3}]^{3+}$, exist as non-superimposable mirror images (Δ and Λ). Certain cis-octahedral complexes with two bidentate ligands, such as cis-$[\mathrm{Co(en)_2Cl_2}]^+$, are also chiral; their trans counterparts have a plane of symmetry and are achiral.
+A complex is optically active if it is chiral — that is, if it has no plane or centre of symmetry. Octahedral complexes with three bidentate ligands, such as $[\mathrm{Co(en)_3}]^{3+}$, exist as non-superimposable mirror images (Δ and Λ). Certain cis-octahedral complexes with two bidentate ligands, such as cis-$[\mathrm{Co(en)_2Cl_2}]^+$, are also chiral; their trans counterparts have a plane of symmetry and are achiral.
 
 The Δ/Λ notation describes the handedness of the helix formed by the chelate rings; d/l notation is older and refers to the direction of rotation of plane-polarised light.
 

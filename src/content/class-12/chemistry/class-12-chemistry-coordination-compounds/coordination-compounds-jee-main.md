@@ -2,7 +2,7 @@
 
 This is a **50-minute, no-notes** practice set for after you complete the chapter lessons. Spend roughly 15 minutes on Section A, 20 on Section B, 10 on Section C and 5 on Section D. Mark a question for review after 90 seconds; do not let one calculation consume the paper.
 
-The goal is not only an answer. Before writing an equation, name the system: Werner sphere, nomenclature, isomer type, spin state, CFSE, or 18-electron count.
+The goal is not only an answer. Before writing an equation, name the system: Werner sphere, nomenclature, isomer type, spin state, CFSE, or 18-electron count. The conditions sheet below is your checklist for that first decision.
 
 ## Conditions sheet
 

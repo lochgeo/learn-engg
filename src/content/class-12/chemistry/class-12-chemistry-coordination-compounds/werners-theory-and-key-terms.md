@@ -1,6 +1,6 @@
 ## Why coordination compounds needed a new theory
 
-Before 1893, compounds such as $\mathrm{CoCl_3\cdot 6NH_3}$ were treated as simple double salts. Alfred Werner showed that the ammonia molecules are not merely mixed in; they are bound directly to the cobalt ion in a fixed, directional arrangement. That insight created coordination chemistry. The central idea is that a metal ion can hold ligands in a definite geometry, and that some of the attached groups can be removed by a solvent while others cannot.
+Before 1893, compounds such as $\mathrm{CoCl_3\cdot 6NH_3}$ were treated as simple double salts. Alfred Werner showed that the ammonia molecules are not merely mixed in; they are bound directly to the cobalt ion in a fixed, directional arrangement. That insight created coordination chemistry. The central idea is that a metal ion can hold ligands — the groups attached to it — in a definite geometry, and that some of them can be removed by a solvent while others cannot. This module builds the vocabulary that the rest of the chapter relies on.
 
 ## 1. Werner’s primary and secondary valences
 
@@ -51,11 +51,11 @@ So iron is in the +3 oxidation state. Note that CN = 6 here, while the oxidation
 - **Homoleptic**: all ligands are identical, e.g. $[\mathrm{Co(NH_3)_6}]^{3+}$, $[\mathrm{Ni(CO)_4}]$.
 - **Heteroleptic**: more than one kind of ligand, e.g. $[\mathrm{Co(NH_3)_4Cl_2}]^+$.
 
-Heteroleptic complexes are where isomerism becomes important (module 3).
+Heteroleptic complexes are where isomerism becomes important; we return to that in module 3.
 
 ## 5. Effective atomic number (EAN)
 
-Sidgwick’s EAN rule suggests that a stable complex often has the metal’s effective atomic number equal to that of the next noble gas. The EAN is
+Sidgwick’s EAN rule suggests that a complex is often stable when the metal’s effective atomic number equals that of the next noble gas. The EAN is
 
 $$
 \mathrm{EAN} = Z - (\text{oxidation number}) + (\text{electrons donated by ligands}),

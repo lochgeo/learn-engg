@@ -1,6 +1,6 @@
 ## Names carry structure
 
-A coordination compound’s name should let you rebuild its formula. The rules below are the IUPAC convention used in board examinations and JEE. The key discipline is to name ligands alphabetically, to mark anionic complexes with an -ate ending, and to state the oxidation state of the central metal in Roman numerals.
+A coordination compound’s name should let you rebuild its formula. The rules below are the IUPAC convention used in board examinations and JEE. The key discipline is to name ligands alphabetically, to mark anionic complexes with an -ate ending, and to state the oxidation state of the central metal in Roman numerals. Work through them once, and the same few decisions will carry you through every example.
 
 ## 1. Overall order
 
@@ -51,12 +51,12 @@ A coordination compound’s name should let you rebuild its formula. The rules b
 
 Worked example: write the formula of **potassium hexacyanoferrate(III)**.
 
-- Cation: $\mathrm{K^+}$; anion complex: $[\mathrm{Fe(CN)_6}]^{3-}$.
+- Cation: $\mathrm{K^+}$; complex anion: $[\mathrm{Fe(CN)_6}]^{3-}$.
 - Iron is +3; six cyanides contribute $-6$; net charge $+3-6=-3$, matching. Four potassium ions balance: $\mathrm{K_3[Fe(CN)_6]}$.
 
 ## 6. Bridging ligands
 
-When a ligand connects two metal centres, prefix it with **μ-** (mu). Example: $[\mathrm{Cl_3Ru(\mu-Cl)_3RuCl_3}]^{3-}$ contains three bridging chlorides. Bridging ligands are cited before terminal ligands in the name.
+When a ligand connects two metal centres, prefix it with **μ-** (mu). For example, $[\mathrm{Cl_3Ru(\mu-Cl)_3RuCl_3}]^{3-}$ contains three bridging chlorides. In the name, bridging ligands are cited before terminal ligands.
 
 ## 7. A reliable naming method
 
