@@ -85,7 +85,7 @@ $$
 
 ## 5. A redox equivalence: dichromate versus permanganate
 
-Both are used as titrants. The number of electrons gained per formula unit is 6 for dichromate and 5 for permanganate in acid. The equivalent mass is therefore $M/6$ for $\mathrm{K_2Cr_2O_7}$ and $M/5$ for $\mathrm{KMnO_4}$. This is the standard numerical pattern tested in titration problems.
+Both are used as titrants. The number of electrons gained per formula unit is 6 for dichromate and 5 for permanganate in acid. The equivalent mass is therefore $M/6$ for $\mathrm{K_2Cr_2O_7}$ and $M/5$ for $\mathrm{KMnO_4}$, where $M$ is the molar mass. This is the standard numerical pattern tested in titration problems.
 
 **Worked example.** A sample of $\mathrm{FeSO_4}$ is titrated with $\mathrm{KMnO_4}$ in acid. The reaction is
 

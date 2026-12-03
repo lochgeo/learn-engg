@@ -14,6 +14,8 @@ Actinium is $[\mathrm{Rn}]\,6d^1\,7s^2$ and lawrencium $[\mathrm{Rn}]\,5f^{14}\,
 
 ## 2. Comparison with the lanthanoids
 
+The table below sets out the main contrasts:
+
 | Feature | Lanthanoids | Actinoids |
 | --- | --- | --- |
 | Subshell filled | $4f$ | $5f$ |

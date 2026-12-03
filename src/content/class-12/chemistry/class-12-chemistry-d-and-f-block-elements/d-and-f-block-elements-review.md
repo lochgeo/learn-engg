@@ -28,7 +28,7 @@ After each module, close the notes and reproduce its key table from memory. Mark
 
 ## Mastery check
 
-Use $g$ is not needed here; use standard atomic data as given. Try each without looking at the answer first.
+No value of $g$ is needed here; use the standard atomic data as given. Try each question without looking at the answer first.
 
 ### 1. Configuration of a cation
 

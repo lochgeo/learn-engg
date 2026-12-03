@@ -39,7 +39,7 @@ This is the single most important idea in f-block chemistry. As the $4f$ subshel
 Consequences:
 
 1. The 4d and 5d elements of the same group have almost identical radii (Zr ≈ Hf, Nb ≈ Ta), so they occur together and are extremely difficult to separate.
-2. The basicity of the $\mathrm{Ln^{3+}}$ aqua ions decreases from La to Lu: the smaller, more highly charged ions hold their hydration shell more tightly and are less basic.
+2. The basicity of the $\mathrm{Ln^{3+}}$ (lanthanoid(III)) aqua ions decreases from La to Lu: the smaller, more highly charged ions hold their hydration shell more tightly and are less basic.
 3. The lattice energies of lanthanoid compounds increase across the series.
 
 ## 4. Magnetic and spectroscopic properties
@@ -85,7 +85,7 @@ Sanity check: $\mathrm{Dy^{3+}}$ is indeed one of the coloured, paramagnetic lan
 
 <details><summary>Show the reasoning</summary>
 
-$\mathrm{Ce^{4+}}$ is a strong oxidising agent (it wants to become $\mathrm{Ce^{3+}}$ with the stable $4f^1$... actually $4f^0$? Wait: Ce³⁺ is $4f^1$, Ce⁴⁺ is $4f^0$. Ce⁴⁺ gaining an electron reaches the empty $4f^0$? Let's be careful: Ce⁴⁺ ($4f^0$) is stable; Ce³⁺ ($4f^1$) is the common state. Ce⁴⁺ is a strong oxidiser because it readily accepts an electron to become Ce³⁺. So $\mathrm{Ce^{4+}}$ is oxidising, not reducing. The strongly reducing ion among the lanthanoids is $\mathrm{Eu^{2+}}$ (and $\mathrm{Yb^{2+}}$), which readily loses an electron to reach the stable +3 state.
+Between the two, $\mathrm{Ce^{3+}}$ is the reducing ion: it can lose an electron to become $\mathrm{Ce^{4+}}$, whose $4f^0$ configuration is comparatively stable. $\mathrm{Ce^{4+}}$ itself is a strong *oxidising* agent, because it readily accepts an electron to return to $\mathrm{Ce^{3+}}$. The most strongly reducing lanthanoid ions overall are $\mathrm{Eu^{2+}}$ and $\mathrm{Yb^{2+}}$, which readily lose an electron to reach the stable +3 state.
 
 </details>
 

@@ -25,6 +25,8 @@ If your answer gives a colourless ion with unpaired d electrons, or a +7 oxidati
 
 ## Section A — 10 rapid MCQs
 
+Each question is followed by the reasoning, so commit to an answer before you reveal it.
+
 ### 1. Chromium configuration
 
 The ground-state electronic configuration of chromium (Z = 24) is:

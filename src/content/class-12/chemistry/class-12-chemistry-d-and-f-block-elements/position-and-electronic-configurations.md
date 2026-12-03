@@ -6,6 +6,8 @@ The d- and f-block elements are the "middle" of the periodic table. Their chemis
 
 The periodic table is built by filling subshells in order of increasing energy. The s-block (groups 1–2) and p-block (groups 13–18) form the main body. Between them sit the **d-block elements**, groups 3 to 12, in which the $(n-1)d$ subshell is filled. Below the main table sit the **f-block elements**, the lanthanoids and actinoids, in which the $(n-2)f$ subshell is filled.
 
+The individual series are:
+
 - **d-block**: 3d series Sc–Zn, 4d series Y–Cd, 5d series La–Hg (with Lu/Hf complications), and the 6d series beginning with Ac.
 - **f-block**: lanthanoids La–Lu (or Ce–Lu, depending on convention) and actinoids Ac–Lr.
 
@@ -23,7 +25,7 @@ The two subshells $(n-1)d$ and $ns$ are close in energy, so electrons can be pro
 
 The first transition series (3d) is the one most often quoted:
 
-| Element | Z | Ground-state configuration |
+| Element | Z (atomic number) | Ground-state configuration |
 | --- | --- | --- |
 | Sc | 21 | $[\mathrm{Ar}]\ 3d^1\,4s^2$ |
 | Ti | 22 | $[\mathrm{Ar}]\ 3d^2\,4s^2$ |

@@ -17,7 +17,7 @@ Densities are high and rise across a series, peaking near the middle (osmium and
 
 Across a transition series the atomic radius changes only slightly — it decreases slowly and then levels off. The reason is that added electrons enter the inner $(n-1)d$ subshell, which shields the outer $ns$ electrons poorly, but the added nuclear charge is also partly screened. The net effect is a nearly constant radius.
 
-The important consequence is the **lanthanoid contraction's preview**: the 4d and 5d elements have very similar radii because the poor shielding by 4f electrons (in the lanthanoids that precede the 5d series) raises the effective nuclear charge on the 5d elements. Zr and Hf, for example, are almost identical in size.
+The important consequence is a preview of the **lanthanoid contraction**: the 4d and 5d elements have very similar radii because the poor shielding by 4f electrons (in the lanthanoids that precede the 5d series) raises the effective nuclear charge on the 5d elements. Zr and Hf, for example, are almost identical in size.
 
 Ionic radii follow the same pattern: $\mathrm{M^{2+}}$ and $\mathrm{M^{3+}}$ radii decrease slowly across a series.
 
@@ -108,7 +108,7 @@ The lanthanoids (Ce–Lu) precede Hf and fill the 4f subshell. The 4f electrons 
 
 ## 11. Enthalpy of atomisation
 
-The enthalpy of atomisation of a transition metal is high and peaks near the middle of a series. The reason is that both the $ns$ and $(n-1)d$ electrons contribute to metallic bonding, and the number of unpaired electrons available for bonding is greatest near the centre. This is why W and Re have the highest melting points in the periodic table, while Zn, Cd and Hg (with no unpaired d electrons available) have the lowest.
+Two further measured quantities — atomisation enthalpy and electrode potential — tie the earlier trends together. The enthalpy of atomisation of a transition metal is high and peaks near the middle of a series. The reason is that both the $ns$ and $(n-1)d$ electrons contribute to metallic bonding, and the number of unpaired electrons available for bonding is greatest near the centre. This is why W and Re have the highest melting points in the periodic table, while Zn, Cd and Hg (with no unpaired d electrons available) have the lowest.
 
 ## 12. Standard electrode potentials
 
