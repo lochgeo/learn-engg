@@ -12,7 +12,7 @@ The enolate is the nucleophile in the aldol and haloform reactions. A carbonyl w
 
 ## 1. Aldol condensation
 
-Two molecules of an aldehyde or ketone with α-hydrogens react in dilute base. One enolate attacks the carbonyl carbon of the second molecule, and the product is a β-hydroxy carbonyl compound:
+The aldol condensation is built on that enolate. Two molecules of an aldehyde or ketone with α-hydrogens react in dilute base. One enolate attacks the carbonyl carbon of the second molecule, and the product is a β-hydroxy carbonyl compound:
 
 $$
 \mathrm{2CH_3CHO \xrightarrow{dil.\ NaOH} CH_3CH(OH)CH_2CHO}.
@@ -34,7 +34,7 @@ $$
 
 ## 2. Cannizzaro reaction
 
-An aldehyde with **no α-hydrogen** cannot undergo aldol condensation. In concentrated base it disproportionates instead: one molecule is reduced to an alcohol and another is oxidised to a carboxylate. This is the Cannizzaro reaction.
+A carbonyl without an α-hydrogen needs a different fate. An aldehyde with **no α-hydrogen** cannot undergo aldol condensation. In concentrated base it disproportionates instead: one molecule is reduced to an alcohol and another is oxidised to a carboxylate. This is the Cannizzaro reaction.
 
 $$
 \mathrm{2C_6H_5CHO + NaOH \rightarrow C_6H_5CH_2OH + C_6H_5COONa}.

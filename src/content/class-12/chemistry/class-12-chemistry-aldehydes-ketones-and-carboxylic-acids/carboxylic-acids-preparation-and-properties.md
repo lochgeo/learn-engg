@@ -83,6 +83,8 @@ The inductive effect weakens with distance. A chlorine on the α-carbon has a la
 
 ## 5. Preparation
 
+Five standard routes cover most exam questions.
+
 **Oxidation of primary alcohols and aldehydes.** Acidified potassium permanganate or dichromate takes a primary alcohol through the aldehyde to the acid:
 
 $$
@@ -112,6 +114,8 @@ This route adds one carbon, so it is useful for ascending a homologue.
 **Hydrolysis of esters.** Acidic or basic hydrolysis of an ester gives the acid or its salt. Basic hydrolysis is irreversible because the carboxylate is formed directly.
 
 ## 6. Reactions of carboxylic acids
+
+The carboxyl group takes part in several standard reactions. The most important are acid–base behaviour, substitution at the carbonyl, and reduction.
 
 **Acid–base reactions.** Carboxylic acids liberate carbon dioxide from sodium hydrogen carbonate, which distinguishes them from phenols:
 

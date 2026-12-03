@@ -14,6 +14,8 @@ Work through each concept module with a pen. After reading a worked example, clo
 
 ## First choose the tool
 
+Most exam questions give away the method in their wording. Use this table to go from the clue to the first move.
+
 | Clue in the question | Start with |
 | --- | --- |
 | A structure must be named or drawn | Longest chain, carbonyl lowest locant, priority order |

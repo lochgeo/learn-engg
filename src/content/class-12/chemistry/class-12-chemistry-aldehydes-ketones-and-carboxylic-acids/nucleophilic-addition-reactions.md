@@ -6,7 +6,7 @@ Almost every reaction in this module follows the same three-step shape. Learn th
 
 ## 1. The addition mechanism
 
-For a nucleophile $\mathrm{Nu^-}$:
+For a nucleophile $\mathrm{Nu^-}$, the sequence is:
 
 1. The nucleophile attacks the carbonyl carbon. The π electrons move onto oxygen.
 2. A tetrahedral alkoxide intermediate forms, with the carbon now carrying four groups.
@@ -83,7 +83,7 @@ The acid work-up is not optional. Without it you have a magnesium alkoxide, not 
 
 ## 6. Reduction
 
-Hydride reagents reduce aldehydes to primary alcohols and ketones to secondary alcohols:
+The same addition, with hydride as the nucleophile, gives the standard reductions. Hydride reagents reduce aldehydes to primary alcohols and ketones to secondary alcohols:
 
 $$
 \mathrm{CH_3CHO \xrightarrow{NaBH_4} CH_3CH_2OH},
@@ -114,7 +114,7 @@ These condensations are acid-catalysed but need only mild acidity. Strong acid p
 
 ## 8. Acetals as protecting groups
 
-An aldehyde reacts with two molecules of an alcohol in dry acid to give an **acetal**:
+Alcohols can also add twice, which is the basis of a useful protecting group. An aldehyde reacts with two molecules of an alcohol in dry acid to give an **acetal**:
 
 $$
 \mathrm{CH_3CHO + 2CH_3OH \xrightarrow{dry\ HCl} CH_3CH(OCH_3)_2 + H_2O}.

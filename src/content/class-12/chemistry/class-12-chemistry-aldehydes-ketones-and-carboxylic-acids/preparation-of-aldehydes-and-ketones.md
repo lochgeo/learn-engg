@@ -2,7 +2,9 @@
 
 A carbonyl group is easy to make and easy to overshoot. Oxidise a primary alcohol carelessly and you pass straight through the aldehyde to the carboxylic acid; stop too early and most of the alcohol remains. The preparative methods in this module are therefore not just a list of reagents. Each one is a way of controlling **where the oxidation stops** or of placing the carbonyl at a chosen carbon.
 
-It helps to keep the oxidation state of the carbonyl carbon in view. In an aldehyde, $\mathrm{R{-}CHO}$, the carbon is at $+1$; in a ketone, $\mathrm{R{-}CO{-}R'}$, it is at $+2$; in a carboxylic acid it is at $+3$. Oxidation of an alcohol to an aldehyde or ketone is a two-electron change. Further oxidation to the acid is another two-electron step, and that second step is what you must prevent when an aldehyde is the target.
+It helps to keep the oxidation state of the carbonyl carbon in view. In an aldehyde, $\mathrm{R{-}CHO}$, the carbon is at $+1$; in a ketone, $\mathrm{R{-}CO{-}R'}$, it is at $+2$; in a carboxylic acid it is at $+3$.
+
+Oxidation of an alcohol to an aldehyde or ketone is a two-electron change. Further oxidation to the acid is another two-electron step, and that second step is what you must prevent when an aldehyde is the target.
 
 ## 1. Oxidation of alcohols
 
@@ -46,7 +48,7 @@ That $3:1$ ratio is the stoichiometric key to limiting-reagent calculations.
 
 ## 2. Dehydrogenation over hot copper
 
-Passing an alcohol vapour over copper at about $573\ \text{K}$ removes hydrogen rather than adding oxygen:
+A second route removes hydrogen instead of adding oxygen. Passing an alcohol vapour over copper at about $573\ \text{K}$ does this:
 
 $$
 \mathrm{CH_3CH_2OH \xrightarrow{Cu,\ 573\ K} CH_3CHO + H_2},
@@ -92,7 +94,7 @@ Ethyne therefore gives ethanal, while propyne and higher terminal alkynes give m
 
 ## 5. Acyl substitution routes
 
-Acyl chlorides are more reactive than carboxylic acids, so they can be reduced or substituted under mild conditions.
+When an alcohol is not the starting point, acyl chlorides and nitriles take over. Acyl chlorides are more reactive than carboxylic acids, so they can be reduced or substituted under mild conditions.
 
 **Rosenmund reduction.** Hydrogen over palladium poisoned with barium sulphate reduces an acyl chloride to an aldehyde. The poison stops the reaction at the aldehyde instead of carrying it on to the alcohol:
 

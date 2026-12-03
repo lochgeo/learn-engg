@@ -6,6 +6,8 @@ The paper tests recognition as much as calculation. Before writing an equation, 
 
 ## Conditions sheet
 
+Keep this table beside you while you practise; it maps each situation to the first move and the check that catches the usual slip.
+
 | Situation | Start with | Check before using it |
 | --- | --- | --- |
 | A carbonyl is attacked by a nucleophile | Attack at $\mathrm{C{=}O}$, tetrahedral alkoxide, then protonate | Aldehydes react faster than ketones; acid work-up is needed after a Grignard reaction |

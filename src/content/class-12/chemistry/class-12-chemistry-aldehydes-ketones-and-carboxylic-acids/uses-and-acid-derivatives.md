@@ -50,6 +50,8 @@ Unlike nucleophilic addition to an aldehyde or ketone, the carbonyl is restored 
 
 ## 4. Making the derivatives
 
+Each member is made either from the acid or from a more reactive member above it in the order.
+
 **Acyl chlorides** are made from the acid with thionyl chloride, phosphorus pentachloride or phosphorus trichloride:
 
 $$
@@ -77,6 +79,8 @@ $$
 $$
 
 ## 5. Reactions of the derivatives
+
+The same addition–elimination pattern runs through hydrolysis, alcoholysis and ammonolysis.
 
 **Hydrolysis.** Acyl chlorides hydrolyse vigorously with water; anhydrides hydrolyse steadily; esters hydrolyse slowly and need acid or base; amides are the most resistant and need prolonged heating with acid or alkali.
 

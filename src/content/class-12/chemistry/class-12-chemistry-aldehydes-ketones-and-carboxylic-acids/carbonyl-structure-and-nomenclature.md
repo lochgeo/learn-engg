@@ -6,7 +6,7 @@ That single polarised bond explains a large part of this chapter: nucleophilic a
 
 ## 1. Shape and polarity of the carbonyl group
 
-The carbonyl carbon is bonded to three atoms and has no lone pair of its own, so it is $sp^2$ hybridised. Its three σ bonds lie in a plane at about $120^\circ$, and the remaining $p$ orbital forms a π bond with oxygen above and below that plane.
+Start with the geometry. The carbonyl carbon is bonded to three atoms and has no lone pair of its own, so it is $sp^2$ hybridised. Its three σ bonds lie in a plane at about $120^\circ$, and the remaining $p$ orbital forms a π bond with oxygen above and below that plane.
 
 | Feature | Typical value or consequence |
 | --- | --- |
@@ -69,7 +69,9 @@ Common names survive in the laboratory and in industry: formaldehyde, acetaldehy
 
 ## 4. Counting unsaturation
 
-A molecular formula alone does not fix a structure. The **degree of unsaturation**, also called the index of hydrogen deficiency, tells you how many rings and π bonds the formula contains. For a saturated, acyclic hydrocarbon with $n$ carbons, the formula is $\mathrm{C_nH_{2n+2}}$. Every ring or π bond removes two hydrogen atoms. Halogens occupy hydrogen positions, and each nitrogen adds one hydrogen to the saturated formula. Oxygen and sulphur do not change the count.
+A molecular formula alone does not fix a structure. The **degree of unsaturation**, also called the index of hydrogen deficiency, tells you how many rings and π bonds the formula contains.
+
+For a saturated, acyclic hydrocarbon with $n$ carbons, the formula is $\mathrm{C_nH_{2n+2}}$. Every ring or π bond removes two hydrogen atoms. Halogens occupy hydrogen positions, and each nitrogen adds one hydrogen to the saturated formula. Oxygen and sulphur do not change the count.
 
 For a formula $\mathrm{C_cH_hN_nX_x}$,
 
@@ -89,7 +91,7 @@ This count is a fast way to reject impossible structures. A formula with $\text{
 
 ## 5. Physical consequences
 
-Aldehydes and ketones have dipole–dipole attractions, so their boiling points lie above those of alkanes of similar molar mass but below those of alcohols. Butanal (molar mass $72\ \text{g mol}^{-1}$) boils near $75^\circ\text{C}$; pentane, with almost the same molar mass, boils near $36^\circ\text{C}$; butan-1-ol, which can donate a hydrogen bond, boils near $118^\circ\text{C}$.
+The polar carbonyl also shapes the physical properties. Aldehydes and ketones have dipole–dipole attractions, so their boiling points lie above those of alkanes of similar molar mass but below those of alcohols. Butanal (molar mass $72\ \text{g mol}^{-1}$) boils near $75^\circ\text{C}$; pentane, with almost the same molar mass, boils near $36^\circ\text{C}$; butan-1-ol, which can donate a hydrogen bond, boils near $118^\circ\text{C}$.
 
 The first few members are appreciably soluble in water because the carbonyl oxygen accepts hydrogen bonds from water. Solubility falls as the hydrocarbon part grows. Methanal and ethanal are gases or very volatile liquids; the higher members are liquids or solids.
 
