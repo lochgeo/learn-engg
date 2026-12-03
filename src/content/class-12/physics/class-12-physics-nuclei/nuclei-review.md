@@ -33,7 +33,7 @@ After each lesson, close the explanation and redo its questions from a blank pag
 
 ## Mastery check
 
-Use $1\ \text{u}=931.5\ \text{MeV}$, $m_p=1.00728\ \text{u}$, $m_n=1.00867\ \text{u}$, $M(^1\mathrm H)=1.00783\ \text{u}$, $R_0=1.2\ \text{fm}$, $N_A=6.022\times10^{23}$, and $1\ \text{MeV}=1.6\times10^{-13}\ \text{J}$.
+Work each question on paper before opening the answer. Use $1\ \text{u}=931.5\ \text{MeV}$, $m_p=1.00728\ \text{u}$, $m_n=1.00867\ \text{u}$, $M(^1\mathrm H)=1.00783\ \text{u}$, $R_0=1.2\ \text{fm}$, $N_A=6.022\times10^{23}$, and $1\ \text{MeV}=1.6\times10^{-13}\ \text{J}$.
 
 ### 1. Nuclear radius
 

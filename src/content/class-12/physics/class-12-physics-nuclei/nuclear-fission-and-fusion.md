@@ -10,7 +10,9 @@ $$
 ^{235}_{92}\mathrm{U} + n \to {}^{141}_{56}\mathrm{Ba} + {}^{92}_{36}\mathrm{Kr} + 3n + \text{energy}.
 $$
 
-The fragments are more tightly bound per nucleon than the parent, so about $200\ \text{MeV}$ is released per fission. The emitted neutrons can induce further fissions, creating a **chain reaction**. Whether it runs away or stays controlled depends on how many neutrons are available:
+The fragments are more tightly bound per nucleon than the parent, so about $200\ \text{MeV}$ is released per fission. The emitted neutrons can induce further fissions, creating a **chain reaction**.
+
+Whether the chain reaction runs away or stays controlled depends on how many neutrons are available:
 
 - **Critical mass**: the minimum amount of fissile material for which, on average, each fission produces at least one further fission.
 - **Moderator** (water, heavy water, graphite): slows fast neutrons to thermal energies, where the fission probability of U-235 is much higher.
@@ -63,6 +65,8 @@ Per day ($86400\ \text{s}$): $3.1\times10^{19}\times8.64\times10^4\approx2.7\tim
 A second error is ignoring the neutrons in fission energy accounting: the $\sim200\ \text{MeV}$ includes kinetic energy of fragments, neutrons, gamma rays and beta decays of fragments, not just the initial split.
 
 ## Try it yourself
+
+Try these three estimates.
 
 **A.** How many fissions per second produce $1\ \text{MW}$ of power?
 

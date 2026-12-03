@@ -314,6 +314,8 @@ Which of the following statements are correct?
 
 ## Review by error, not by score
 
+Use the table below to turn each miss into a specific revision task.
+
 | If you missed… | Revisit | Then retry |
 | --- | --- | --- |
 | 1, 2, 11, 20 | Nuclear composition and size | Re-derive $R=R_0A^{1/3}$ and the density. |

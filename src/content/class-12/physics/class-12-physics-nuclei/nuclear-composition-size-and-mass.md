@@ -1,6 +1,8 @@
 ## Why the nucleus is its own subject
 
-The atom’s electrons determine chemistry, but almost all of its mass and all of its positive charge sit in a region roughly $10^{-5}$ of the atom’s radius. That region is the **nucleus**, and it obeys rules that have nothing to do with Coulomb attraction to electrons: the strong nuclear force, mass–energy equivalence, and radioactive decay. This module sets up the vocabulary—what a nucleus is made of, how big it is, and how its mass is quoted—so the rest of the chapter has a firm footing.
+The atom’s electrons determine chemistry, but almost all of its mass and all of its positive charge sit in a region roughly $10^{-5}$ of the atom’s radius. That region is the **nucleus**, and it obeys rules that have nothing to do with Coulomb attraction to electrons: the strong nuclear force, mass–energy equivalence, and radioactive decay.
+
+This module sets up the vocabulary the rest of the chapter depends on. It answers three practical questions: what a nucleus is made of, how big it is, and how its mass is quoted.
 
 ## 1. Composition: protons and neutrons
 
@@ -41,7 +43,9 @@ This is $10^{14}$ times the density of water—an immediate hint that nuclear ma
 
 ## 3. Mass: nuclear mass versus atomic mass
 
-Masses in nuclear work are quoted in **atomic mass units**: $1\ \text{u}=1.66054\times10^{-27}\ \text{kg}$, defined so that a neutral $^{12}\mathrm{C}$ atom has mass exactly $12\ \text{u}$. The mass of a nucleus is **not** the same as the atomic mass printed in tables; an atom includes $Z$ electrons. The relation is
+Masses in nuclear work are quoted in **atomic mass units**: $1\ \text{u}=1.66054\times10^{-27}\ \text{kg}$, defined so that a neutral $^{12}\mathrm{C}$ atom has mass exactly $12\ \text{u}$.
+
+The mass of a nucleus is **not** the same as the atomic mass printed in tables, because an atom includes $Z$ electrons. The relation is
 
 $$
 M_{\text{nucleus}} \approx M_{\text{atom}} - Z m_e + \frac{B_e}{c^2},
@@ -87,11 +91,15 @@ $$
 
 ## 5. A common mistake
 
-**Using the atomic mass as the nuclear mass in a binding-energy calculation without subtracting electrons.** For a heavy nucleus like $^{238}\mathrm{U}$ the electron mass is $92\times0.000549\ \text{u}\approx0.0505\ \text{u}$, which corresponds to about $47\ \text{MeV}$. That is not negligible when comparing masses to a few MeV. The safe habit is to work consistently with atomic masses on both sides of a reaction so the electron masses cancel, or to subtract $Z m_e$ explicitly when computing a nuclear mass.
+**Using the atomic mass as the nuclear mass in a binding-energy calculation without subtracting electrons.** For a heavy nucleus like $^{238}\mathrm{U}$ the electron mass is $92\times0.000549\ \text{u}\approx0.0505\ \text{u}$, which corresponds to about $47\ \text{MeV}$.
+
+That is not negligible when comparing masses to a few MeV. The safe habit is to work consistently with atomic masses on both sides of a reaction so the electron masses cancel, or to subtract $Z m_e$ explicitly when computing a nuclear mass.
 
 A related error is treating $R_0=1.2\ \text{fm}$ as an exact radius of every nucleon; it is an average, and measured radii vary by a few percent with $A$ and with the method used.
 
 ## Try it yourself
+
+Use the formulas above on these three quick questions.
 
 **A.** Estimate the radius of a $^{238}\mathrm{U}$ nucleus.
 

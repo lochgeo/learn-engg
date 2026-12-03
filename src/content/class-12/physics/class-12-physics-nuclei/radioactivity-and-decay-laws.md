@@ -23,7 +23,7 @@ The type of decay is governed by which process lowers the mass (and hence the en
 
 ## 2. The decay law
 
-Radioactive decay is a random process for individual nuclei, but for a large sample the number $N(t)$ remaining undecayed obeys a simple law. The rate of decay is proportional to the number present:
+Radioactive decay is a random process for individual nuclei. For a large sample, however, the number $N(t)$ remaining undecayed obeys a simple law: the rate of decay is proportional to the number present:
 
 $$
 \frac{dN}{dt} = -\lambda N,
@@ -46,7 +46,7 @@ Activity is measured in becquerels ($1\ \text{Bq}=1\ \text{decay/s}$) or curies 
 
 ## 3. Half-life and mean life
 
-The **half-life** $T_{1/2}$ is the time for half the sample to decay:
+The decay constant fixes two convenient time scales. The **half-life** $T_{1/2}$ is the time for half the sample to decay:
 
 $$
 \frac{N_0}{2}=N_0 e^{-\lambda T_{1/2}}
@@ -82,7 +82,9 @@ So one quarter remains, as expected after two half-lives.
 
 ## 5. A common mistake
 
-**Using $\lambda$ and $T_{1/2}$ interchangeably.** A problem may give a half-life and ask for activity after time $t$; the correct expression is $A=A_0\,2^{-t/T_{1/2}}$ or $A=A_0\,e^{-0.693\,t/T_{1/2}}$. Writing $A=A_0\,e^{-T_{1/2}t}$ is dimensionally wrong and gives nonsense. Always convert to $\lambda$ first if you use the exponential form, or use the base-2 form with the half-life directly.
+**Using $\lambda$ and $T_{1/2}$ interchangeably.** A problem may give a half-life and ask for activity after time $t$; the correct expression is $A=A_0\,2^{-t/T_{1/2}}$ or $A=A_0\,e^{-0.693\,t/T_{1/2}}$.
+
+Writing $A=A_0\,e^{-T_{1/2}t}$ is dimensionally wrong and gives nonsense. Always convert to $\lambda$ first if you use the exponential form, or use the base-2 form with the half-life directly.
 
 A second error is treating the decay of a *single* nucleus as predictable; the law is statistical and applies to large samples. For a few atoms, only probabilities are meaningful.
 
@@ -117,4 +119,4 @@ $\tau=1/\lambda=10\ \text{s}$, so $\lambda=0.1\ \text{s}^{-1}$ and $T_{1/2}=\ln2
 - A decay occurs only if its Q-value is positive.
 - Use base-2 or convert half-life to $\lambda$ carefully.
 
-The next module uses binding energy and decay concepts together: fission and fusion, chain reactions, and the energy released in reactors and stars.<|end|><|start|>write to=assistant<|channel|>analysis<|message|>Created file successfully: src/content/class-12/physics/class-12-physics-nuclei/radioactivity-and-decay-laws.md
+The next module uses binding energy and decay concepts together: fission and fusion, chain reactions, and the energy released in reactors and stars.

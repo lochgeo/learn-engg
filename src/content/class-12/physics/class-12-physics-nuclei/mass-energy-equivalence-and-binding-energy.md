@@ -20,7 +20,7 @@ a mass difference of $1\ \text{u}$ corresponds to $931.5\ \text{MeV}$ of energy.
 
 ## 2. Mass defect and binding energy
 
-For a nucleus $^A_Z\mathrm{X}$ with $Z$ protons and $N=A-Z$ neutrons, the **mass defect** is
+With the unit conversion in hand, we can ask how much energy a nucleus actually stores. For a nucleus $^A_Z\mathrm{X}$ with $Z$ protons and $N=A-Z$ neutrons, the **mass defect** is
 
 $$
 \Delta m = Z m_p + N m_n - M_{\text{nucleus}}.
@@ -50,7 +50,9 @@ $$
 \frac{B}{A} = \frac{\Delta m\,c^2}{A}.
 $$
 
-Plotting $B/A$ against $A$ gives a curve that rises steeply for light nuclei, reaches a broad maximum near $A\approx56$ (iron-56, about $8.8\ \text{MeV/nucleon}$), and then falls slowly for heavy nuclei to about $7.6\ \text{MeV/nucleon}$ for uranium. Three consequences follow:
+Plotting $B/A$ against $A$ gives a curve that rises steeply for light nuclei, reaches a broad maximum near $A\approx56$ (iron-56, about $8.8\ \text{MeV/nucleon}$), and then falls slowly for heavy nuclei to about $7.6\ \text{MeV/nucleon}$ for uranium.
+
+Three consequences follow:
 
 - Nuclei near iron-56 are the most stable; energy is released when lighter nuclei move toward iron or heavier nuclei move toward iron.
 - **Fusion** of light nuclei (small $A$) increases $B/A$, so energy is released.
@@ -74,7 +76,7 @@ $$
 B = 0.00240\times931.5 \approx 2.23\ \text{MeV}.
 $$
 
-Per nucleon: $B/A\approx1.12\ \text{MeV/nucleon}$, low on the curve, which is why the deuteron is the weakest bound stable nucleus and why deuterium is useful as fusion fuel (easy to disassemble, large energy gain per unit mass when fused).
+Per nucleon, $B/A\approx1.12\ \text{MeV/nucleon}$, which is low on the curve. That is why the deuteron is the weakest bound stable nucleus, and why deuterium is useful as fusion fuel: it is easy to disassemble and gives a large energy gain per unit mass when fused.
 
 **Sanity check:** a few MeV per nucleon is plausible for a light nucleus; the deuteron is known to be loosely bound, and $2.2\ \text{MeV}$ is the accepted value.
 
@@ -99,7 +101,9 @@ This matches the peak of the curve, confirming iron-56 as one of the most stable
 
 ## 6. A common mistake
 
-**Confusing mass defect with the mass of the nucleus.** The mass defect is a *difference* of masses, typically a few tenths of a u for medium nuclei. Treating the whole nuclear mass as “defect” and multiplying by $c^2$ gives absurd energies (thousands of MeV per nucleon). Always compute $\Delta m$ as free constituents minus bound nucleus before converting.
+**Confusing mass defect with the mass of the nucleus.** The mass defect is a *difference* of masses, typically a few tenths of a u for medium nuclei.
+
+Treating the whole nuclear mass as “defect” and multiplying by $c^2$ gives absurd energies (thousands of MeV per nucleon). Always compute $\Delta m$ as free constituents minus bound nucleus before converting.
 
 A second error is using proton mass $m_p$ instead of hydrogen-atom mass $M(^1\mathrm{H})$ when working with atomic masses, and forgetting to subtract electron masses. The hydrogen-atom form keeps the bookkeeping clean.
 

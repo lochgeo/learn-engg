@@ -37,7 +37,9 @@ This matches the observed range. The exchanged particle is the **pion** ($\pi^+$
 
 ## 4. Why the nucleus does not collapse or explode
 
-The balance of forces sets the equilibrium spacing. At large separation the nuclear force is zero and the Coulomb repulsion (for protons) is tiny, so nucleons would drift apart. As they approach, the attractive nuclear force turns on and pulls them in. If they get too close, the repulsive core pushes them out. The equilibrium separation is where the net force is zero, around $1$–$2\ \text{fm}$, which is exactly the observed inter-nucleon spacing. This is analogous to the equilibrium of two atoms in a molecule, but with a much stronger and shorter-ranged interaction.
+The balance of forces sets the equilibrium spacing. At large separation the nuclear force is zero and the Coulomb repulsion (for protons) is tiny, so nucleons would drift apart. As they approach, the attractive nuclear force turns on and pulls them in. If they get too close, the repulsive core pushes them out.
+
+The equilibrium separation is where the net force is zero, around $1$–$2\ \text{fm}$, which is exactly the observed inter-nucleon spacing. This is analogous to the equilibrium of two atoms in a molecule, but with a much stronger and shorter-ranged interaction.
 
 For heavy nuclei, the Coulomb repulsion accumulates over many proton pairs while the nuclear force saturates, so very heavy nuclei become unstable to fission. For very light nuclei, there are too few nucleons for the attraction to bind strongly, which is why hydrogen-1 is stable but a two-proton system is not.
 
@@ -60,6 +62,8 @@ $$
 A related error is confusing the nuclear force with the Coulomb force and trying to compute a nuclear binding from electrostatics; the Coulomb energy is a correction (and a destabilising one for heavy nuclei), not the binding mechanism.
 
 ## Try it yourself
+
+Check your understanding with these three questions.
 
 **A.** If the nuclear force were not saturated, how would the binding energy per nucleon scale with $A$ for large $A$?
 
