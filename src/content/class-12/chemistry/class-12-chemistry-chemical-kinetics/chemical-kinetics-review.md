@@ -156,4 +156,4 @@ You are ready to move on when you can:
 - explain, in collision-theory terms, why temperature and catalysts change the rate;
 - check that an answer has the right sign, units and physical magnitude.
 
-If one item still feels shaky, revisit that module and redo its questions without the reveal.<|end|><|start|>write to=assistant<|channel|>analysis<|message|>Created file successfully: src/content/class-12/chemistry/class-12-chemistry-chemical-kinetics/chemical-kinetics-review.md
+If one item still feels shaky, revisit that module and redo its questions without the reveal.

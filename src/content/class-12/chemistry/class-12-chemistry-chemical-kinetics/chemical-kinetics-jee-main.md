@@ -6,6 +6,8 @@ The goal is not only an answer. Before writing an equation, name the tool: order
 
 ## Conditions sheet
 
+Keep this table beside you as you work; each row pairs a clue in the question with the formula to reach for.
+
 | Situation | Start with | Check before using it |
 | --- | --- | --- |
 | Rate from a species change | $-\frac{1}{\nu}\frac{d[\text{reactant}]}{dt}$ | Signs and stoichiometric factors |
@@ -230,6 +232,8 @@ $90\%$ consumed means $10\%$ remains: $\ln(0.10/1.00)=-0.10\,t$, so $t=-\ln(0.10
 </details>
 
 ## Section C — 3 assertion–reason questions
+
+Judge each statement on its own first, then ask whether the reason explains the assertion.
 
 ### 16. Half-life and initial concentration
 

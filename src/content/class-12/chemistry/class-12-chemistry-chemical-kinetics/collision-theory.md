@@ -34,7 +34,9 @@ Even an energetic collision may fail if the molecules meet “back to back”. T
 
 ## 4. Unimolecular reactions and activation
 
-A unimolecular decomposition such as $\mathrm{A \rightarrow products}$ cannot react without first gaining energy by collision. The Lindemann mechanism proposes that $\mathrm{A}$ is energised by collision to $\mathrm{A^*}$, which then reacts or is deactivated by another collision. At high pressure many collisions occur, $\mathrm{A^*}$ is in steady state, and the reaction is first order. At low pressure collisions are rare, and the rate becomes second order (proportional to $[\mathrm{A}]^2$) because energisation is rate-limiting. This explains why “unimolecular” reactions can show pressure-dependent orders.
+A unimolecular decomposition such as $\mathrm{A \rightarrow products}$ cannot react without first gaining energy by collision. The Lindemann mechanism proposes that $\mathrm{A}$ is energised by collision to $\mathrm{A^*}$, which then reacts or is deactivated by another collision.
+
+At high pressure many collisions occur, $\mathrm{A^*}$ is in steady state, and the reaction is first order. At low pressure collisions are rare, and the rate becomes second order (proportional to $[\mathrm{A}]^2$) because energisation is rate-limiting. This explains why “unimolecular” reactions can show pressure-dependent orders.
 
 ## 5. Transition-state theory (briefly)
 
@@ -44,7 +46,9 @@ $$
 k = \frac{k_BT}{h}\,e^{-\Delta G^\ddagger/RT}
 $$
 
-where $\Delta G^\ddagger$ is the Gibbs energy of activation. This form separates enthalpic and entropic contributions ($\Delta G^\ddagger=\Delta H^\ddagger-T\Delta S^\ddagger$) and explains why reactions with loose transition states can be fast even with a moderate barrier. For board and JEE purposes the Arrhenius form is sufficient; transition-state theory is the deeper view.
+where $\Delta G^\ddagger$ is the Gibbs energy of activation. This form separates enthalpic and entropic contributions ($\Delta G^\ddagger=\Delta H^\ddagger-T\Delta S^\ddagger$) and explains why reactions with loose transition states can be fast even with a moderate barrier.
+
+For board and JEE purposes the Arrhenius form is sufficient; transition-state theory is the deeper view.
 
 ## 6. Effect of a catalyst
 

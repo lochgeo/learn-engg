@@ -19,7 +19,7 @@ $$
             = +\frac{1}{d}\frac{d[D]}{dt}
 $$
 
-Reactant concentrations decrease, so their derivatives carry a minus sign; products increase. The factor $1/\text{stoichiometric coefficient}$ ensures one single rate for the reaction. The instantaneous rate is the derivative at a moment; the average rate is $\Delta[\text{species}]/\Delta t$ over an interval.
+Reactant concentrations decrease, so their derivatives carry a minus sign; products increase. The factor $1/\text{stoichiometric coefficient}$ ensures one single rate for the reaction. Rate carries units of $\text{mol L}^{-1}\text{s}^{-1}$, often written $\text{M s}^{-1}$. The instantaneous rate is the derivative at a moment; the average rate is $\Delta[\text{species}]/\Delta t$ over an interval.
 
 **Worked example 1.** In $\mathrm{N_2 + 3H_2 \rightarrow 2NH_3}$, ammonia appears at $0.020\ \text{mol L}^{-1}\text{s}^{-1}$. The reaction rate is $\tfrac12(0.020)=0.010\ \text{mol L}^{-1}\text{s}^{-1}$, and hydrogen disappears at $3\times0.010=0.030\ \text{mol L}^{-1}\text{s}^{-1}$. The negative sign on $d[\mathrm{H_2}]/dt$ records disappearance.
 
@@ -50,7 +50,7 @@ For an elementary reaction the order with respect to each reactant equals its mo
 
 ## 4. Determining the order: initial rates
 
-The **method of initial rates** measures the rate at $t=0$ for several mixtures and compares how the rate changes when one concentration changes.
+The **method of initial rates** works by measuring the rate at $t=0$ for several mixtures, then comparing how the rate changes when only one concentration is varied.
 
 **Worked example 2.** For $\mathrm{A + B \rightarrow products}$:
 
@@ -66,7 +66,7 @@ Other common routes: a **half-life** that is independent of initial concentratio
 
 ## 5. What the rate constant really is
 
-$k$ is not a measure of “how fast the reaction goes”; it is the proportionality constant that makes the rate law true at a given temperature. It changes with temperature, with the presence of a catalyst, and sometimes with solvent or ionic strength, but it does not change with concentration. Two reactions with the same order can be compared by their $k$ values: the larger $k$ is the faster reaction at equal concentrations.
+So what exactly does $k$ represent? It is not a measure of “how fast the reaction goes”; it is the proportionality constant that makes the rate law true at a given temperature. It changes with temperature, with the presence of a catalyst, and sometimes with solvent or ionic strength, but it does not change with concentration. Two reactions with the same order can be compared by their $k$ values: the larger $k$ is the faster reaction at equal concentrations.
 
 <learning-block type="mistake" title="Stoichiometry is not order">
 A common error is to read the balanced equation $\mathrm{2H_2 + O_2 \rightarrow 2H_2O}$ and write $\text{rate}=k[\mathrm{H_2}]^2[\mathrm{O_2}]$. The exponents must come from experiment. For this reaction the actual rate law is far more complicated and involves a radical chain. Always measure, never assume.

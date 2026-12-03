@@ -41,7 +41,7 @@ A modest change in activation energy produces an enormous rate change — which 
 
 ## 4. Surface area and the state of subdivision
 
-For reactions involving a solid reactant or catalyst, only surface atoms can collide with the other phase. Grinding a solid into powder, or using a porous support, exposes more reactive sites and raises the rate. This is why coal dust explodes while a coal lump burns slowly, and why pharmaceutical tablets are sometimes micronised.
+For reactions involving a solid reactant or catalyst, only surface atoms can collide with the other phase. Think of the solid as reacting only at its exposed skin. Grinding a solid into powder, or using a porous support, exposes more reactive sites and raises the rate. This is why coal dust explodes while a coal lump burns slowly, and why pharmaceutical tablets are sometimes micronised.
 
 ## 5. Pressure (gaseous reactions)
 
@@ -49,11 +49,11 @@ For gases, increasing the total pressure at constant temperature raises the part
 
 ## 6. Nature of the reactants
 
-Some bonds are simply easier to break. $\mathrm{H_2}$ reacts faster than $\mathrm{D_2}$ because of the isotope effect (lighter atoms move faster and tunnel more readily). Ionic reactions in solution are often fast because no covalent bond needs breaking; reactions that must break strong bonds, such as $\mathrm{N_2}$ activation, are slow. The reaction medium, solvent polarity and ionic strength can also matter, especially for ionic mechanisms.
+Beyond the conditions you control, the reactants themselves matter. Some bonds are simply easier to break. $\mathrm{H_2}$ reacts faster than $\mathrm{D_2}$ because of the isotope effect (lighter atoms move faster and tunnel more readily). Ionic reactions in solution are often fast because no covalent bond needs breaking; reactions that must break strong bonds, such as $\mathrm{N_2}$ activation, are slow. The reaction medium, solvent polarity and ionic strength can also matter, especially for ionic mechanisms.
 
 ## 7. Light and other energy inputs
 
-Photochemical reactions absorb photons to reach an excited state; their rate depends on light intensity and wavelength, not on temperature in the ordinary sense. Photosynthesis and the photochemical smog formation from $\mathrm{NO_2}$ are examples. Radiation, ultrasound and mechanical stress can also initiate reactions.
+Finally, not every reaction is driven by heat. Photochemical reactions absorb photons to reach an excited state; their rate depends on light intensity and wavelength, not on temperature in the ordinary sense. Photosynthesis and the photochemical smog formation from $\mathrm{NO_2}$ are examples. Radiation, ultrasound and mechanical stress can also initiate reactions.
 
 <learning-block type="mistake" title="Catalyst myths">
 A catalyst is not consumed, does not change the equilibrium constant, and does not make an impossible reaction possible. It only lowers the activation energy of a pathway that already exists. Removing a catalyst slows the reaction back to its uncatalysed rate; it does not “use up” the reactants differently.

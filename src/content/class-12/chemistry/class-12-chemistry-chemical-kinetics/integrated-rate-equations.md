@@ -71,9 +71,11 @@ $$
 
 ## 4. Pseudo-first-order conditions
 
-When one reactant $B$ is present in large excess, its concentration barely changes, so $[B]\approx[B]_0$ and the rate law $\text{rate}=k[A][B]$ becomes $\text{rate}=k'[A]$ with $k'=k[B]_0$. The reaction then follows first-order kinetics in $[A]$, and a plot of $\ln[A]$ versus $t$ gives $k'$. This trick is used to measure second-order rate constants for reactions such as ester hydrolysis, where water is in huge excess.
+When one reactant $B$ is present in large excess, its concentration barely changes, so $[B]\approx[B]_0$ and the rate law $\text{rate}=k[A][B]$ becomes $\text{rate}=k'[A]$ with $k'=k[B]_0$. In effect, the second-order reaction hides behind first-order behaviour. The reaction then follows first-order kinetics in $[A]$, and a plot of $\ln[A]$ versus $t$ gives $k'$. This trick is used to measure second-order rate constants for reactions such as ester hydrolysis, where water is in huge excess.
 
 ## 5. Choosing the order from data
+
+So far each order has its own signature plot. Here they are side by side:
 
 | Linear plot | Implied order | Half-life behaviour |
 | --- | --- | --- |

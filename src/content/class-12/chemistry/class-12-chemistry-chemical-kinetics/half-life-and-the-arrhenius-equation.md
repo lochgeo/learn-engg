@@ -4,6 +4,8 @@ Half-life is the time for a reactant concentration to fall to half its initial v
 
 ## 1. Half-life by order
 
+Half-life follows directly from the integrated equations and gives a quick read on the order.
+
 | Order | Half-life $t_{1/2}$ | Dependence on $[A]_0$ |
 | --- | --- | --- |
 | 0 | $\dfrac{[A]_0}{2k}$ | proportional |
@@ -60,7 +62,9 @@ The half-life of this first-order process would be $0.693/0.11\approx 6.3\ \text
 
 ## 4. What $A$ and $E_a$ mean physically
 
-$E_a$ is the minimum energy that colliding molecules must possess (in the correct orientation) for reaction to occur; it is the height of the energy barrier. $A$ bundles together the collision frequency and the steric requirement. A catalyst lowers $E_a$ by providing a different pathway; it does not change $A$ much and does not change $\Delta H$ or the equilibrium constant. Increasing temperature raises $k$ mainly by increasing the exponential factor, not by changing $A$.
+$E_a$ is the minimum energy that colliding molecules must possess (in the correct orientation) for reaction to occur; it is the height of the energy barrier. $A$ bundles together the collision frequency and the steric requirement.
+
+The two parameters play different roles. A catalyst lowers $E_a$ by providing a different pathway; it does not change $A$ much and does not change $\Delta H$ or the equilibrium constant. Increasing temperature raises $k$ mainly by increasing the exponential factor, not by changing $A$.
 
 ## 5. Common pitfalls
 
