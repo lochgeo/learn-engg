@@ -34,6 +34,8 @@ The IUPAC system treats the larger carbon group as the parent chain and the smal
 
 The common style simply names both organic groups in alphabetical order and adds “ether”. It is still widely used for simple symmetrical ethers such as diethyl ether.
 
+With the names settled, the central practical question is how to build the $\mathrm{C{-}O{-}C}$ link in the first place.
+
 ## 3. Williamson synthesis
 
 The most reliable way to make an ether is to join an alkoxide to a haloalkane:

@@ -19,6 +19,8 @@ The optional timed paper is deliberately left until the end. Its value is in cho
 
 ## First choose the tool
 
+When a question mixes several ideas, the first decision is which tool to reach for. Use this table as a starting point, then check the functional group and the conditions.
+
 | Clue in the question | Start with |
 | --- | --- |
 | “Name this compound” | Longest chain containing –OH; number to give –OH the lowest locant; ethers use an alkoxy prefix |

@@ -18,7 +18,9 @@ The modern low-pressure process uses a copper–zinc oxide–alumina catalyst. O
 
 Methanol is mainly used as a chemical feedstock rather than as a fuel. It is oxidised to methanal (formaldehyde), which is used in resins and adhesives; carbonylated to ethanoic acid; converted to methyl *tert*-butyl ether; and used to make biodiesel. It is also a solvent and a possible fuel for fuel cells.
 
-The hazard is severe. Methanol is metabolised in the liver by alcohol dehydrogenase to methanal, which is then oxidised to methanoic acid. Methanal damages the optic nerve and methanoic acid causes metabolic acidosis. Small volumes can cause blindness or death. The treatment is to give ethanol or fomepizole, both of which compete for the enzyme and slow the formation of the toxic metabolites. This is why industrial ethanol is deliberately denatured with methanol and other unpleasant substances: it makes the ethanol unfit to drink and avoids beverage excise duty, but it also makes the mixture dangerous.
+The hazard is severe. Methanol is metabolised in the liver by alcohol dehydrogenase to methanal, which is then oxidised to methanoic acid. Methanal damages the optic nerve and methanoic acid causes metabolic acidosis. Small volumes can cause blindness or death.
+
+The treatment is to give ethanol or fomepizole, both of which compete for the enzyme and slow the formation of the toxic metabolites. This is why industrial ethanol is deliberately denatured with methanol and other unpleasant substances: it makes the ethanol unfit to drink and avoids beverage excise duty, but it also makes the mixture dangerous.
 
 ## 2. Ethanol
 

@@ -14,7 +14,7 @@ Alcohols are classified by the number of carbon atoms bonded directly to the **c
 | Secondary ($2^\circ$) | two | propan-2-ol, $\mathrm{CH_3CH(OH)CH_3}$ |
 | Tertiary ($3^\circ$) | three | 2-methylpropan-2-ol, $\mathrm{(CH_3)_3COH}$ |
 
-Methanol, $\mathrm{CH_3OH}$, has no other carbon on its carbinol carbon. It is usually treated as a primary alcohol for naming purposes, but it is the simplest member of the family rather than a typical $1^\circ$ alcohol.
+Methanol, $\mathrm{CH_3OH}$, has no other carbon attached to its carbinol carbon. It is usually treated as a primary alcohol for naming purposes, but it is the simplest member of the family rather than a typical $1^\circ$ alcohol.
 
 A second classification counts the hydroxyl groups. **Monohydric** alcohols have one –OH, **dihydric** alcohols have two, and **trihydric** alcohols have three. Ethane-1,2-diol (glycol) and propane-1,2,3-triol (glycerol) are the standard dihydric and trihydric examples.
 
@@ -72,6 +72,8 @@ The common style names both groups and adds “ether”:
 
 In an aryl ether the ring is the parent and the alkoxy group is the prefix, so $\mathrm{C_6H_5OC_2H_5}$ is ethoxybenzene (phenetole).
 
+Naming settles what a compound is called. The next question is how its oxygen shapes the molecule and drives its physical behaviour.
+
 ## 4. What the oxygen does to shape and bonding
 
 The oxygen in an alcohol or ether is approximately $sp^3$ hybridised, with two bonding pairs and two lone pairs. The result is a **bent** arrangement rather than a straight line:
@@ -118,7 +120,7 @@ A DBE of zero means no double bond and no ring. The oxygen must therefore be sin
 
 The molar mass is $3(12.0)+8(1.0)+16.0=60.0\ \text{g mol}^{-1}$ for all three, so mass alone cannot distinguish them. The alcohol isomers have much higher boiling points because each molecule can both donate and accept an $\mathrm{O{-}H}\cdots\mathrm{O}$ hydrogen bond. Methoxyethane can only accept, so its boiling point is close to that of a molecule of similar size with no hydrogen bonding at all.
 
-As a sanity check, the formula is saturated: $C_3H_8$ is propane, and inserting one oxygen into a $\mathrm{C{-}H}$ or $\mathrm{C{-}C}$ relationship gives an alcohol or an ether without changing the hydrogen count. That is exactly what a DBE of zero predicts.
+As a sanity check, the formula is saturated: $C_3H_8$ is propane, and inserting one oxygen into a $\mathrm{C{-}H}$ or $\mathrm{C{-}C}$ bond gives an alcohol or an ether without changing the hydrogen count. That is exactly what a DBE of zero predicts.
 
 <learning-block type="mistake" title="Naming and classification traps">
 

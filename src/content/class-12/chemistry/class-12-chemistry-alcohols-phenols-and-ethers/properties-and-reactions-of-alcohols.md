@@ -46,7 +46,7 @@ $$
 \mathrm{C_2H_5ONa + H_2O \rightarrow C_2H_5OH + NaOH}.
 $$
 
-The order methanol > ethanol > propan-2-ol > tert-butanol is partly an inductive effect: alkyl groups donate electron density and destabilise the negative charge on oxygen. Solvation also matters, because a small alkoxide is better solvated by water. The important comparison for this chapter is with phenol: phenol is about a million times more acidic than ethanol, for reasons developed in the phenol module.
+The order methanol > ethanol > propan-2-ol > tert-butanol (2-methylpropan-2-ol) is partly an inductive effect: alkyl groups donate electron density and destabilise the negative charge on oxygen. Solvation also matters, because a small alkoxide is better solvated by water. The important comparison for this chapter is with phenol: phenol is about a million times more acidic than ethanol, for reasons developed in the phenol module.
 
 ## 3. Reaction with alkali metals
 
@@ -68,7 +68,7 @@ $$
 
 The reaction is reversible and usually reaches an equilibrium. To improve the yield, use an excess of one reactant or remove water as it forms. The acid catalyst protonates the carbonyl oxygen, making the carbonyl carbon more electrophilic; the alcohol then attacks, a tetrahedral intermediate forms, and water leaves.
 
-Esterification is much easier with an acid chloride or an acid anhydride than with a carboxylic acid. Those derivatives are more reactive and do not produce water as the leaving group in the same way. This matters for phenols, whose –OH is a poor nucleophile towards carboxylic acids.
+Esterification is much easier with an acid chloride or an acid anhydride than with a carboxylic acid. Those derivatives are more reactive and do not release water when they react. This matters for phenols, whose –OH is a poor nucleophile towards carboxylic acids.
 
 ## 5. Reaction with hydrogen halides
 

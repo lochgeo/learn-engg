@@ -182,6 +182,8 @@ $$
 
 ## Section B — 5 numerical-value questions
 
+Section A tested recognition. These questions ask you to carry a calculation through without losing sight of the chemistry, and to report the answer with sensible units.
+
 ### 11. Phenol from benzene
 
 Benzene is converted to phenol by the cumene process. What mass of phenol is obtained from $39\ \text{g}$ of benzene at $80\%$ yield? Give your answer in grams.

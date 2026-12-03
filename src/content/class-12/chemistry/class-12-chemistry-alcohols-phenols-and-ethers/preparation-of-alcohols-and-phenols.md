@@ -81,7 +81,7 @@ All glassware and solvent must therefore be dry. Carbon dioxide is not a carbony
 
 ## 5. Industrial routes to methanol and ethanol
 
-Methanol is made from synthesis gas over a copper–zinc oxide–alumina catalyst at about $573$–$673\ \text{K}$ and $50$–$100\ \text{atm}$:
+Methanol is made from synthesis gas (a mixture of carbon monoxide and hydrogen) over a copper–zinc oxide–alumina catalyst at about $573$–$673\ \text{K}$ and $50$–$100\ \text{atm}$:
 
 $$
 \mathrm{CO + 2H_2 \rightarrow CH_3OH}.
@@ -96,6 +96,8 @@ $$
 $$
 
 The fermentation is carried out near $298$–$310\ \text{K}$ and becomes self-limiting at about $15\%$ ethanol by volume, because yeast cannot survive a higher alcohol concentration. Industrial ethanol for fuel or solvent is often made by ethene hydration instead, because it is faster and gives a more concentrated product.
+
+So far every route has built an alcohol. Phenol needs a different strategy, because its oxygen must end up directly on an aromatic ring.
 
 ## 6. Phenol from cumene
 

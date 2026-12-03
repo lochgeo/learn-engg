@@ -12,7 +12,7 @@ $$
 \mathrm{C_6H_5OH + H_2O \rightleftharpoons C_6H_5O^- + H_3O^+}.
 $$
 
-The phenoxide ion, $\mathrm{C_6H_5O^-}$, has four important resonance contributors. The negative charge is not confined to oxygen: it is also placed on the *ortho* and *para* ring carbons, with the *meta* positions left largely unaffected. Spreading charge over several atoms lowers the energy of the ion and shifts the equilibrium to the right.
+The phenoxide ion, $\mathrm{C_6H_5O^-}$, has four important resonance contributors. In each one the atoms stay in the same places, but the negative charge moves. It is not confined to oxygen: it is also placed on the *ortho* and *para* ring carbons, with the *meta* positions left largely unaffected. Spreading charge over several atoms lowers the energy of the ion and shifts the equilibrium to the right.
 
 An alkoxide has no comparable delocalisation. The negative charge remains localised on a single oxygen, so the ion is higher in energy and the alcohol is much less willing to lose its proton. The aromatic ring is therefore not a passive substituent; it is the reason phenol is acidic.
 
@@ -140,7 +140,7 @@ $$
 
 The product, *p*-hydroxyazobenzene, is orange. The coupling is an electrophilic substitution in which the diazonium ion acts as the electrophile.
 
-A simple laboratory test for phenol is the violet colour produced with neutral iron(III) chloride solution. Alcohols do not give this colour. Bromine water gives a white precipitate, and the iodoform test is negative for phenol itself.
+A simple laboratory test for phenol is the violet colour produced with neutral iron(III) chloride ($\mathrm{FeCl_3}$) solution. Alcohols do not give this colour. Bromine water gives a white precipitate, and the iodoform test is negative for phenol itself.
 
 ## 8. Worked example: pH of a phenol solution
 
