@@ -6,6 +6,8 @@ Answers are worked in full. Mark a question wrong if you chose the right option 
 
 ## Conditions and formula sheet
 
+Keep this sheet closed while you attempt the paper; come back to it only to check your reasoning afterwards.
+
 | Situation | Reagent or condition | Product or check |
 | --- | --- | --- |
 | Haloalkane + aqueous KOH | warm | alcohol (SN2/SN1) |

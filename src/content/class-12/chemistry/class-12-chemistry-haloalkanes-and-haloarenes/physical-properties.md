@@ -81,7 +81,7 @@ For the same volume, chloroform is heavier, so it forms the **lower** layer. The
 
 ## 5. Deriving molar mass from vapour density
 
-The ideal-gas equation links density to molar mass. Starting from $PV=nRT$ and $n=m/M$,
+Boiling point, melting point and density describe the condensed phases; for a volatile haloalkane, ideal-gas ideas can identify the molecule itself. The ideal-gas equation links density to molar mass. Starting from $PV=nRT$ and $n=m/M$,
 
 $$
 PV = \frac{m}{M}RT \quad\Rightarrow\quad M = \frac{mRT}{PV} = \frac{\rho RT}{P}.
@@ -145,4 +145,5 @@ $M = \rho RT/P = (3.03)(0.0821)(373)/1.00 = 92.8\ \text{g mol}^{-1}$. A chloroal
 - Melting point depends strongly on symmetry and crystal packing, not just on molar mass.
 - Haloalkanes have no hydrogen-bond donor, so they are sparingly soluble in water and soluble in organic solvents.
 - Density rises with halogen mass and number, but not every haloalkane is denser than water.
-- Vapour density gives molar mass through $M=\rho RT/P$; it does not distinguish isomers. The same polar C–X bond that raises the boiling point makes the carbon electrophilic in the next module.
+- Vapour density gives molar mass through $M=\rho RT/P$; it does not distinguish isomers.
+- The same polar C–X bond that raises the boiling point makes the carbon electrophilic in the next module.

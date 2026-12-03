@@ -16,9 +16,9 @@ Because the family is large, the first job is to classify a structure and name i
 
 The labels *allylic* and *benzylic* describe the position of the halogen, not a separate hybridisation class. The carbon carrying X is still $sp^3$, but the adjacent π system stabilises both the transition state and any carbocation. Vinylic and aryl halides are the opposite case: the carbon carrying X is $sp^2$, the C–X bond has partial double-bond character, and backside attack is blocked.
 
-A second classification counts the halogens: monohalo ($\mathrm{CH_3Cl}$), dihalo ($\mathrm{CH_2Cl_2}$, $\mathrm{CH_2BrCH_2Br}$), trihalo ($\mathrm{CHCl_3}$), tetrahalo ($\mathrm{CCl_4}$) and polyhalo generally. The count matters for density, boiling point and the number of possible substitution products.
+A second way of classifying counts the halogens: monohalo ($\mathrm{CH_3Cl}$), dihalo ($\mathrm{CH_2Cl_2}$, $\mathrm{CH_2BrCH_2Br}$), trihalo ($\mathrm{CHCl_3}$), tetrahalo ($\mathrm{CCl_4}$) and polyhalo generally. The count matters for density, boiling point and the number of possible substitution products.
 
-A third classification counts the carbon atoms directly bonded to the carbon that carries X:
+A third way counts the carbon atoms directly bonded to the carbon that carries X:
 
 - **Primary (1°)**: one carbon neighbour, as in 1-chlorobutane.
 - **Secondary (2°)**: two carbon neighbours, as in 2-chlorobutane.
@@ -57,7 +57,7 @@ Benzyl chloride is a trap. Its $\mathrm{CH_2Cl}$ carbon is $sp^3$, so it behaves
 
 ## 3. From a name to a formula: the board-exam pattern
 
-A name can be converted into a molecular formula, a molar mass and a percentage composition. Take 2-bromobutane, $\mathrm{CH_3CHBrCH_2CH_3}$.
+A name is not just a label. It can be converted into a molecular formula, a molar mass and a percentage composition. Take 2-bromobutane, $\mathrm{CH_3CHBrCH_2CH_3}$.
 
 The skeleton has four carbons and nine hydrogens, plus one bromine: $\mathrm{C_4H_9Br}$. Using $C=12.0$, $H=1.0$ and $Br=79.9$,
 

@@ -69,7 +69,7 @@ E1 is favoured by tertiary substrates, weak bases such as water or ethanol, pola
 
 ## 3. Why heat favours elimination
 
-Elimination converts a single molecule into two or more particles, so it increases the entropy of the system. For E1,
+Substrate and base set the menu; temperature shifts the balance between the two pathways. Elimination converts a single molecule into two or more particles, so it increases the entropy of the system. For E1,
 
 $$
 \mathrm{R-X \rightarrow alkene + HX},

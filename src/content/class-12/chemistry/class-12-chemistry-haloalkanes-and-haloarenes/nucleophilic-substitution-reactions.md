@@ -119,7 +119,7 @@ This is a guide, not a law. A strong nucleophile can also act as a base and prom
 
 ## 5. The reaction toolbox
 
-The same substitution can install many functional groups:
+Once the mechanism is chosen, the same substitution can install many functional groups:
 
 $$
 \mathrm{R-X + OH^- \rightarrow R-OH + X^-}

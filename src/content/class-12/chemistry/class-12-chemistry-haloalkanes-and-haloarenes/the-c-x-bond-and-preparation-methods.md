@@ -85,7 +85,7 @@ The last reaction is popular because both by-products are gases, so the product 
 
 ## 4. Preparation from alkanes and alkenes
 
-**Free-radical halogenation** replaces a hydrogen on an alkane:
+Alcohols are the most controllable starting point, but alkanes and alkenes also supply halides. **Free-radical halogenation** replaces a hydrogen on an alkane:
 
 $$
 \mathrm{CH_4 + Cl_2 \xrightarrow{h\nu} CH_3Cl + HCl}.
@@ -113,7 +113,7 @@ $$
 
 ## 5. Halogen exchange and haloarenes
 
-Two exchange reactions convert one halide into another.
+Two exchange reactions convert one halide into another. The first swaps the halogen for a heavier one; the second swaps it for fluorine.
 
 **Finkelstein reaction.** Treating a chloride or bromide with sodium iodide in dry acetone gives the iodide:
 

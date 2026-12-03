@@ -57,7 +57,7 @@ which is the reverse of the SN1/SN2 order. Fluorine is the most electronegative 
 
 ## 3. Electrophilic substitution on the ring
 
-The halogen is **ortho/para-directing but deactivating**. The lone pair donates electron density into the ring by resonance, which favours attack at the ortho and para positions. The halogen is also electronegative and withdraws electron density inductively, which makes the ring less reactive than benzene overall. The two effects act together: the ring is slower to react than benzene, but the products are mainly ortho and para.
+Nucleophilic substitution needs forcing conditions, but the ring still reacts readily with electrophiles. The halogen is **ortho/para-directing but deactivating**. The lone pair donates electron density into the ring by resonance, which favours attack at the ortho and para positions. The halogen is also electronegative and withdraws electron density inductively, which makes the ring less reactive than benzene overall. The two effects act together: the ring is slower to react than benzene, but the products are mainly ortho and para.
 
 Nitration of chlorobenzene gives a mixture of 2-nitrochlorobenzene and 4-nitrochlorobenzene, with the para isomer usually major because it is less hindered:
 
@@ -88,6 +88,8 @@ $$
 Copper(I) bromide gives bromobenzene. **Balz–Schiemann** reaction: the diazonium tetrafluoroborate salt is heated to give fluorobenzene. Potassium iodide gives iodobenzene.
 
 ## 5. Polyhalogen compounds
+
+Many familiar halogen compounds carry more than one halogen, and each has a characteristic use and hazard.
 
 | Compound | Formula | Key facts |
 | --- | --- | --- |

@@ -17,6 +17,8 @@ After each concept module, close the explanation and try its questions from a bl
 
 ## First choose the tool
 
+Before calculating, decide what kind of question you are answering. The first clue in the wording usually points to the right method.
+
 | Clue in the question | Start with |
 | --- | --- |
 | A structure is given and a name is asked | Longest chain, halogen prefixes, lowest locant set, alphabetical tie-break |
