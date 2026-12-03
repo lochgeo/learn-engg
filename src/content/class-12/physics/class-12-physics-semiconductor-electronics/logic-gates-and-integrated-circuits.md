@@ -6,7 +6,7 @@ If a transistor can be fully on or fully off, then a collection of transistors c
 
 Digital circuits use two voltage levels, labelled 0 (low) and 1 (high). A **logic gate** is a circuit with one or more binary inputs and a single binary output, whose output is determined by a Boolean function of the inputs.
 
-The standard gates, with their Boolean expressions and truth tables:
+The standard gates and their Boolean expressions:
 
 - **NOT (inverter):** $Y=\overline{A}$. Output is the opposite of the input.
 - **AND:** $Y=A\cdot B$. Output 1 only if both inputs are 1.
@@ -20,7 +20,7 @@ NAND and NOR are **universal gates**: any Boolean function, and hence any logic 
 
 ## 2. Building logic with transistors
 
-A transistor in saturation/cut-off acts as a switch. By arranging switches in series or parallel between a power rail and ground, the basic gates are realised:
+These abstract functions can be realised in hardware. A transistor in saturation/cut-off acts as a switch. By arranging switches in series or parallel between a power rail and ground, the basic gates are realised:
 
 - Switches in **series** conduct only when all are closed → AND.
 - Switches in **parallel** conduct if any is closed → OR.
@@ -41,7 +41,7 @@ Together with Boolean algebra, they allow a given function to be rewritten in a 
 
 ## 4. Integrated circuits
 
-An **integrated circuit (IC)** places many transistors, diodes and resistors on a single silicon chip. By complexity:
+In practice, gates are not wired from discrete transistors. An **integrated circuit (IC)** places many transistors, diodes and resistors on a single silicon chip. By complexity:
 
 - SSI: tens of components (basic gates).
 - MSI: hundreds (adders, multiplexers, decoders).

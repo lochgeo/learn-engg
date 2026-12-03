@@ -9,11 +9,13 @@ A **bipolar junction transistor (BJT)** is two p–n junctions sharing a thin mi
 - **n-p-n**: n-type emitter, p-type base, n-type collector.
 - **p-n-p**: p-type emitter, n-type base, p-type collector.
 
-The **emitter** is heavily doped and injects carriers; the **base** is thin and lightly doped; the **collector** is moderately doped and collects carriers. The three terminals are E, B and C. In diagrams the emitter arrow points in the direction of conventional current for an n-p-n (outward from base) and opposite for a p-n-p.
+The **emitter** is heavily doped and injects carriers; the **base** is thin and lightly doped; the **collector** is moderately doped and collects carriers. The three terminals are E, B and C.
+
+In diagrams the emitter arrow points in the direction of conventional current for an n-p-n (outward from base) and opposite for a p-n-p.
 
 ## 2. Biasing and operation
 
-For active (amplifier) mode:
+The transistor amplifies only in one particular bias arrangement. For active (amplifier) mode:
 
 - Emitter–base junction: **forward** biased.
 - Collector–base junction: **reverse** biased.
@@ -57,7 +59,7 @@ so the voltage gain is roughly $-\beta R_C/R_{in}$. The minus sign indicates pha
 
 Driven hard into **saturation** (both junctions forward-biased), the transistor acts as a closed switch with a small voltage drop. Driven to **cut-off** (both junctions reverse-biased), it acts as an open switch. This on/off behaviour is the basis of digital logic and power control.
 
-## 6. Worked example
+## 6. Worked example: current gains
 
 An n-p-n transistor has $\alpha=0.985$ and emitter current $I_E=5.0\ \text{mA}$. Find $I_C$, $I_B$ and $\beta$.
 

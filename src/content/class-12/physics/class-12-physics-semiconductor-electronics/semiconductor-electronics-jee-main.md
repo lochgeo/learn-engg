@@ -2,7 +2,7 @@
 
 This is a **50-minute, no-notes** practice set for after you complete the chapter lessons. Use $T=300\ \text{K}$, $V_T=0.026\ \text{V}$ and $n_i(\text{Si})=1.5\times10^{16}\ \text{m}^{-3}$ unless a question states otherwise. Spend roughly 15 minutes on Section A, 20 on Section B, 10 on Section C, and 5 on Section D. Mark a question for review after 90 seconds; do not let one calculation consume the paper.
 
-The goal is not only an answer. Before writing an equation, name the system and choose the tool: band gap, doping, junction, rectifier, transistor or logic.
+The goal is not only an answer. Before writing an equation, name the system and choose the tool: band gap, doping, junction, rectifier, transistor or logic. Answers and reasoning follow each question, so commit to a choice before you open them.
 
 ## Conditions sheet
 
@@ -91,7 +91,7 @@ For the same peak voltage $V_m$, the average DC output of a full-wave rectifier 
 
 ### 6. LED wavelength
 
-A LED material with band gap $2.5\ \text{eV}$ emits approximately at:
+An LED material with band gap $2.5\ \text{eV}$ emits approximately at:
 
 - A. $496\ \text{nm}$
 - B. $620\ \text{nm}$

@@ -4,7 +4,9 @@ Join a piece of p-type semiconductor to a piece of n-type and something remarkab
 
 ## 1. Formation of the junction
 
-Before contact, the p-side has many holes and few electrons; the n-side has many electrons and few holes. On contact, diffusion drives majority carriers across the boundary: holes from p to n, electrons from n to p. Where they meet they recombine, exposing the fixed donor ions on the n-side (positive) and acceptor ions on the p-side (negative). The resulting thin layer with no mobile carriers is the **depletion region**, and the separated charge creates an electric field pointing from n to p.
+Before contact, the p-side has many holes and few electrons; the n-side has many electrons and few holes.
+
+On contact, diffusion drives majority carriers across the boundary: holes from p to n, electrons from n to p. Where they meet they recombine, exposing the fixed donor ions on the n-side (positive) and acceptor ions on the p-side (negative). The resulting thin layer with no mobile carriers is the **depletion region**, and the separated charge creates an electric field pointing from n to p.
 
 The field opposes further diffusion. Equilibrium is reached when the drift current due to the field balances the diffusion current. The potential difference across the depletion region is the **barrier potential** (or built-in potential) $V_0$:
 
@@ -16,7 +18,7 @@ A more precise form uses the carrier densities: $V_0=(k_BT/e)\ln(N_AN_D/n_i^2)$.
 
 ## 2. Forward bias
 
-Connect the p-side to the positive terminal and the n-side to the negative terminal. The applied voltage opposes the built-in field, narrowing the depletion region and lowering the barrier. Once the applied voltage exceeds $V_0$ (about $0.6$–$0.7\ \text{V}$ for silicon), majority carriers flood across and a large current flows. The current rises roughly exponentially:
+Connect the p-side to the positive terminal and the n-side to the negative terminal; this is **forward bias**. The applied voltage opposes the built-in field, narrowing the depletion region and lowering the barrier. Once the applied voltage exceeds $V_0$ (about $0.6$–$0.7\ \text{V}$ for silicon), majority carriers flood across and a large current flows. The current rises roughly exponentially:
 
 $$
 I = I_s\left(e^{V/V_T}-1\right),\qquad V_T=\frac{k_BT}{e}\approx0.026\ \text{V at }300\ \text{K},
@@ -26,7 +28,7 @@ where $I_s$ is the small **reverse saturation current**. $V_T$ is the thermal vo
 
 ## 3. Reverse bias
 
-Connect the p-side to the negative terminal. The applied field adds to the built-in field, widening the depletion region and raising the barrier. Majority carriers are pulled away from the junction; only the tiny minority-carrier current $I_s$ flows, essentially independent of voltage. The diode is "off".
+Connect the p-side to the negative terminal; this is **reverse bias**. The applied field adds to the built-in field, widening the depletion region and raising the barrier. Majority carriers are pulled away from the junction; only the tiny minority-carrier current $I_s$ flows, essentially independent of voltage. The diode is "off".
 
 If the reverse voltage is large enough, **breakdown** occurs: the field accelerates carriers to energies that ionise lattice atoms (avalanche) or tunnel across the narrow depletion region (Zener). Either way the reverse current rises sharply. Diodes are rated by their breakdown voltage.
 

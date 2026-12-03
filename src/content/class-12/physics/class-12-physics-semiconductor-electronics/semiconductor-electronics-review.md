@@ -12,7 +12,7 @@ This chapter moves from the physics of solids to devices and then to digital log
 
 After each lesson, close the explanation and redo its "Try it yourself" questions from a blank page. Take a short break halfway through.
 
-After this core pass, use the JEE Main timed practice module for a $50$-minute mixed set. Save it for when you can already solve the chapter tools one at a time.
+After this core pass, use the JEE Main timed practice module for a $50$-minute mixed set. Save it for when you can already solve the chapter's tools one at a time.
 
 ## First choose the tool
 
@@ -31,7 +31,7 @@ After this core pass, use the JEE Main timed practice module for a $50$-minute m
 
 ## Mastery check
 
-Try each without looking at the answer first. Use $T=300\ \text{K}$, $V_T=0.026\ \text{V}$, $n_i(\text{Si})=1.5\times10^{16}\ \text{m}^{-3}$ unless stated otherwise.
+Try each without looking at the answer first. Each question targets one module, so a miss tells you where to revisit. Use $T=300\ \text{K}$, $V_T=0.026\ \text{V}$, $n_i(\text{Si})=1.5\times10^{16}\ \text{m}^{-3}$ unless stated otherwise.
 
 ### 1. Classify by gap
 

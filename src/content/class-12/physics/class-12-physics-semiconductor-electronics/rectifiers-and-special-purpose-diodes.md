@@ -22,6 +22,8 @@ $$
 
 The ripple frequency doubles, so filtering (a capacitor across the load) is easier. Practical supplies add a capacitor and often a regulator after the rectifier.
 
+**Quick check:** a full-wave rectifier fed from a $12\ \text{V}$ (rms) mains transformer has peak $V_m=12\sqrt2\approx17.0\ \text{V}$, so $V_{dc}=2V_m/\pi\approx10.8\ \text{V}$ before diode drops and filtering.
+
 ## 2. Zener diode
 
 A Zener diode is designed to operate in reverse breakdown. Its reverse characteristic is almost vertical at a well-defined **Zener voltage** $V_Z$: once breakdown begins, the voltage across it stays nearly $V_Z$ even as the current changes over a wide range. Used in reverse bias with a series resistor, it holds the load voltage constant, protecting circuits against over-voltage and providing a reference.
@@ -47,15 +49,13 @@ A **solar cell** is essentially a large-area photodiode operated at zero or smal
 
 ## 5. Worked example: LED wavelength
 
-A LED is made from a material with band gap $E_g=1.9\ \text{eV}$. Estimate its emission wavelength.
+An LED is made from a material with band gap $E_g=1.9\ \text{eV}$. Estimate its emission wavelength.
 
 $$
 \lambda \approx \frac{1240}{1.9}\ \text{nm}\approx 653\ \text{nm},
 $$
 
 which is red light. **Sanity check:** smaller gap would give longer wavelength (infrared); larger gap gives blue/UV. The estimate matches the colour of common red LEDs.
-
-A second quick check: a full-wave rectifier fed from a $12\ \text{V}$ (rms) mains transformer has peak $V_m=12\sqrt2\approx17.0\ \text{V}$, so $V_{dc}=2V_m/\pi\approx10.8\ \text{V}$ before diode drops and filtering.
 
 ## 6. A common mistake
 
@@ -77,7 +77,7 @@ Half-wave: $V_m/\pi\approx0.318V_m$. Full-wave: $2V_m/\pi\approx0.637V_m$. The f
 (i) Zener diode rated $5.6\ \text{V}$; (ii) LED; (iii) photodiode in reverse bias.
 </details>
 
-**C.** A LED emits at $590\ \text{nm}$ (yellow). Estimate the band gap of its material.
+**C.** An LED emits at $590\ \text{nm}$ (yellow). Estimate the band gap of its material.
 
 <details><summary>Show the reasoning</summary>
 

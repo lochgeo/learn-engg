@@ -4,7 +4,9 @@ A pure silicon crystal at room temperature has very few free carriers. That is r
 
 ## 1. Intrinsic semiconductors
 
-In an intrinsic (pure) semiconductor, every atom is bonded to four neighbours in a diamond lattice. At $T=0$, all electrons are locked in covalent bonds; the valence band is full and the conduction band empty, so $\sigma=0$. At $T>0$, thermal energy occasionally breaks a bond, promoting an electron to the conduction band and leaving a **hole** behind in the valence band. The two move independently, so one broken bond gives *two* carriers.
+In an intrinsic (pure) semiconductor, every atom is bonded to four neighbours in a diamond lattice. At $T=0$, all electrons are locked in covalent bonds; the valence band is full and the conduction band empty, so $\sigma=0$.
+
+At $T>0$, thermal energy occasionally breaks a bond, promoting an electron to the conduction band and leaving a **hole** behind in the valence band. The two move independently, so one broken bond gives *two* carriers.
 
 Charge neutrality requires the electron and hole densities to be equal:
 
@@ -18,13 +20,13 @@ $$
 \sigma_i = n_i e(\mu_n+\mu_p),
 $$
 
-with $\mu_n$, $\mu_p$ the electron and hole mobilities. For silicon at $300\ \text{K}$, $n_i\approx1.5\times10^{16}\ \text{m}^{-3}$, $\mu_n\approx0.135\ \text{m}^2\text{V}^{-1}\text{s}^{-1}$, $\mu_p\approx0.048\ \text{m}^2\text{V}^{-1}\text{s}^{-1}$, giving $\sigma_i\approx4.4\times10^{-4}\ \text{S/m}$.
+with $e$ the elementary charge and $\mu_n$, $\mu_p$ the electron and hole mobilities. For silicon at $300\ \text{K}$, $n_i\approx1.5\times10^{16}\ \text{m}^{-3}$, $\mu_n\approx0.135\ \text{m}^2\text{V}^{-1}\text{s}^{-1}$, $\mu_p\approx0.048\ \text{m}^2\text{V}^{-1}\text{s}^{-1}$, giving $\sigma_i\approx4.4\times10^{-4}\ \text{S/m}$.
 
 Because $n_i$ grows roughly as $T^{3/2}\exp(-E_g/2k_BT)$, intrinsic conduction is strongly temperature-dependent.
 
 ## 2. Extrinsic semiconductors: doping
 
-Add a small amount (parts per million) of an impurity whose valence differs by one.
+Doping adds a small amount (parts per million) of an impurity whose valence differs by one from silicon's four.
 
 **n-type (donor doping).** Replace a Si atom with a pentavalent atom such as phosphorus. Four of its valence electrons join the bonds; the fifth is loosely bound and sits in a donor level just below the conduction band. At room temperature it is donated to the conduction band, so electrons become the **majority** carriers and holes the **minority** carriers.
 
@@ -34,7 +36,7 @@ The crystal stays electrically neutral overall: each extra electron or hole is c
 
 ## 3. Carrier densities in doped material
 
-Let $N_D$ be the donor concentration and $N_A$ the acceptor concentration. In thermal equilibrium the **mass-action law** holds for any semiconductor:
+With doping in place, the carrier densities follow from charge neutrality and equilibrium. Let $N_D$ be the donor concentration and $N_A$ the acceptor concentration. In thermal equilibrium the **mass-action law** holds for any semiconductor:
 
 $$
 np = n_i^2.

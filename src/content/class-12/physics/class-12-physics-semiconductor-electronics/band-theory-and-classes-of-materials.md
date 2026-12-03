@@ -4,16 +4,22 @@ In a single isolated atom, electrons occupy discrete energy levels. Bring $N$ at
 
 ## 1. From discrete levels to bands
 
-Inside a crystal, the potential seen by an electron is periodic, not the $1/r$ potential of one nucleus. The allowed energies form bands separated by **forbidden gaps** in which no electron state exists. Two bands matter most:
+Inside a crystal, the potential seen by an electron is periodic, not the $1/r$ potential of one nucleus. The allowed energies form bands separated by **forbidden gaps** in which no electron state exists.
+
+Two bands matter most:
 
 - **Valence band** — the highest band that is filled (or partly filled) at absolute zero.
 - **Conduction band** — the next band up, empty at absolute zero in an insulator or semiconductor.
 
 The energy difference between their edges is the **band gap** $E_g$.
 
-A useful way to picture the filling: at $T=0$, electrons occupy the lowest available states (Pauli principle). If the topmost band is only partly filled, electrons can move into neighbouring empty states with an infinitesimal energy input — that is a **conductor**. If the topmost band is full and the next band is separated by a gap, no movement is possible until energy at least $E_g$ is supplied.
+A useful way to picture the filling: at $T=0$, electrons occupy the lowest available states (Pauli principle). If the topmost band is only partly filled, electrons can move into neighbouring empty states with an infinitesimal energy input — that is a **conductor**.
+
+If the topmost band is full and the next band is separated by a gap, no movement is possible until energy at least $E_g$ is supplied.
 
 ## 2. The three classes of materials
+
+With that picture, materials fall into three classes.
 
 | Class | Band structure | $E_g$ (typical) | Conductivity at room temperature |
 | --- | --- | --- | --- |
@@ -23,11 +29,11 @@ A useful way to picture the filling: at $T=0$, electrons occupy the lowest avail
 
 Representative gaps (at $300\ \text{K}$): Cu $0$, Si $1.1\ \text{eV}$, Ge $0.67\ \text{eV}$, GaAs $1.42\ \text{eV}$, diamond $5.5\ \text{eV}$.
 
-The gap is not a sharp wall for classification — it is a matter of scale. Thermal energy at room temperature is $k_BT\approx0.026\ \text{eV}$, so a gap of $1\ \text{eV}$ is about $40\,k_BT$: only a tiny fraction of electrons cross it, giving the modest carrier density of a semiconductor. A gap of $5.5\ \text{eV}$ is about $210\,k_BT$: essentially no electrons cross, giving an insulator.
+The gap is not a sharp wall for classification — it is a matter of scale. Thermal energy at room temperature is $k_BT\approx0.026\ \text{eV}$ (with $k_B$ the Boltzmann constant), so a gap of $1\ \text{eV}$ is about $40\,k_BT$: only a tiny fraction of electrons cross it, giving the modest carrier density of a semiconductor. A gap of $5.5\ \text{eV}$ is about $210\,k_BT$: essentially no electrons cross, giving an insulator.
 
 ## 3. Conductivity and carrier density
 
-For a material with $n$ mobile charge carriers per unit volume, each of charge $q$ and mobility $\mu$ (drift speed per unit electric field),
+For a material with $n$ mobile charge carriers per unit volume, each of charge $q$ and mobility $\mu$ (drift speed per unit electric field), the conductivity is
 
 $$
 \sigma = n\,q\,\mu.
