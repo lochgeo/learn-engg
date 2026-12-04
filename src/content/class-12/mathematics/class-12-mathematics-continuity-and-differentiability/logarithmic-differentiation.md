@@ -24,7 +24,9 @@ $$
 \ln(ab)=\ln a+\ln b,\qquad \ln\!\left(\frac{a}{b}\right)=\ln a-\ln b,\qquad \ln(a^b)=b\ln a,
 $$
 
-valid for positive $a$ and $b$. If factors may be negative, use $\ln|f|$ and the general rule $\frac{d}{dx}\ln|f|=\frac{f'}{f}$ for $f\ne0$. In this module we work on intervals where every factor is positive, so the domain is explicit and uncomplicated.
+valid for positive $a$ and $b$.
+
+If factors may be negative, use $\ln|f|$ and the general rule $\frac{d}{dx}\ln|f|=\frac{f'}{f}$ for $f\ne0$. In this module we work on intervals where every factor is positive, so the domain is explicit and uncomplicated.
 
 The five-step recipe is: take $\ln$, expand using the three laws above, differentiate implicitly, multiply back by $y$, and replace $y$ by the original expression. Skipping the last step is the classic error — you will have found $\frac{y'}{y}$, not $y'$.
 

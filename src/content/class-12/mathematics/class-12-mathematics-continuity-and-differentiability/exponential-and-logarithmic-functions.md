@@ -16,7 +16,9 @@ $$
 e=\lim_{n\to\infty}\left(1+\frac1n\right)^n\approx 2.71828.
 $$
 
-Putting $h=1/n$ turns the definition into $e=\lim_{h\to0}(1+h)^{1/h}$. Taking logarithms gives $\lim_{h\to0}\frac{\ln(1+h)}{h}=1$. Now substitute $t=\ln(1+h)$, so $h=e^t-1$ and $t\to0$ as $h\to0$; this gives $\lim_{t\to0}\frac{t}{e^t-1}=1$, or equivalently
+Putting $h=1/n$ turns the definition into $e=\lim_{h\to0}(1+h)^{1/h}$. Taking logarithms gives $\lim_{h\to0}\frac{\ln(1+h)}{h}=1$.
+
+Now substitute $t=\ln(1+h)$, so $h=e^t-1$ and $t\to0$ as $h\to0$. This gives $\lim_{t\to0}\frac{t}{e^t-1}=1$, or equivalently
 
 $$
 \lim_{h\to0}\frac{e^h-1}{h}=1.

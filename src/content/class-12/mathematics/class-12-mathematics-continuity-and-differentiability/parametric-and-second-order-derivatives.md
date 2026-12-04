@@ -61,7 +61,7 @@ At $t=2$, the second derivative is $\frac38$.
 
 ## 4. The same idea for implicit curves
 
-For a relation such as $x^2+y^2=25$, differentiate both sides with respect to $x$, remembering that $y$ is a function of $x$:
+The chain rule also handles curves given implicitly, where $y$ is fixed by an equation rather than by an explicit formula. For a relation such as $x^2+y^2=25$, differentiate both sides with respect to $x$, remembering that $y$ is a function of $x$:
 
 $$
 2x+2y\,y'=0 \quad\Longrightarrow\quad y'=-\frac{x}{y}.

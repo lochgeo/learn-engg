@@ -39,7 +39,9 @@ $$
 \lim_{x\to a}\bigl(f(x)-f(a)\bigr)=0 \quad\Longrightarrow\quad \lim_{x\to a}f(x)=f(a).
 $$
 
-So **differentiable at $a$ implies continuous at $a$**. The converse is false, and the standard counterexample is $f(x)=|x|$ at $0$. It is continuous there because $\lim_{x\to0}|x|=0=f(0)$. But for $x>0$ the quotient $\frac{|x|-0}{x}=1$, while for $x<0$ it is $-1$. Hence $f'_+(0)=1$ and $f'_-(0)=-1$, and no derivative exists. The graph has a corner.
+So **differentiable at $a$ implies continuous at $a$**.
+
+The converse is false, and the standard counterexample is $f(x)=|x|$ at $0$. It is continuous there because $\lim_{x\to0}|x|=0=f(0)$. But for $x>0$ the quotient $\frac{|x|-0}{x}=1$, while for $x<0$ it is $-1$. Hence $f'_+(0)=1$ and $f'_-(0)=-1$, and no derivative exists. The graph has a corner.
 
 ## 3. Worked example: continuity is not enough
 

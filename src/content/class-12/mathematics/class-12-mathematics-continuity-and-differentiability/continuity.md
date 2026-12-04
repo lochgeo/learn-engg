@@ -24,6 +24,8 @@ For example, $f(x)=\frac{x^2-1}{x-1}$ has $\lim_{x\to1}f(x)=2$ because $\frac{x^
 
 ## 2. The three ways it can fail
 
+When continuity breaks, the damage takes one of three shapes. Classify it by what the two one-sided limits do:
+
 | Type of break | What the limits do | Typical example |
 | --- | --- | --- |
 | Removable | Left and right limits agree, but $f(a)$ is missing or has the wrong value | $\frac{x^2-1}{x-1}$ at $x=1$ |

@@ -14,7 +14,9 @@ $$
 
 Geometrically, a curve that starts and ends at the same height and has no break or corner must have a horizontal tangent somewhere between.
 
-Why is it true? A continuous function on a closed interval attains a maximum and a minimum. If both equal $f(a)$, the function is constant and any interior $c$ has derivative zero. Otherwise one extremum is attained at an interior point, and at an interior extremum of a differentiable function the derivative is zero. The hypotheses are essential: continuity gives the extremum, differentiability gives the vanishing derivative, and the open interval places $c$ strictly between $a$ and $b$.
+Why is it true? A continuous function on a closed interval attains a maximum and a minimum. If both equal $f(a)$, the function is constant and any interior $c$ has derivative zero. Otherwise one extremum is attained at an interior point, and at an interior extremum of a differentiable function the derivative is zero.
+
+The hypotheses are essential: continuity gives the extremum, differentiability gives the vanishing derivative, and the open interval places $c$ strictly between $a$ and $b$.
 
 ## 2. Lagrange's mean value theorem
 
