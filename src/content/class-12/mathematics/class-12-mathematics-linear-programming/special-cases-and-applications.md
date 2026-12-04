@@ -4,6 +4,8 @@ The corner-point method gives a clean answer when a bounded feasible region has 
 
 ## Multiple optimal solutions
 
+One best corner is the neat case. Sometimes an entire edge is equally good.
+
 If the objective level line $Z=ax+by=k$ is parallel to a boundary edge of the feasible region, then every point on that edge gives the same value of $Z$. When that common value is optimal, the LPP has **infinitely many optimal solutions**.
 
 Algebraically, this happens when two corner points give the same optimal value and the segment joining them is feasible. The optimal set is then that entire segment.
@@ -99,7 +101,9 @@ Now test unboundedness: can $2x+3y>27$ in the feasible region? Yes. For example 
 
 <details><summary>Show the reasoning</summary>
 
-Intersections: $2x+y=3$ and $x+2y=6$. From $y=3-2x$, substitute: $x+2(3-2x)=6$, $x+6-4x=6$, $-3x=0$, $x=0$, $y=3$. The boundary $x+2y=6$ meets the axes at $(0,3)$ and $(6,0)$; the boundary $2x+y=3$ meets the axes at $(0,3)$ and $(1.5,0)$, but $(1.5,0)$ fails $x+2y\ge 6$. Checking the feasible corners gives $(0,3)$ and $(6,0)$.
+Intersections: $2x+y=3$ and $x+2y=6$. From $y=3-2x$, substitute: $x+2(3-2x)=6$, $x+6-4x=6$, $-3x=0$, $x=0$, $y=3$. The boundary $x+2y=6$ meets the axes at $(0,3)$ and $(6,0)$; the boundary $2x+y=3$ meets the axes at $(0,3)$ and $(1.5,0)$, but $(1.5,0)$ fails $x+2y\ge 6$.
+
+Checking the feasible corners gives $(0,3)$ and $(6,0)$.
 
 Values: $(0,3)\to 6$, $(6,0)\to 6$. Both give $Z=6$.
 

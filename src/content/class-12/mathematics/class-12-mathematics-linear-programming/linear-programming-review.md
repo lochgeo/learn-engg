@@ -51,13 +51,13 @@ For the constraints $x+y\le 7$, $2x+y\le 10$, $x\ge 0$, $y\ge 0$, which of $(5,0
 
 <details><summary>Answer and reasoning</summary>
 
-Test $(5,0)$: $5\le 7$, $10\le 10$ — feasible, and it lies on $2x+y=10$ and $y=0$.
+Test $(5,0)$: $5\le 7$ and $2(5)+0=10\le 10$, so it is feasible; it lies on $2x+y=10$ and $y=0$.
 
-Test $(3,4)$: $7\le 7$, $10\le 10$ — feasible, and it is the intersection of $x+y=7$ and $2x+y=10$.
+Test $(3,4)$: $3+4=7\le 7$ and $2(3)+4=10\le 10$, so it is feasible; it is the intersection of $x+y=7$ and $2x+y=10$.
 
-Test $(0,7)$: $7\le 7$ but $7\le 10$ is true; however check intersection with $x=0$: $(0,7)$ is on $x+y=7$. It is feasible. But also check whether $(0,10)$ is a corner? No, $(0,10)$ fails $x+y\le 7$. So feasible corners include $(0,0),(5,0),(3,4),(0,7)$.
+Test $(0,7)$: $0+7=7\le 7$ and $0+7=7\le 10$, so it is feasible; it lies on $x+y=7$. The nearby point $(0,10)$ on $2x+y=10$ is not a corner because it fails $x+y\le 7$.
 
-All three given points $(5,0)$, $(3,4)$, $(0,7)$ are feasible corner points.
+So the feasible corners include $(0,0)$, $(5,0)$, $(3,4)$, and $(0,7)$. All three given points are feasible corner points.
 
 </details>
 

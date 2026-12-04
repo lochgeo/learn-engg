@@ -8,6 +8,8 @@ This is why the graphical method is not guesswork. It is a consequence of linear
 
 ## Convexity of the feasible region
 
+The corner-point shortcut rests on one geometric property: convexity.
+
 A region is **convex** if, for any two points in the region, the entire line segment joining them also lies in the region. The feasible region of a linear programme is always convex because it is the intersection of half-planes, and each half-plane is convex.
 
 Convexity rules out shapes with dents or holes. That matters for optimisation: if you move along a straight edge of a convex polygon, the value of a linear function changes steadily, so it cannot create a hidden interior maximum unless the function is constant along that direction.
@@ -20,7 +22,9 @@ A **bounded** feasible region can be enclosed in a circle. It has finite area an
 
 An **unbounded** feasible region extends indefinitely. It still has corner points, but you must be careful: a maximum may not exist if the region opens in the direction where $Z$ increases, and a minimum may not exist if it opens in the direction where $Z$ decreases.
 
-For an unbounded region, the corner-point test gives candidates. You then confirm by checking whether the objective can improve without bound in the feasible direction. For a minimisation problem with an unbounded feasible region, if the open half-plane $ax+by < M$ (where $M$ is the smallest corner value) has no point in common with the feasible region, then $M$ is the minimum. A similar check applies for maximisation.
+For an unbounded region, the corner-point test gives candidates. You then confirm by checking whether the objective can improve without bound in the feasible direction.
+
+For a minimisation problem with an unbounded feasible region, if the open half-plane $ax+by < M$ (where $M$ is the smallest corner value) has no point in common with the feasible region, then $M$ is the minimum. A similar check applies for maximisation.
 
 ## Worked example: bounded region, maximisation
 

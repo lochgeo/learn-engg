@@ -13,13 +13,15 @@ $$
 
 First draw the boundary line $2x+y=40$. Two points are enough for a straight line: when $x=0$, $y=40$; when $y=0$, $x=20$. Plot $(0,40)$ and $(20,0)$ and join them.
 
-Next decide which side of the line satisfies the inequality. The test-point method is reliable: choose a point not on the line, usually $(0,0)$ if the line does not pass through it. Substituting $(0,0)$ gives $0\le 40$, which is true. Therefore the half-plane containing the origin satisfies the constraint.
+Next decide which side of the line satisfies the inequality. Each side is a **half-plane**, and the test-point method is reliable: choose a point not on the line, usually $(0,0)$ if the line does not pass through it. Substituting $(0,0)$ gives $0\le 40$, which is true. Therefore the half-plane containing the origin satisfies the constraint.
 
 If the test point gives a false statement, the feasible side is the opposite half-plane. If the boundary line passes through the origin, pick another easy point such as $(1,0)$ or $(0,1)$.
 
 For $\ge$ constraints, the boundary is included in the same way (the line is solid because equality is allowed), but the accepted side is the one where the expression is large enough.
 
 ## The feasible region
+
+With each constraint drawn, we can now describe the set of allowed choices.
 
 The **feasible region** is the set of all points $(x,y)$ that satisfy every constraint simultaneously. It is the common shaded area, often a polygon in the first quadrant for bounded resource problems.
 

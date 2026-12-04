@@ -1,5 +1,7 @@
 ## Why optimisation needs a language
 
+Many everyday decisions come down to doing the best you can with limited resources. Linear programming turns that aim into a precise mathematical problem we can actually solve.
+
 A factory can make two products, but machine hours, labour, and raw material are limited. A diet plan must meet nutrition targets without exceeding cost. A transport schedule must move goods while keeping fuel use low. In each case, the question is not merely "what is possible?" but "what is best among the possible choices?"
 
 Linear programming gives this question a precise mathematical form. We describe the choices by variables, describe the goal by a function, and describe the limits by inequalities. The word *linear* matters: the objective and every constraint are linear expressions in the decision variables. That restriction makes the problem tractable and gives the graphical and algebraic methods used in this chapter.
@@ -64,7 +66,9 @@ So the LPP is: maximise $Z = 30x + 20y$ subject to $2x+y\le 40$, $x+2y\le 50$, $
 
 ### Sanity check
 
-Check the units and the boundary meaning. In $2x+y\le 40$, the term $2x$ has units (hours/box)(boxes) = hours, and $y$ has hours/box multiplied by boxes, so the left side is total assembly hours. The point $(20,0)$ uses exactly $40$ hours and gives $Z=600$. The point $(0,25)$ uses exactly $50$ metres of ribbon and gives $Z=500$. Both are feasible and produce sensible profits, so the formulation is internally consistent.
+Check the units and the boundary meaning. In $2x+y\le 40$, the term $2x$ has units (hours/box)(boxes) = hours, and $y$ has hours/box multiplied by boxes, so the left side is total assembly hours.
+
+Now test two easy points. The point $(20,0)$ uses exactly $40$ hours and gives $Z=600$. The point $(0,25)$ uses exactly $50$ metres of ribbon and gives $Z=500$. Both are feasible and produce sensible profits, so the formulation is internally consistent.
 
 <learning-block type="mistake" title="Mixing up the constraint direction">
 When a problem states "at most 40 hours are available", the correct constraint is $2x + y \le 40$, not $\ge 40$. The symbol $\le$ describes a ceiling; $\ge$ describes a floor. A quick test is to try the point $(0,0)$: making nothing should be feasible when only resource ceilings are present. If $(0,0)$ fails your inequality, the direction is probably reversed.

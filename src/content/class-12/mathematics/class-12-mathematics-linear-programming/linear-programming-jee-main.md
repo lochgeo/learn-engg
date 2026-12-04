@@ -175,7 +175,7 @@ Maximise $Z=7x+5y$ subject to $x+y\le 8$, $2x+y\le 11$, $x\ge 0$, $y\ge 0$. Find
 
 <details><summary>Answer</summary>
 
-Intersection of $x+y=8$ and $2x+y=11$: subtracting gives $x=3$, $y=5$. Feasible corners: $(0,0)$, $(5.5,0)$ is not an integer point but is a corner; better use exact values: $(11/2,0)$, $(3,5)$, $(0,8)$. Values: $0$, $77/2=38.5$, $46$, $40$. The maximum value is $46$.
+Intersection of $x+y=8$ and $2x+y=11$: subtracting gives $x=3$, $y=5$. Feasible corners: $(0,0)$, $(11/2,0)$, $(3,5)$, $(0,8)$. The corner $(11/2,0)$ is the same as $(5.5,0)$; exact fractions keep the arithmetic clean. Values: $0$, $77/2=38.5$, $46$, $40$. The maximum value is $46$.
 
 </details>
 
