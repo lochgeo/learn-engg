@@ -1,6 +1,6 @@
 ## Two angles become one
 
-A surveyor knows two small angles of elevation, $1/2$ and $1/3$ radians in tangent units, and wants the angle of the combined sight line. Adding inverse tangents directly is awkward; adding their tangents is easy, provided you remember to return to the correct branch. This is the central skill of the chapter: combine angles with an ordinary trigonometric addition formula, then correct the answer using the principal branch.
+A surveyor measures two small angles of elevation whose tangents are $1/2$ and $1/3$, and wants the angle of the combined sight line. Adding the inverse tangents directly is awkward; adding their tangents is easy, provided you remember to return to the correct branch. This is the central skill of the chapter: combine angles with an ordinary trigonometric addition formula, then correct the answer using the principal branch.
 
 ## 1. The complementary identities
 
@@ -67,7 +67,9 @@ $$
 \sin^{-1}x+\sin^{-1}y=\sin^{-1}\!\left(x\sqrt{1-y^2}+y\sqrt{1-x^2}\right),
 $$
 
-provided $\alpha+\beta\in[-\pi/2,\pi/2]$ — guaranteed if $x^2+y^2\le1$ or $xy\le0$. When $x,y>0$ and $x^2+y^2>1$ the sum exceeds $\pi/2$ and the right side must be replaced by $\pi-\sin^{-1}(\cdots)$. Similarly,
+provided $\alpha+\beta\in[-\pi/2,\pi/2]$ — guaranteed if $x^2+y^2\le1$ or $xy\le0$. When $x,y>0$ and $x^2+y^2>1$, however, the sum exceeds $\pi/2$ and the right side must be replaced by $\pi-\sin^{-1}(\cdots)$.
+
+Similarly,
 
 $$
 \cos^{-1}x+\cos^{-1}y=\cos^{-1}\!\left(xy-\sqrt{1-x^2}\sqrt{1-y^2}\right)\quad\text{if }x+y\ge0,

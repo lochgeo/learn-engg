@@ -13,6 +13,8 @@ For instance, $\sin$ has a horizontal tangent at $\theta=\pi/2$, so $\sin^{-1}$ 
 
 ## 2. Reading the six curves
 
+The key points below are enough to sketch every curve accurately:
+
 | Curve | Key points | Shape on each interval of its domain |
 | --- | --- | --- |
 | $y=\sin^{-1}x$ | $(-1,-\pi/2)$, $(0,0)$, $(1,\pi/2)$ | Increasing S-curve with vertical tangents at the ends |
@@ -43,7 +45,7 @@ Now let $\phi=\cos^{-1}(-x)$, so $\cos\phi=-x$ with $\phi\in[0,\pi]$. Since $\co
 
 ## 4. Complementary pairs and monotonicity
 
-For $x$ in the common domain,
+The reflected picture also links each inverse function to its co-function. For $x$ in the common domain,
 
 $$
 \sin^{-1}x+\cos^{-1}x=\frac{\pi}{2},\qquad \tan^{-1}x+\cot^{-1}x=\frac{\pi}{2},\qquad \sec^{-1}x+\csc^{-1}x=\frac{\pi}{2}.

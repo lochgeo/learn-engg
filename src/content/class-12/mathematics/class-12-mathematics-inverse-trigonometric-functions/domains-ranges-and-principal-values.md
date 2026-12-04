@@ -4,7 +4,9 @@ Type $\sin^{-1}(0.5)$ into a calculator and it returns about $0.5236$ radians, w
 
 ## 1. Why an inverse needs a restricted domain
 
-A function is invertible only when it is one-to-one and onto its codomain. Sine on all of $\mathbb{R}$ fails both tests: $\sin 0=\sin\pi=0$ (many-to-one), and no angle has sine equal to $2$ (not onto $\mathbb{R}$). Restrict the domain to $[-\pi/2,\pi/2]$ and both problems disappear: on that interval sine climbs steadily from $-1$ to $1$, taking every value in $[-1,1]$ exactly once. The restricted function has a true inverse:
+A function is invertible only when it is one-to-one and onto its codomain. Sine on all of $\mathbb{R}$ fails both tests: $\sin 0=\sin\pi=0$ (many-to-one), and no angle has sine equal to $2$ (not onto $\mathbb{R}$).
+
+Restrict the domain to $[-\pi/2,\pi/2]$ and both problems disappear: on that interval sine climbs steadily from $-1$ to $1$, taking every value in $[-1,1]$ exactly once. The restricted function has a true inverse:
 
 $$
 y=\sin^{-1}x\quad\Longleftrightarrow\quad x=\sin y\ \text{ and }\ -\frac{\pi}{2}\le y\le\frac{\pi}{2}.
@@ -13,6 +15,8 @@ $$
 The superscript $-1$ means "undo the function", not "raise to the power $-1$". For every inverse below we choose the largest convenient interval on which the original trigonometric function is one-to-one and covers its full range. That interval becomes the **range (principal branch)** of the inverse; the original function's range becomes the inverse's **domain**.
 
 ## 2. The six principal branches
+
+Each inverse function repeats the same pattern, so the six branches are best learned together. Here is the reference table for the whole chapter:
 
 | Function | Domain | Principal-value branch (range) |
 | --- | --- | --- |

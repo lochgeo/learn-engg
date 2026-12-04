@@ -59,7 +59,9 @@ $$
 x=\frac{4\pm\sqrt{16-12}}{2\sqrt3}=\frac{4\pm2}{2\sqrt3},
 $$
 
-so $x=\sqrt3$ or $x=1/\sqrt3$. Both are genuine solutions: substituting either gives $2x/(1+x^2)=\sqrt3/2$, and $\sin^{-1}(\sqrt3/2)=\pi/3$. Notice the distinction from the previous example — the check is on the **outer** inverse function's range, not on whether an inner angle happened to be in a branch. Writing $x=\tan\theta$ and then demanding $2\theta\in[-\pi/2,\pi/2]$ would wrongly discard $x=\sqrt3$, even though the original equation accepts it.
+so $x=\sqrt3$ or $x=1/\sqrt3$. Both are genuine solutions: substituting either gives $2x/(1+x^2)=\sqrt3/2$, and $\sin^{-1}(\sqrt3/2)=\pi/3$.
+
+Notice the distinction from the previous example — the check is on the **outer** inverse function's range, not on whether an inner angle happened to be in a branch. Writing $x=\tan\theta$ and then demanding $2\theta\in[-\pi/2,\pi/2]$ would wrongly discard $x=\sqrt3$, even though the original equation accepts it.
 
 ## 6. Type 5 — inequalities
 

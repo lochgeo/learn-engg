@@ -316,6 +316,8 @@ Options:
 
 ## Review by error, not by score
 
+Treat each miss as a topic to revisit, not a verdict on the paper. Find your wrong answers in the left column and follow the row:
+
 | If you missed… | Revisit | Then retry |
 | --- | --- | --- |
 | 1–3, 9, 11, 16 or 19 | Domains, ranges and principal values | Write the branch interval before evaluating anything. |

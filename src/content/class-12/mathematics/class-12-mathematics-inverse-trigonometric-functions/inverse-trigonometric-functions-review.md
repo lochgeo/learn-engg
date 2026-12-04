@@ -14,6 +14,8 @@ Work each question from a blank page before opening its reveal. Mark a module co
 
 ## First choose the tool
 
+When a question gives no obvious start, match its wording to the table below, then commit to that method.
+
 | Clue in the question | Start with |
 | --- | --- |
 | "domain of $f(x)$" with an inverse inside | Set the inverse's argument range: $[-1,1]$ or $|x|\ge1$ |
