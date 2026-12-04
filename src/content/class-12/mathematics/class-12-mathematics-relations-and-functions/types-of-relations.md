@@ -2,6 +2,8 @@
 
 Picture a school timetable. It pairs classes with teachers: one teacher may take several classes, and some classes may share a teacher. A relation records such pairings without promising that each class has exactly one partner. That looser structure is the right language for "equals", "is a friend of", "divides" and "has the same remainder as" — all described on one footing.
 
+This lesson answers three questions: how many such pairings are possible, which extra rules make a relation behave like equality or like order, and how to count the resulting types.
+
 Let $A$ and $B$ be sets. A **relation $R$ from $A$ to $B$** is a subset of the Cartesian product $A\times B$. If $(a,b)\in R$ we write $a\,R\,b$; otherwise $a$ is not related to $b$. A relation **on** $A$ is a subset of $A\times A$.
 
 Because $A\times B$ contains $|A|\,|B|$ ordered pairs and each pair may be included or omitted independently, the number of relations from $A$ to $B$ is
@@ -14,10 +16,10 @@ With $|A|=2$ and $|B|=3$ this gives $2^6=64$ relations. This count is our first 
 
 ## 1. The two extreme relations
 
-- The **empty (void) relation** is $R=\varnothing$: no element is related to anything. On a non-empty set it fails reflexivity.
+- The **empty (void) relation** is $R=\varnothing$: no element is related to anything. On a non-empty set it fails reflexivity, defined in the next section.
 - The **universal relation** is $R=A\times A$: every element is related to every element, including itself. It is reflexive, symmetric and transitive, so it is an equivalence relation with exactly one equivalence class.
 
-For a relation on an $n$-element set, $A\times A$ has $n^2$ ordered pairs; a relation is simply a choice of which of those $n^2$ pairs to keep.
+So for a relation on an $n$-element set, $A\times A$ has $n^2$ ordered pairs; a relation is simply a choice of which of those $n^2$ pairs to keep.
 
 ## 2. The three properties that decide the type
 
@@ -31,7 +33,7 @@ These are universal statements: one counterexample is enough to break a property
 
 ## 3. Equivalence relations and partitions
 
-A relation that is reflexive, symmetric **and** transitive is an **equivalence relation**. It behaves like equality inside a coarser view of the set.
+Combine the three properties and you get the first special type. A relation that is reflexive, symmetric **and** transitive is an **equivalence relation**. It behaves like equality inside a coarser view of the set.
 
 For $a\in A$, the **equivalence class** of $a$ is
 
@@ -63,7 +65,7 @@ The relation is an equivalence relation with classes $[1]=\{1,3,5\}$ and $[2]=\{
 
 ## 4. Partial orders
 
-A relation is **antisymmetric** if $(a,b)\in R$ and $(b,a)\in R$ force $a=b$. A relation that is reflexive, antisymmetric and transitive is a **partial order**; it captures ideas such as "less than or equal to" and "divides", where two different elements cannot point at each other.
+Equivalence relations generalise equality. Partial orders generalise order instead, and they need one more property. A relation is **antisymmetric** if $(a,b)\in R$ and $(b,a)\in R$ force $a=b$. A relation that is reflexive, antisymmetric and transitive is a **partial order**; it captures ideas such as "less than or equal to" and "divides", where two different elements cannot point at each other.
 
 Take $A=\{1,2,3,4\}$ and let $a\,R\,b$ mean "$a$ divides $b$". Listing the pairs:
 

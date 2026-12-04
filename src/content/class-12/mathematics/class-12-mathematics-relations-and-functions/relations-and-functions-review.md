@@ -11,6 +11,8 @@ After each lesson, close the explanation and try its questions from a blank page
 
 ## First choose the tool
 
+Use this table when a question's wording does not tell you which method to reach for.
+
 | Clue in the question | Start with |
 | --- | --- |
 | "How many relations/functions?" | Count ordered pairs first: $2^{|A||B|}$, $n^m$, ${}^nP_m$ or inclusion–exclusion |

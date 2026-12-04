@@ -1,6 +1,6 @@
 ## Chaining machines, and running them backwards
 
-Imagine a vending machine that turns coins into a token, and a second machine that turns a token into a drink. Doing one after the other is **composition**. If each machine can be run backwards exactly, the combined process can too — and the order in which you undo the machines matters.
+Imagine a vending machine that turns coins into a token, and a second machine that turns a token into a drink. Doing one after the other is **composition**. If each machine can be run backwards exactly, the combined process can too — and the order in which you undo the machines matters. This lesson makes that intuition precise: how to chain functions, which properties survive, and when the chain can be undone.
 
 Let $f:A\to B$ and $g:B\to C$. The **composition** $g\circ f:A\to C$ is defined by
 
@@ -34,7 +34,7 @@ The converses fail in general: $g\circ f$ injective does not force $g$ injective
 
 ## 3. The inverse function
 
-A function $f:A\to B$ is **invertible** exactly when it is bijective. Its inverse $f^{-1}:B\to A$ is defined by
+Composition builds a chain; the inverse undoes one. A function $f:A\to B$ is **invertible** exactly when it is bijective. Its inverse $f^{-1}:B\to A$ is defined by
 
 $$
 f^{-1}(b)=a\quad\text{iff}\quad f(a)=b.
@@ -60,7 +60,7 @@ To see why, note that $g\circ f$ sends $a$ to $g(f(a))$; to return, first undo $
 
 ## 4. Worked example: polynomials
 
-Let $f:\mathbb{R}\to\mathbb{R}$, $f(x)=2x+3$ and $g:\mathbb{R}\to\mathbb{R}$, $g(x)=x^2-1$.
+With the definitions in place, let us compute a composition and an inverse in full. Let $f:\mathbb{R}\to\mathbb{R}$, $f(x)=2x+3$ and $g:\mathbb{R}\to\mathbb{R}$, $g(x)=x^2-1$.
 
 $$
 (g\circ f)(x)=(2x+3)^2-1=4x^2+12x+8,

@@ -2,7 +2,7 @@
 
 This is a **50-minute, no-notes** paper for after the chapter lessons and the mastery check. Spend roughly 15 minutes on Section A, 18 on Section B, 10 on Section C and 7 on Section D. Mark any question that passes 90 seconds and return to it; do not let one list of ordered pairs consume the paper.
 
-Before writing anything, name the sets and ask what is being counted or tested. Most errors here are reading errors — a missed domain restriction or a confusion between codomain and range — not algebraic slips.
+Before writing anything, name the sets and ask what is being counted or tested. Most errors here are reading errors — a missed domain restriction or a confusion between codomain and range — not algebraic slips. Section A tests recognition speed; Sections B to D add numerical work, assertion–reason logic and matching.
 
 ## Conditions and formula sheet
 

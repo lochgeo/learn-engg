@@ -1,6 +1,6 @@
 ## Functions add a promise to a relation
 
-A relation may pair one input with many outputs. A **function** makes one extra promise: each input has exactly one output. That small promise is what makes functions countable, composable and reversible.
+A relation may pair one input with many outputs. A **function** makes one extra promise: each input has exactly one output. That small promise is what makes functions countable, composable and reversible. This lesson turns the promise into two tests — one-one and onto — and then counts how many functions of each type exist.
 
 Formally, $f:A\to B$ is a relation from $A$ to $B$ such that every $a\in A$ appears in some pair $(a,f(a))$, and $(a,b)\in f$ together with $(a,c)\in f$ forces $b=c$. The set $A$ is the **domain**, $B$ is the **codomain**, and the **range** (or image) is
 
@@ -48,7 +48,7 @@ The three descriptions of a bijection on finite sets are:
 
 ## 4. Counting functions by type
 
-Let $|A|=m$ and $|B|=n$.
+We can now classify a single function. The natural next question is how many functions of each type exist between finite sets. Let $|A|=m$ and $|B|=n$.
 
 - **All functions:** each of the $m$ inputs chooses one of $n$ outputs, so $n^m$.
 - **Injective functions:** if $m\le n$, the first input has $n$ choices, the second $n-1$, and so on, giving
@@ -80,7 +80,7 @@ Injections are impossible here because $4>2$. Both numbers can be checked agains
 
 ## 5. The quadratic on three different codomains
 
-Consider $f(x)=x^2$.
+The same rule can change type when only the sets change. Consider $f(x)=x^2$.
 
 - $f:\mathbb{R}\to\mathbb{R}$: not injective, since $f(2)=f(-2)=4$; not surjective, since $-1\notin f(\mathbb{R})$.
 - $f:\mathbb{R}\to[0,\infty)$: still not injective, but now surjective, because $b=\left(\sqrt{b}\right)^2$ for every $b\ge0$.
