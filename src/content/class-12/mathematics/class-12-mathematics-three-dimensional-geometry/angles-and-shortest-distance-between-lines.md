@@ -4,6 +4,8 @@ In a plane, two different lines either intersect or are parallel. In space there
 
 ## 1. Angle between two lines
 
+We start with the angle, because it needs only the two direction vectors.
+
 Let the lines have direction vectors $\vec b_1$ and $\vec b_2$ (or direction ratios $(a_1,b_1,c_1)$ and $(a_2,b_2,c_2)$). The angle $\theta$ between the lines is taken as the acute or right angle between their direction vectors:
 
 $$
@@ -24,6 +26,8 @@ Two useful tests follow immediately:
 - **Parallel lines:** $\vec b_1=\lambda \vec b_2$ for some scalar $\lambda$, or equivalently the direction ratios are proportional.
 
 ## 2. Shortest distance between skew lines
+
+When the lines do not meet, the angle alone is not enough; we also want the smallest gap between them.
 
 Consider lines
 

@@ -16,6 +16,8 @@ After each block, close your notes and do one small problem from memory. If you 
 
 ## Which tool do I reach for?
 
+Start from the clue in the question, then check the warning before you compute.
+
 | Clue in the question | Start with | Check before using it |
 | --- | --- | --- |
 | Direction of a line, or angles with axes | Direction cosines/ratios; $l^2+m^2+n^2=1$ | Ratios must be normalised before calling them cosines. |

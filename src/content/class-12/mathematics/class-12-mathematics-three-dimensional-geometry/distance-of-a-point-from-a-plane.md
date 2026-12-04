@@ -70,7 +70,7 @@ The parallel-plane distance formula assumes the equations are $Ax+By+Cz+D_1=0$ a
 
 ## 4. Foot of the perpendicular and image
 
-Many problems go one step beyond the distance. The foot of the perpendicular from $P(x_1,y_1,z_1)$ to the plane $Ax+By+Cz+D=0$ lies along the normal through $P$. A convenient parametric point is
+Distance tells you how far the point is; many problems also ask where the perpendicular lands. The foot of the perpendicular from $P(x_1,y_1,z_1)$ to the plane $Ax+By+Cz+D=0$ lies along the normal through $P$. A convenient parametric point is
 
 $$
 Q(x_1+At,\;y_1+Bt,\;z_1+Ct).

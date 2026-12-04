@@ -20,6 +20,8 @@ This is the **normal form**. It is useful because the right-hand side directly g
 
 ## 2. Point-normal and general form
 
+Normal form is measured from the origin, but most problems give a point on the plane instead.
+
 If a plane passes through $A(\vec a)$ and is perpendicular to $\vec n$, then for any point $P(\vec r)$ on the plane the vector $\vec r-\vec a$ lies in the plane and is perpendicular to $\vec n$:
 
 $$
@@ -51,6 +53,8 @@ Here $(A,B,C)$ are direction ratios of the normal, not of any line in the plane.
 The intercept form assumes the plane cuts all three axes at non-zero intercepts. A plane parallel to an axis or passing through the origin needs a different form.
 
 ## 3. Angles involving planes
+
+With the equation in hand, angles become the same dot-product calculations used for lines.
 
 **Angle between two planes** is the angle between their normals. For planes with normals $\vec n_1$ and $\vec n_2$,
 

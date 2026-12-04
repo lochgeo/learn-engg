@@ -6,6 +6,8 @@ Before each calculation, name the object you are using: direction vector, normal
 
 ## Conditions sheet
 
+Use this table as a checklist: read the situation, then confirm the check before applying the formula.
+
 | Situation | Use | Check before using it |
 | --- | --- | --- |
 | Direction ratios $(a,b,c)$ | $(l,m,n)=\left(\frac{a}{\sqrt{a^2+b^2+c^2}},\ldots\right)$ | Divide by the magnitude; $l^2+m^2+n^2=1$. |

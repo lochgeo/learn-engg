@@ -1,6 +1,8 @@
 ## Locating every point on a line
 
-A point and a direction are enough to fix a line. In two dimensions you often compress that information into a slope, but in three dimensions a single slope cannot describe how the line rises or falls relative to three axes. Instead we keep the direction explicitly as a vector or as direction ratios, and let a parameter walk along the line.
+The goal of this module is to turn a simple idea into usable equations: a point and a direction are enough to fix a line.
+
+In two dimensions you often compress that information into a slope, but in three dimensions a single slope cannot describe how the line rises or falls relative to three axes. Instead we keep the direction explicitly as a vector or as direction ratios, and let a parameter walk along the line.
 
 ## 1. Vector equation of a line
 
@@ -21,6 +23,8 @@ $$
 This two-point form is the same idea: replace "parallel to $\vec b$" by "parallel to the displacement from $A$ to $B$".
 
 ## 2. Cartesian equations
+
+Vector form is compact, but many questions are stated in coordinates. Converting between the two forms is just a matter of comparing components.
 
 Write $\vec a=x_1\hat i+y_1\hat j+z_1\hat k$, $\vec b=a\hat i+b\hat j+c\hat k$, and $\vec r=x\hat i+y\hat j+z\hat k$. Comparing components in $\vec r=\vec a+\lambda\vec b$ gives
 
@@ -47,6 +51,8 @@ $$
 The line lies in the plane $x=x_1$, parallel to the $yz$-plane direction determined by $(0,b,c)$.
 
 ## 3. Two-point Cartesian form
+
+The same conversion handles a line given by two points.
 
 For a line through $(x_1,y_1,z_1)$ and $(x_2,y_2,z_2)$, direction ratios are $(x_2-x_1,y_2-y_1,z_2-z_1)$, so
 

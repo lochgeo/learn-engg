@@ -33,6 +33,8 @@ Notice the connection with shortest distance: the same scalar triple product app
 
 ## 2. Plane containing two lines
 
+Once coplanarity is confirmed, the natural next question is which plane holds the lines.
+
 If two lines intersect, or are parallel, they determine a plane. For intersecting lines with directions $\vec b_1,\vec b_2$, the normal to the plane is $\vec b_1\times\vec b_2$, and the plane passes through $\vec a_1$:
 
 $$

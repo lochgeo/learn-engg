@@ -1,5 +1,7 @@
 ## A direction in space needs three numbers
 
+Before we can compare lines or write their equations, we need a compact way to say which way a line points.
+
 In a plane, one angle is enough to fix a direction. In space, a line leans towards the $x$, $y$, and $z$ axes at once, so one angle cannot carry all the information. Direction cosines solve this by recording the three cosines of the angles the line makes with the positive coordinate axes. Once those three numbers are known, the direction is fixed up to the two opposite senses along the same line.
 
 ## 1. Direction cosines
@@ -34,6 +36,8 @@ This is not an extra fact to memorise separately; it is Pythagoras in three dime
 
 ## 2. Direction ratios
 
+Direction cosines are exact, but they are awkward to read off a diagram. It is easier to record any proportional triple and normalise it later.
+
 Any three numbers $a,b,c$ proportional to $l,m,n$ are called **direction ratios** (or direction numbers) of the line. If
 
 $$
@@ -53,6 +57,8 @@ a=x_2-x_1,\qquad b=y_2-y_1,\qquad c=z_2-z_1.
 $$
 
 ## 3. A worked example
+
+The method is always the same: subtract the coordinates, find the magnitude, then divide.
 
 **Question.** Find the direction cosines of the line joining $A(2,-1,4)$ and $B(1,1,-2)$, and verify the identity.
 
