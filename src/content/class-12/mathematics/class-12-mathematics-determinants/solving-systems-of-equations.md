@@ -1,6 +1,6 @@
 ## The determinant knows how many answers there are
 
-Three linear equations in three unknowns usually have exactly one solution. Sometimes they have none, and sometimes they have infinitely many — the equations are really fewer than they look. One number, the determinant of the coefficient matrix, separates these cases. When it is nonzero, the adjoint gives an explicit formula for every unknown.
+Three linear equations in three unknowns usually have exactly one solution. Sometimes they have none, and sometimes they have infinitely many — the equations are really fewer than they look. One number, the determinant of the coefficient matrix, separates these cases. When it is nonzero, the adjoint gives an explicit formula for every unknown. We write the system in matrix form, derive Cramer's rule, then handle the singular case where the determinant is zero.
 
 ## 1. Matrix form
 
@@ -99,6 +99,8 @@ Cramer's rule replaces **column** $i$ with the constants vector, never row $i$, 
 </learning-block>
 
 ## 5. A reliable order of work
+
+In an exam, follow the same sequence every time:
 
 1. Write the system as $A\vec x=\vec b$ and compute $\det(A)$.
 2. If $\det(A)\ne0$, use Cramer's rule (or $A^{-1}\vec b$ if you already have the inverse).

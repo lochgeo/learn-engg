@@ -1,6 +1,6 @@
 ## JEE Main sprint: how to use this set
 
-This is a **50-minute, no-notes** paper for after you finish the chapter. Spend about 15 minutes on Section A, 15 on Section B, 10 on Section C and 10 on Section D. Mark any question that is still open after 90 seconds and move on; a determinant left unfilled costs less than ten minutes lost on one expansion.
+This is a **50-minute, no-notes** paper for after you finish the chapter. Spend about 15 minutes on Section A, 15 on Section B, 10 on Section C and 10 on Section D. Mark any question still open after 90 seconds and move on: a blank answer costs far less than ten minutes lost on one expansion.
 
 Before writing anything, name the tool: direct $ad-bc$, row reduction plus expansion, a cofactor, the adjoint, a coordinate-area formula, or Cramer's rule.
 

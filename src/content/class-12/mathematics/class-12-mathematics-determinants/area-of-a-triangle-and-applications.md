@@ -1,6 +1,6 @@
 ## From signed area to the area of a triangle
 
-A determinant is not only a test for invertibility; it is a signed area. Once you can read area from a determinant, three points become a triangle with no need to find a perpendicular height, and a straight line becomes a single equation that vanishes exactly on the line.
+A determinant is not only a test for invertibility; it is a signed area. Once you can read area from a determinant, three points become a triangle with no need to find a perpendicular height, and a straight line becomes a single equation that vanishes exactly on the line. This module starts with that signed-area reading, then applies it to triangles, collinearity and lines.
 
 ## 1. The parallelogram behind the triangle
 

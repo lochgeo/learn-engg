@@ -4,6 +4,8 @@ A graphics program that rotates, stretches or reflects a shape is applying a squ
 
 For a square matrix $A$ the determinant is written $|A|$ or $\det(A)$. It exists only for square arrays: a $2\times3$ matrix has no determinant.
 
+This module builds the determinant from small orders upward, reads it geometrically, and then collects the properties that make hand calculation fast.
+
 ## 1. Determinants of order 1 and 2
 
 For the $1\times1$ matrix $[a]$,
@@ -26,7 +28,7 @@ $$
 =a(ei-fh)-b(di-fg)+c(dh-eg).
 $$
 
-You may know the "six diagonals" picture (Sarrus' rule) for $3\times3$ determinants. It is a convenient memory aid for order 3 only; it has **no** analogue for $4\times4$ or larger. The expansion idea in Section 1 of the next module is the general one.
+You may know the "six diagonals" picture (Sarrus' rule) for $3\times3$ determinants. It is a convenient memory aid for order 3 only; it has **no** analogue for $4\times4$ or larger. The general expansion rule in the next module is the reliable method.
 
 ## 3. What the determinant measures
 
@@ -36,7 +38,7 @@ This geometric reading explains the algebraic facts below. Multiplying every vec
 
 ## 4. Properties that make determinants easy
 
-Let $A$ be square of order $n$. The following hold, and each can be justified from the signed-area picture or from the definition.
+Let $A$ be a square matrix of order $n$. Each property below follows from the signed-area picture or directly from the definition.
 
 1. $\det(I_n)=1$.
 2. Swapping two rows (or two columns) changes the sign: $\det(A')=-\det(A)$.

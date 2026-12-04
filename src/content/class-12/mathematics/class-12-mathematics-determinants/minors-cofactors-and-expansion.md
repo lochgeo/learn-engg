@@ -16,7 +16,7 @@ M_{12}=\begin{vmatrix}a_{21}&a_{23}\\a_{31}&a_{33}\end{vmatrix},\qquad
 M_{23}=\begin{vmatrix}a_{11}&a_{12}\\a_{31}&a_{32}\end{vmatrix}.
 $$
 
-Deleting the row and column through an entry is the whole job; the minor is a number, not a matrix.
+Deleting the row and the column that pass through an entry is the whole job; the minor is a number, not a matrix.
 
 ## 2. Cofactors and the sign pattern
 
@@ -34,7 +34,7 @@ $$
 \vdots&\vdots&\vdots&\ddots
 \end{pmatrix}.
 $$
-So $C_{ij}=M_{ij}$ when $i+j$ is even, and $C_{ij}=-M_{ij}$ when $i+j$ is odd. For instance $C_{12}=-M_{12}$ and $C_{23}=-M_{23}$, while $C_{11}=M_{11}$ and $C_{22}=M_{22}$.
+So $C_{ij}=M_{ij}$ when $i+j$ is even, and $C_{ij}=-M_{ij}$ when $i+j$ is odd. For instance $C_{12}=-M_{12}$ and $C_{23}=-M_{23}$, while $C_{11}=M_{11}$ and $C_{22}=M_{22}$. Read the pattern from the top-left corner: the $(1,1)$ sign is always $+$.
 
 ## 3. Expansion (Laplace's formula)
 
@@ -50,7 +50,7 @@ $$
 $$
 Each bracket is a $2\times2$ determinant, and the minus signs are exactly $(-1)^{1+j}$. More structurally, a determinant changes sign when two rows are interchanged. Moving row $i$ to the top requires $i-1$ swaps with the rows above, and moving column $j$ to the left requires $j-1$ swaps; together that is $(i-1)+(j-1)=i+j-2$ swaps, which has the same parity as $i+j$. Hence the sign $(-1)^{i+j}$.
 
-The recursive definition is consistent: choose whichever row or column contains the most zeros, because a zero entry contributes nothing to its expansion.
+For hand computation, expand along whichever row or column contains the most zeros, because a zero entry contributes nothing to its expansion.
 
 ## 4. Worked example
 

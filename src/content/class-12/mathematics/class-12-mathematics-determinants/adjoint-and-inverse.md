@@ -1,6 +1,6 @@
 ## From cofactors to a matrix that undoes multiplication
 
-The $2\times2$ inverse formula is easy to remember, but it does not generalise by guesswork. There is a systematic object — the **adjoint** — built entirely from cofactors, and it yields the inverse of any invertible square matrix. It also explains why a zero determinant makes inversion impossible: division by zero is the only obstruction.
+The $2\times2$ inverse formula is easy to remember, but it does not generalise by guesswork. There is a systematic object — the **adjoint** — built entirely from cofactors, and it yields the inverse of any invertible square matrix. It also explains why a zero determinant makes inversion impossible: division by zero is the only obstruction. We build it in three steps: define the adjoint, prove the identity it satisfies, then read off the inverse.
 
 ## 1. Definition of the adjoint
 

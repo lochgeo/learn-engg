@@ -1,6 +1,6 @@
 ## Your study plan for this chapter
 
-Determinants are a small set of tools that combine in many ways. A focused first pass takes about **2 hours**, then this mastery check:
+Determinants are a small set of tools that combine in many ways. A focused first pass takes about **2 hours**; then use this mastery check to confirm that the chapter has stuck:
 
 1. **Determinants and their properties** — 20 min
 2. **Minors, cofactors and expansion** — 20 min
