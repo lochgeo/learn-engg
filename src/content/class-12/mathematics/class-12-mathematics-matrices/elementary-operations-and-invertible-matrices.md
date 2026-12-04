@@ -10,7 +10,9 @@ Elementary operations may be applied to rows or to columns. They are:
 2. **Scale** a row (or column) by a nonzero number: $R_i\to kR_i$ with $k\ne0$ (or $C_i\to kC_i$). The restriction $k\ne0$ is essential; multiplying by zero would destroy information irreversibly.
 3. **Add** a multiple of one row (or column) to another: $R_i\to R_i+kR_j$ with $i\ne j$ (or $C_i\to C_i+kC_j$).
 
-Applying an elementary row operation to the identity matrix produces an **elementary matrix**. Performing a row operation on $A$ is the same as left-multiplying $A$ by that elementary matrix; a column operation corresponds to right-multiplication. We will use the operations directly, without needing to write the elementary matrices, but the link explains why they preserve invertibility.
+Applying an elementary row operation to the identity matrix produces an **elementary matrix**. Performing a row operation on $A$ is the same as left-multiplying $A$ by that elementary matrix; a column operation corresponds to right-multiplication.
+
+We will use the operations directly, without needing to write the elementary matrices, but the link explains why they preserve invertibility.
 
 Two matrices are **row-equivalent** if one can be obtained from the other by elementary row operations. Row-equivalence is reversible: every operation has an inverse operation of the same type ($R_i\leftrightarrow R_j$ undoes itself, $R_i\to kR_i$ is undone by $R_i\to\frac1kR_i$, and $R_i\to R_i+kR_j$ is undone by $R_i\to R_i-kR_j$).
 
@@ -42,7 +44,7 @@ decides the question: $A$ is invertible exactly when $\Delta\ne0$. (This number 
 
 ## 3. The inverse of a 2×2 matrix
 
-Assume $\Delta=ad-bc\ne0$ and set
+With uniqueness settled, we can write down an explicit formula for the $2\times2$ case. Assume $\Delta=ad-bc\ne0$ and set
 
 $$
 B=\frac{1}{\Delta}\begin{pmatrix}d&-b\\-c&a\end{pmatrix}.

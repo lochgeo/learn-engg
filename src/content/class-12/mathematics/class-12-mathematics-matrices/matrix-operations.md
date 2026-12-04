@@ -59,9 +59,9 @@ $$
 =a_{i1}b_{1j}+a_{i2}b_{2j}+\cdots+a_{in}b_{nj}.
 $$
 
-To see why, follow one row of $A$ through the product: each entry $a_{ik}$ is paired with the entry $b_{kj}$ that sits in the same position $k$ of column $j$, and the results are summed. The sum has exactly $n$ terms, so the inner dimension controls the length of each dot product.
+To see why, follow one row of $A$ through the product: each entry $a_{ik}$ is paired with the entry $b_{kj}$ that sits in the same position $k$ of column $j$, and the results are summed. The sum has exactly $n$ terms, so the inner dimension controls the length of each dot product. In words: **row $i$ of $A$ meets column $j$ of $B$**.
 
-Multiplication is associative and distributive but **not commutative**:
+Once a product exists, it is natural to ask which familiar laws still hold. Multiplication is associative and distributive but **not commutative**:
 
 $$
 A(BC)=(AB)C,\qquad A(B+C)=AB+AC,\qquad (B+C)A=BA+CA,

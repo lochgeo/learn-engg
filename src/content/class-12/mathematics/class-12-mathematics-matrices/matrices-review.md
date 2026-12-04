@@ -12,6 +12,8 @@ Work each lesson with a blank sheet beside you: after reading, redo its worked e
 
 ## First choose the tool
 
+When a question arrives, use this table to decide which definition or operation to reach for.
+
 | Clue in the question | Start with |
 | --- | --- |
 | Two matrices are equal; find unknowns | Check equal order, then equate corresponding entries |

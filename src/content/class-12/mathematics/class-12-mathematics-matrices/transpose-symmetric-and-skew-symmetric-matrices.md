@@ -60,6 +60,8 @@ For any square $A$, the matrix $A+A^T$ is symmetric because $(A+A^T)^T=A^T+(A^T)
 
 ## 4. Every square matrix splits into two parts
 
+The two constructions above suggest that symmetry and skew-symmetry can always be separated. This section makes that precise.
+
 Let
 
 $$

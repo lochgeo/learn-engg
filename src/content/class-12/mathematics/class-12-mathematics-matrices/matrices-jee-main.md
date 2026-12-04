@@ -179,6 +179,8 @@ Applying $R_i\to R_i+kR_j\ (i\ne j)$ to $I_n$ produces a matrix whose determinan
 
 ## Section B — 5 numerical-value questions
 
+These questions have no options, so the working has to carry you. Write the final number clearly and keep the order checks in view.
+
 ### 11. One entry of a product
 
 For $A=\begin{pmatrix}1&2\\3&4\end{pmatrix}$ and $B=\begin{pmatrix}0&1\\-1&2\end{pmatrix}$, find $(AB)_{11}$.

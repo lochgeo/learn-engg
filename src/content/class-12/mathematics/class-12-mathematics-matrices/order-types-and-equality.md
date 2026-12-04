@@ -32,6 +32,8 @@ Because the count is a product, a matrix with $24$ entries can have order $(1,24
 
 ## 2. The common types
 
+With the order fixed, we can name the shapes that appear most often. Each row of the table gives a condition and the shape it forces.
+
 | Type | Defining condition | Shape |
 | --- | --- | --- |
 | Row matrix | one row | $1\times n$ |
@@ -44,7 +46,9 @@ Because the count is a product, a matrix with $24$ entries can have order $(1,24
 | Upper triangular | $a_{ij}=0$ for $i>j$ | square |
 | Lower triangular | $a_{ij}=0$ for $i<j$ | square |
 
-The types form a hierarchy. Every scalar matrix is diagonal, but a diagonal matrix need not be scalar: $\begin{pmatrix}2&0\\0&5\end{pmatrix}$ is diagonal, while $\begin{pmatrix}5&0\\0&5\end{pmatrix}=5I_2$ is scalar. Only when $c=1$ does a scalar matrix become the identity. Using the Kronecker delta, $(I_n)_{ij}=\delta_{ij}$, where $\delta_{ij}=1$ if $i=j$ and $0$ otherwise — a compact way to state the definition of $I_n$.
+The types form a hierarchy. Every scalar matrix is diagonal, but a diagonal matrix need not be scalar: $\begin{pmatrix}2&0\\0&5\end{pmatrix}$ is diagonal, while $\begin{pmatrix}5&0\\0&5\end{pmatrix}=5I_2$ is scalar. Only when $c=1$ does a scalar matrix become the identity.
+
+Using the Kronecker delta, $(I_n)_{ij}=\delta_{ij}$, where $\delta_{ij}=1$ if $i=j$ and $0$ otherwise — a compact way to state the definition of $I_n$.
 
 ## 3. Equality of matrices
 
@@ -75,7 +79,9 @@ $$
 
 <learning-block type="mistake" title="Equality ignores shape at your peril">
 
-A frequent error is to equate entries of matrices with different orders, for example treating $\begin{pmatrix}1&2\end{pmatrix}$ and $\begin{pmatrix}1\\2\end{pmatrix}$ as "the same because the numbers match". They are not equal: one is $1\times2$ and the other is $2\times1$. Always check the order before equating a single entry. A related slip is reading $a_{ij}$ as column-then-row; remember that the row index comes first.
+A frequent error is to equate entries of matrices with different orders, for example treating $\begin{pmatrix}1&2\end{pmatrix}$ and $\begin{pmatrix}1\\2\end{pmatrix}$ as "the same because the numbers match". They are not equal: one is $1\times2$ and the other is $2\times1$. Always check the order before equating a single entry.
+
+A related slip is reading $a_{ij}$ as column-then-row; remember that the row index comes first.
 
 </learning-block>
 
