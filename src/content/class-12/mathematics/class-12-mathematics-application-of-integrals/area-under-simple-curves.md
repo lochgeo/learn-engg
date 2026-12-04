@@ -1,12 +1,14 @@
 ## Why an integral can measure area
 
+Every area formula in this chapter is the same idea in disguise: chop a region into thin strips, add the strip areas, and take a limit. This module shows how that idea turns a definite integral into a geometric tool.
+
 Differentiation tells you how fast a quantity changes; integration adds those changes back up. When a curve lies above the $x$-axis, the region between the curve and the axis can be sliced into thin vertical strips. Each strip is almost a rectangle of height $y=f(x)$ and width $\Delta x$, so its area is close to $f(x)\Delta x$. Adding all strips and letting their width shrink gives a definite integral.
 
 This is the central idea of the chapter: **area is accumulated signed height**. The sign matters, because a definite integral counts height below the axis as negative, while geometric area is never negative.
 
 ## 1. Area bounded by a curve, the $x$-axis, and two ordinates
 
-Let $y=f(x)$ be continuous on $[a,b]$.
+Start with the simplest region: one curve, the $x$-axis, and two vertical lines. Here the two ordinates are the lines $x=a$ and $x=b$. Let $y=f(x)$ be continuous on $[a,b]$.
 
 If $f(x)\ge 0$ on $[a,b]$, the area of the region bounded by $y=f(x)$, the $x$-axis, $x=a$, and $x=b$ is
 
@@ -20,7 +22,7 @@ $$
 A=-\int_a^b f(x)\,dx=\int_a^b \lvert f(x)\rvert\,dx.
 $$
 
-If the curve crosses the $x$-axis, split the interval at the zeros and add the areas of the pieces. Never take the absolute value only at the end unless the function keeps the same sign throughout.
+If the curve crosses the $x$-axis, split the interval at the zeros and add the areas of the pieces. Do not apply the absolute value only at the end; that shortcut is safe only when $f$ keeps the same sign throughout.
 
 <learning-block type="concept" title="Signed integral versus geometric area">
 
@@ -40,7 +42,7 @@ Choosing between $dx$ and $dy$ is a practical decision: use the variable that gi
 
 ## 3. A standard area: the circle
 
-For the circle $x^2+y^2=a^2$ with $a>0$, the upper semicircle is $y=\sqrt{a^2-x^2}$. The area above the $x$-axis is
+The circle is the standard test case, because geometry already tells us the answer. For the circle $x^2+y^2=a^2$ with $a>0$, the upper semicircle is $y=\sqrt{a^2-x^2}$. The area above the $x$-axis is
 
 $$
 A_{\text{upper}}=\int_{-a}^{a}\sqrt{a^2-x^2}\,dx.
@@ -85,6 +87,8 @@ A common error is to compute $\int_0^3 (x^2-4)\,dx=-3$ and report $3$ square uni
 </learning-block>
 
 ## Try it yourself
+
+Work each one on paper first, then open the answer to check the setup as well as the result.
 
 **1.** Find the area bounded by $y=x^2$, the $x$-axis, $x=1$, and $x=2$.
 

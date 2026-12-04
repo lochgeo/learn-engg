@@ -1,5 +1,7 @@
 ## Your study plan for today
 
+This module closes the chapter with a mastery check. It brings the three area setups together, gives you a decision table, and ends with ten questions that cover them all.
+
 Area problems reward careful setup more than heavy computation. A focused pass takes about **1 hour 40 minutes**, plus a short break:
 
 1. **Area under simple curves** - 22 min
@@ -10,6 +12,8 @@ Area problems reward careful setup more than heavy computation. A focused pass t
 After each concept module, solve one question from memory before opening the answer. Take a short break after the third module. When you can set up the correct integral without hesitation, use the **JEE Main timed practice** module for a 50-minute mixed paper.
 
 ## First choose the tool
+
+Read the clue in the left column, then start with the recipe on the right. Most questions become routine once the setup is named.
 
 | Clue in the question | Start with |
 | --- | --- |

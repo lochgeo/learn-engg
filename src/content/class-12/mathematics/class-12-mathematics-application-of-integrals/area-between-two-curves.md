@@ -6,7 +6,7 @@ This distance must be positive. That is why finding intersection points and iden
 
 ## 1. Vertical strips: integrating with respect to $x$
 
-Suppose $y=f(x)$ and $y=g(x)$ are continuous on $[a,b]$, the curves intersect at $x=a$ and $x=b$, and $f(x)\ge g(x)$ on that interval. A vertical strip at position $x$ has height $f(x)-g(x)$ and width $dx$, so
+We begin with vertical strips, the direct analogue of the previous module. Suppose $y=f(x)$ and $y=g(x)$ are continuous on $[a,b]$, the curves intersect at $x=a$ and $x=b$, and $f(x)\ge g(x)$ on that interval. A vertical strip at position $x$ has height $f(x)-g(x)$ and width $dx$, so
 
 $$
 A=\int_a^b \bigl[f(x)-g(x)\bigr]\,dx.
@@ -38,7 +38,7 @@ This choice is especially useful when a single $y$-interval has one right bounda
 
 ## 3. Finding the limits
 
-The limits are not guessed from the diagram alone. They come from intersection points or stated boundaries.
+The limits are not guessed from the diagram alone. They come from intersection points or stated boundaries, so work them out before writing the integral.
 
 - For two curves, solve $f(x)=g(x)$ (or $x_R(y)=x_L(y)$).
 - For a curve and a line, solve them simultaneously.

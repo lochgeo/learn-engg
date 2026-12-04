@@ -20,7 +20,9 @@ The limits of a mixed problem come from the geometry of the region. Split the in
 
 ## 2. Using symmetry
 
-Symmetry is a check and a shortcut. If the region is symmetric about the $y$-axis, you may compute the area on $[0,a]$ and double it, provided the integrand and limits reflect that symmetry. If the region is symmetric about the $x$-axis, a horizontal or vertical half-region can be doubled. Always state the symmetry you are using, because symmetry in the graph does not automatically mean symmetry in every algebraic expression.
+Symmetry is a check and a shortcut. If the region is symmetric about the $y$-axis, you may compute the area on $[0,a]$ and double it, provided the integrand and limits reflect that symmetry. If the region is symmetric about the $x$-axis, a horizontal or vertical half-region can be doubled.
+
+Always state the symmetry you are using, because symmetry in the graph does not automatically mean symmetry in every algebraic expression.
 
 ## 3. Worked example: a region with two different upper boundaries
 
@@ -70,7 +72,7 @@ If you integrate $\sqrt{32-x^2}-0$ from $x=0$ to $x=4\sqrt{2}$, you get the quar
 
 ## 4. Another mixed pattern: horizontal strips save work
 
-The same region can have different computational costs depending on the slicing direction. For the region between $x=y^2$ and $x=2-y$, vertical strips would need separate integrals above and below the $x$-axis because the parabola gives two $y$-values for one $x$. Horizontal strips give one integral from the lower intersection ordinate to the upper one: $\int_{-2}^{1}\bigl[(2-y)-y^2\bigr]\,dy$. The value is
+The same region can have different computational costs depending on the slicing direction, so compare the two descriptions before committing to one. For the region between $x=y^2$ and $x=2-y$, vertical strips would need separate integrals above and below the $x$-axis because the parabola gives two $y$-values for one $x$. Horizontal strips give one integral from the lower intersection ordinate to the upper one: $\int_{-2}^{1}\bigl[(2-y)-y^2\bigr]\,dy$. The value is
 
 $$
 \left[2y-\frac{y^2}{2}-\frac{y^3}{3}\right]_{-2}^{1}=\left(2-\frac{1}{2}-\frac{1}{3}\right)-\left(-4-2+\frac{8}{3}\right)=\frac{9}{2}\ \text{square units}.

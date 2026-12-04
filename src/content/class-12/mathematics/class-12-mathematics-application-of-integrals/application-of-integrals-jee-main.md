@@ -175,6 +175,8 @@ The area bounded by $x=y^2$ and $x=4$ is most directly computed as:
 
 ## Section B - 5 numerical-value questions
 
+Here the options are gone, so write the setup before doing any arithmetic.
+
 ### 11. Area above the axis
 
 Find the area bounded by $y=6x-x^2$ and the $x$-axis.
@@ -257,6 +259,8 @@ Answer: **4/3**.
 
 ## Section C - 3 assertion-reason questions
 
+These test whether you can separate a true statement from a correct explanation of it.
+
 For each question, choose:
 
 - A. Both Assertion and Reason are true, and Reason is the correct explanation of Assertion.
@@ -301,6 +305,8 @@ For each question, choose:
 </details>
 
 ## Section D - 2 matching/multi-statement questions
+
+Check each claim on its own; the options are designed to catch a single wrong match.
 
 ### 19. Match the region to its area
 
