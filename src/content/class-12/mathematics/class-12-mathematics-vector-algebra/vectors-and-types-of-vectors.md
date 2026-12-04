@@ -2,6 +2,8 @@
 
 A temperature of $300\ \text{K}$ is completely described by one number. A force of $20\ \text{N}$ is not: pushing a box to the right and pushing it downward produce different motions. Quantities that need both magnitude and direction are **vectors**, and this chapter builds the algebra that lets us add, scale, compare and multiply them.
 
+This first module sets up the vocabulary: how to write a vector, how to measure it, and how to tell when two vectors are the same.
+
 ## 1. Scalars and vectors
 
 A **scalar** is a quantity described by magnitude alone, together with a unit where appropriate. Mass, time, temperature, distance and speed are scalars.
@@ -38,7 +40,7 @@ Any numbers proportional to $l,m,n$ are called **direction ratios**. Direction r
 
 ## 3. Types of vectors
 
-The names below describe how vectors compare or where they act.
+The names below describe how vectors compare or where they act. Use the table as a quick reference; the callout after it explains the distinction that causes the most errors.
 
 | Type | Meaning | Quick test |
 | --- | --- | --- |
@@ -57,7 +59,7 @@ Two vectors can lie along the same line (or parallel lines) without being equal.
 
 ## 4. Worked example
 
-Let $P(2,-1,2)$ and $Q(5,3,-2)$ be two points.
+Let $P(2,-1,2)$ and $Q(5,3,-2)$ be two points. We move from components to magnitude to a unit vector, in that order.
 
 **(a)** Find $\overrightarrow{PQ}$ in component form.
 
@@ -91,7 +93,7 @@ When finding $\overrightarrow{PQ}$, learners sometimes compute $P-Q$ instead of 
 
 1. Find the magnitude and a unit vector in the direction of $\vec a=\hat i-2\hat j+2\hat k$.
 2. If $\vec a=2\hat i+3\hat j-\hat k$ and $\vec b=4\hat i+p\hat j-2\hat k$ are collinear, find $p$.
-3. Write the position vector of the point dividing the line from $A(1,2,3)$ to $B(4,5,6)$ in the sense from $A$ to $B$ as a displacement, and give $\overrightarrow{AB}$.
+3. Write the vector $\overrightarrow{AB}$ joining $A(1,2,3)$ to $B(4,5,6)$.
 
 <details>
 <summary>Show the reasoning</summary>

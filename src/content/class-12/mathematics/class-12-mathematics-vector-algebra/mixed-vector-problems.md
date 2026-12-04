@@ -16,13 +16,13 @@ Real problems rarely announce "use dot product here". You decide from the questi
 
 ## 2. Scalar triple product
 
-The **scalar triple product** of $\vec a,\vec b,\vec c$ is
+When three vectors meet at a common point, the scalar triple product measures the space they enclose. The **scalar triple product** of $\vec a,\vec b,\vec c$ is
 
 $$
 [\vec a,\vec b,\vec c]=(\vec a\times\vec b)\cdot\vec c.
 $$
 
-It is a scalar. Geometrically, $|[\vec a,\vec b,\vec c]|$ is the volume of the parallelepiped with coterminous edges $\vec a,\vec b,\vec c$. The volume of the tetrahedron with the same coterminous edges is $\frac{1}{6}|[\vec a,\vec b,\vec c]|$.
+It is a scalar. Geometrically, $|[\vec a,\vec b,\vec c]|$ is the volume of the parallelepiped with coterminous edges (edges sharing a common vertex) $\vec a,\vec b,\vec c$. The volume of the tetrahedron with the same coterminous edges is $\frac{1}{6}|[\vec a,\vec b,\vec c]|$.
 
 In component form,
 

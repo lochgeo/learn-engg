@@ -1,6 +1,6 @@
 ## Your study plan for today
 
-Vector algebra is a small set of operations used in many disguises. A focused pass takes about **2 hours 30 minutes**:
+Vector algebra is a small set of operations used in many disguises. This module is a checkpoint rather than new theory: it tests whether you can choose the right tool. A focused pass takes about **2 hours 30 minutes**:
 
 1. **Vectors and types** — 20 min
 2. **Addition and scalar multiplication** — 20 min
@@ -130,7 +130,7 @@ Magnitude $=\sqrt{9+9+9}=3\sqrt{3}$. A unit normal is $\frac{3\hat i-3\hat j-3\h
 
 ### 9. Coplanarity
 
-Show that the vectors $\vec a=\hat i+2\hat j+3\hat k$, $\vec b=2\hat i+3\hat j+\hat k$, $\vec c=3\hat i+\hat j+2\hat k$ are coplanar.
+Decide whether the vectors $\vec a=\hat i+2\hat j+3\hat k$, $\vec b=2\hat i+3\hat j+\hat k$, $\vec c=3\hat i+\hat j+2\hat k$ are coplanar, and justify your conclusion.
 
 <details>
 <summary>Answer and reasoning</summary>

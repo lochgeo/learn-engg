@@ -4,7 +4,7 @@ Adding vectors gives another vector. Sometimes, however, we want a number: how m
 
 ## 1. Definition of the dot product
 
-For two non-zero vectors $\vec a$ and $\vec b$, let $\theta$ be the angle between them, with $0\le\theta\le\pi$. The scalar product is
+For two non-zero vectors $\vec a$ and $\vec b$, let $\theta$ be the angle between them when their tails are placed together, with $0\le\theta\le\pi$. The scalar product is
 
 $$
 \vec a\cdot\vec b=|\vec a||\vec b|\cos\theta.
@@ -43,7 +43,7 @@ $$
 \cos\theta=\frac{\vec a\cdot\vec b}{|\vec a||\vec b|}, \qquad \vec a\neq\vec 0,\ \vec b\neq\vec 0.
 $$
 
-The **projection** of $\vec a$ on $\vec b$ is the signed length of $\vec a$ along $\vec b$:
+The **projection** of $\vec a$ on $\vec b$ is the signed length of $\vec a$ along $\vec b$ — think of it as the shadow of $\vec a$ cast along the direction of $\vec b$:
 
 $$
 \text{projection of }\vec a\text{ on }\vec b=\frac{\vec a\cdot\vec b}{|\vec b|}=|\vec a|\cos\theta.
@@ -71,7 +71,7 @@ Let $\vec a=2\hat i+2\hat j-\hat k$ and $\vec b=6\hat i-3\hat j+2\hat k$.
 
 **(c)** Find the projection of $\vec a$ on $\vec b$.
 
-**Solution.** Compute the dot product:
+**Solution.** Part (a) is direct substitution; parts (b) and (c) reuse the same dot product. Compute the dot product:
 
 $$
 \vec a\cdot\vec b=(2)(6)+(2)(-3)+(-1)(2)=12-6-2=4.

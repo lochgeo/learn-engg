@@ -12,7 +12,7 @@ $$
 \vec a+\vec b.
 $$
 
-This matches the physical idea of successive displacements.
+This matches the physical idea of successive displacements. The order does not matter: walking east then north lands you in the same place as north then east, which is the commutative property listed below.
 
 ### Parallelogram law
 
@@ -39,7 +39,7 @@ For vectors $\vec a,\vec b,\vec c$:
 
 ## 2. Scalar multiplication
 
-Multiplying a vector $\vec a$ by a scalar $\lambda$ gives $\lambda\vec a$. Its magnitude is $|\lambda\vec a|=|\lambda||\vec a|$. The direction is the same as $\vec a$ if $\lambda>0$, opposite if $\lambda<0$, and the result is $\vec 0$ if $\lambda=0$.
+Addition combines vectors; scalar multiplication stretches or reverses them. Multiplying a vector $\vec a$ by a scalar $\lambda$ gives $\lambda\vec a$. Its magnitude is $|\lambda\vec a|=|\lambda||\vec a|$. The direction is the same as $\vec a$ if $\lambda>0$, opposite if $\lambda<0$, and the result is $\vec 0$ if $\lambda=0$.
 
 In components,
 
@@ -51,13 +51,13 @@ Useful properties include $\lambda(\vec a+\vec b)=\lambda\vec a+\lambda\vec b$, 
 
 ## 3. Vectors joining points and section formula
 
-The vector from $A(\vec a)$ to $B(\vec b)$, where $\vec a,\vec b$ are position vectors from the origin, is
+These two operations let us describe any point on a line. The vector from $A(\vec a)$ to $B(\vec b)$, where $\vec a,\vec b$ are position vectors from the origin, is
 
 $$
 \overrightarrow{AB}=\vec b-\vec a.
 $$
 
-This is the component rule in vector form and is used constantly.
+It is just terminal minus initial, written with position vectors, and it is used constantly.
 
 If a point $R$ divides $AB$ internally in the ratio $m:n$, its position vector is
 
@@ -85,7 +85,7 @@ Let $\vec a=2\hat i-\hat j+3\hat k$ and $\vec b=-\hat i+4\hat j+2\hat k$.
 
 **(b)** Find the position vector of the point dividing the join of points with position vectors $\vec a$ and $\vec b$ internally in the ratio $2:1$.
 
-**Solution.** First compute the scalar multiples:
+**Solution.** Part (a) uses scalar multiplication and subtraction; part (b) uses the section formula. First compute the scalar multiples:
 
 $$
 3\vec a=6\hat i-3\hat j+9\hat k, \qquad 2\vec b=-2\hat i+8\hat j+4\hat k.

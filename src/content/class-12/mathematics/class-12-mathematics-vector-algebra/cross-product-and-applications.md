@@ -16,6 +16,8 @@ If $\vec a$ or $\vec b$ is zero, or if the vectors are parallel ($\theta=0$ or $
 
 ## 2. Properties
 
+Most rules mirror the dot product; the crucial exception is the order of the factors.
+
 - **Not commutative:** $\vec b\times\vec a=-(\vec a\times\vec b)$.
 - **Distributive:** $\vec a\times(\vec b+\vec c)=\vec a\times\vec b+\vec a\times\vec c$.
 - **Scalar factor:** $(\lambda\vec a)\times\vec b=\lambda(\vec a\times\vec b)=\vec a\times(\lambda\vec b)$.
@@ -49,7 +51,7 @@ The determinant is a memory aid; expand it carefully, especially the middle term
 
 ## 4. Geometric applications
 
-The magnitude $|\vec a\times\vec b|=|\vec a||\vec b|\sin\theta$ is the area of the parallelogram with adjacent sides $\vec a$ and $\vec b$.
+The magnitude $|\vec a\times\vec b|=|\vec a||\vec b|\sin\theta$ is the area of the parallelogram with adjacent sides $\vec a$ and $\vec b$. This is the geometric reason the cross product is the natural tool for areas.
 
 The area of the triangle with adjacent sides $\vec a$ and $\vec b$ is
 
@@ -79,7 +81,7 @@ Let $\vec a=\hat i+2\hat j+\hat k$ and $\vec b=2\hat i-\hat j+3\hat k$.
 
 **(c)** Find a unit vector perpendicular to both.
 
-**Solution.** Use the determinant:
+**Solution.** Parts (b) and (c) both follow from the cross product in part (a). Use the determinant:
 
 $$
 \vec a\times\vec b=

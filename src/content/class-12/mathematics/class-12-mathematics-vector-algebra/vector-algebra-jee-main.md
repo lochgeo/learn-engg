@@ -2,7 +2,7 @@
 
 Set aside **50 minutes** with no notes, phone or calculator. Attempt in order. Mark an unsure question and return only if time remains. Do not spend more than about 5 minutes on any single question.
 
-Use $g=10\ \text{m/s}^2$ only if a question involves mechanics; this paper is purely mathematical. Unless stated otherwise, vectors are in three dimensions with standard basis $\hat i,\hat j,\hat k$.
+No mechanics is involved in this paper, so you will not need $g=10\ \text{m/s}^2$; it is purely mathematical. Unless stated otherwise, vectors are in three dimensions with standard basis $\hat i,\hat j,\hat k$.
 
 ## Conditions and formula sheet
 
