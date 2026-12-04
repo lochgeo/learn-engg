@@ -1,5 +1,5 @@
 ## Standard form
-A first order **linear differential equation** in $y$ is written as
+Linear first order equations appear throughout physics and engineering, from cooling to electric circuits. Their standard form has a useful property: multiplying by a carefully chosen factor turns the left side into a single derivative. A first order **linear differential equation** in $y$ is written as
 $$
 \frac{dy}{dx} + P(x)\,y = Q(x),
 $$
@@ -42,7 +42,7 @@ Solve $\frac{dy}{dx}+ 2y= e^x$.
 
 $\text{IF}= e^{\int 2 dx}= e^{2x}$.
 
-Multiply? Or use formula: $y\cdot e^{2x}= \int e^x\cdot e^{2x}\,dx + C= \int e^{3x}\,dx + C= \frac{e^{3x}}{3}+ C$.
+Multiply both sides by the integrating factor (equivalently, use the formula): $y\cdot e^{2x}= \int e^x\cdot e^{2x}\,dx + C= \int e^{3x}\,dx + C= \frac{e^{3x}}{3}+ C$.
 
 Thus
 $$

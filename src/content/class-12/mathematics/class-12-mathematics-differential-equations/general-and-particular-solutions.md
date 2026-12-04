@@ -1,5 +1,5 @@
 ## Solutions as functions or relations
-A **solution** of a differential equation is any function $y = \phi(x)$ (or any relation $g(x,y)=0$ that can be treated as giving $y$ implicitly) which, when substituted into the equation together with its derivatives, satisfies it for all $x$ in some interval.
+Once an equation has been classified, the natural next question is: what counts as its solution? A **solution** of a differential equation is any function $y = \phi(x)$ (or any relation $g(x,y)=0$ that can be treated as giving $y$ implicitly) which, when substituted into the equation together with its derivatives, satisfies it for all $x$ in some interval.
 
 For instance, $y = x^2 + C$ gives $\frac{dy}{dx} = 2x$ for any constant $C$. Substituting shows $2x = 2x$, so $y = x^2 + C$ is a solution of $\frac{dy}{dx}=2x$ for every real $C$.
 
@@ -23,7 +23,7 @@ Common conditions:
 - A **boundary condition** such as values of $y$ at two different points (common in some applications).
 
 ### Example 1: first order, one condition
-Verify that $y = A\cos x + B\sin x$ is a general solution form idea? No—wait: check $\frac{d^2y}{dx^2} + y = 0$ gives that form with two constants (order 2). But let us use a clear first order example.
+We start with a first order equation, where a single condition is enough to fix the single constant.
 
 Find the particular solution of
 $$

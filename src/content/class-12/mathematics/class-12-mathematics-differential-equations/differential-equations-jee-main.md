@@ -91,9 +91,7 @@ Choose the single best option. Each answer is hidden below.
 <details>
 <summary>Answer</summary>
 
-**(b).** General form $y=ax^2+bx+c$ has three constants, so order 3? Wait: parabolas with axis parallel to $y$-axis are $y=ax^2+bx+c$, $a\neq 0$ — three arbitrary constants, hence order 3 differential equation. But wait: let us be careful. Alternatively $y-k=a(x-h)^2$ gives two parameters plus? No: standard: $y=ax^2+bx+c$ is 3 constants => differentiating 3 times gives order 3. Yes. So answer is (c) 3.
-
-Wait, let me check carefully: "all parabolas with axis parallel to y-axis" — equation is $y = ax^2 + bx + c$, $a\neq 0$. Three arbitrary constants $a,b,c$, so forming DE gives order 3. Yes. So (c).
+**(c).** Parabolas with axis parallel to the $y$-axis have the form $y=ax^2+bx+c$ with $a\neq 0$. There are three arbitrary constants $a,b,c$, so eliminating them gives a third order differential equation.
 
 </details>
 

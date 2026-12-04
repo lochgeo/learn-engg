@@ -63,7 +63,7 @@ Two constants. $y'=2Ae^{2x}-2Be^{-2x}$, $y''=4Ae^{2x}+4Be^{-2x}=4y$. So $y''-4y=
 <details>
 <summary>Show the reasoning</summary>
 
-For $y\neq 0$, $\frac{dy}{y^2}=\sin x\,dx\implies -\frac{1}{y}= -\cos x + C\implies \frac{1}{y}=\cos x - C$. So $y=\frac{1}{\cos x + K}$ with $K=-C$. Also check $y=0$: derivative 0, right side 0, so $y=0$ is a solution (included if $K\to\infty$ in some sense, but better list: general family gives this form and $y=0$ is a singular solution of the separated steps—state $y=0$ is also a solution). A careful answer: $\frac{1}{y}=\cos x - C$ for $y\neq 0$, and $y=0$ is also a solution.
+For $y\neq 0$, $\frac{dy}{y^2}=\sin x\,dx\implies -\frac{1}{y}= -\cos x + C\implies \frac{1}{y}=\cos x - C$. So $y=\frac{1}{\cos x + K}$ with $K=-C$. Also check $y=0$: both sides are $0$, so $y=0$ is a solution too. A careful answer states both parts: $\frac{1}{y}=\cos x - C$ for $y\neq 0$, and $y=0$ as a separate solution.
 
 </details>
 

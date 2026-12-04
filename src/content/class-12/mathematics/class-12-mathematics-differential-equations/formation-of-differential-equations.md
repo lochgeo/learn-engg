@@ -1,5 +1,5 @@
 ## From a family of curves to a differential equation
-Sometimes a family of curves is given by an equation containing arbitrary constants, for example $y = m x + c$ (a family of straight lines) or $y = A\cos x + B\sin x$. Differentiating repeatedly and eliminating those constants produces a differential equation whose general solution is that family. This process is called **formation of a differential equation**.
+So far we have read a differential equation and asked what it means. The reverse process matters just as much: starting from a known family of curves and producing the equation it satisfies. Sometimes a family of curves is given by an equation containing arbitrary constants, for example $y = m x + c$ (a family of straight lines) or $y = A\cos x + B\sin x$. Differentiating repeatedly and eliminating those constants produces a differential equation whose general solution is that family. This process is called **formation of a differential equation**.
 
 The guiding rule is: if the family has $n$ independent arbitrary constants, differentiate the given relation $n$ times to obtain $n+1$ equations in total (the original plus the derivatives). Then eliminate the $n$ constants to get one differential equation of order $n$.
 

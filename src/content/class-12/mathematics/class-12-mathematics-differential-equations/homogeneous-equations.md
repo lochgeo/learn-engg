@@ -1,4 +1,6 @@
 ## Homogeneous functions (a quick check)
+Some equations are not separable as they stand, but a change of variable can make them so. For homogeneous equations, the substitution $y=vx$ does exactly that. First, a quick test for when this applies.
+
 A function $f(x,y)$ is called **homogeneous of degree $n$** if
 $$
 f(tx, ty)= t^n f(x,y)

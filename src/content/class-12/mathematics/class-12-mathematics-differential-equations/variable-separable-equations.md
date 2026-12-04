@@ -1,5 +1,5 @@
 ## Recognising separable form
-A first order differential equation is said to be in **variable separable** form if it can be written so that all terms involving $y$ (and $dy$) are on one side and all terms involving $x$ (and $dx$) are on the other. A common pattern is
+Most first order equations cannot be solved by inspection. Separation of variables is the simplest general method: it splits the equation into two ordinary integrals, one in $x$ and one in $y$. A first order differential equation is said to be in **variable separable** form if it can be written so that all terms involving $y$ (and $dy$) are on one side and all terms involving $x$ (and $dx$) are on the other. A common pattern is
 $$
 \frac{dy}{dx} = f(x)\,g(y).
 $$
@@ -49,7 +49,7 @@ Integrate:
 $$
 \ln|y| = -\cos x + C.
 $$
-Exponentiate: $|y| = e^{-\cos x + C} = e^C e^{-\cos x}$. Write $A=\pm e^C$ (a nonzero constant in form), so $y = A e^{-\cos x}$. Note $y=0$ is also a solution of the original equation (a singular/equilibrium solution in this form); check: if $y\equiv 0$, left side context gives 0, right side 0 — yes, $y=0$ is a solution but it cannot come from $A e^{-\cos x}$ unless $A=0$ which matches $y\equiv 0$. So general solution is $y = A e^{-\cos x}$, $A$ any real constant.
+Exponentiate: $|y| = e^{-\cos x + C} = e^C e^{-\cos x}$. Write $A=\pm e^C$ (a nonzero constant in form), so $y = A e^{-\cos x}$. Note $y=0$ is also a solution of the original equation (a singular/equilibrium solution in this form); check: if $y\equiv 0$, both sides are $0$ — yes, $y=0$ is a solution but it cannot come from $A e^{-\cos x}$ unless $A=0$ which matches $y\equiv 0$. So general solution is $y = A e^{-\cos x}$, $A$ any real constant.
 
 Apply $y(0)=1$: $1 = A e^{-\cos 0}= A e^{-1}\implies A = e$.
 
