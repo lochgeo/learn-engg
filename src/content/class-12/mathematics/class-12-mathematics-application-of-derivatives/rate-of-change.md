@@ -6,7 +6,7 @@ The same distinction appears in the laboratory: the average rate at which a reac
 
 ## 1. Average rate and instantaneous rate
 
-For a quantity $y$ that depends on $x$, the average rate of change from $x=a$ to $x=b$ is
+Start with the average, which needs only the values at the two ends of the interval. For a quantity $y$ that depends on $x$, the average rate of change from $x=a$ to $x=b$ is
 
 $$
 \frac{\Delta y}{\Delta x}=\frac{f(b)-f(a)}{b-a}.
@@ -50,7 +50,7 @@ $$
 \frac{dA}{dt}=2\pi r\frac{dr}{dt}.
 $$
 
-If the radius grows at $3\ \text{cm/s}$, then at $r=10\ \text{cm}$ the area grows at $2\pi(10)(3)=60\pi\ \text{cm}^2/\text{s}$. **Sanity check:** the result is positive because area increases with radius, and its size (about $188\ \text{cm}^2/\text{s}$) is plausible for a circle of circumference roughly $63\ \text{cm}$ expanding at $3\ \text{cm/s}$ — each second adds a thin ring of area $2\pi r\,dr$.
+If the radius grows at $3\ \text{cm/s}$, then at $r=10\ \text{cm}$ the area grows at $2\pi(10)(3)=60\pi\ \text{cm}^2/\text{s}$. **Sanity check:** the result is positive because area increases with radius. Its size (about $188\ \text{cm}^2/\text{s}$) is also plausible: a circle of circumference roughly $63\ \text{cm}$ expanding at $3\ \text{cm/s}$ gains a thin ring of area $2\pi r\,dr$ each second.
 
 ## 4. A fully worked example: the sliding ladder
 
@@ -74,7 +74,7 @@ $$
 2(3)(0.5)+2(4)\frac{dy}{dt}=0\quad\Rightarrow\quad 3+8\frac{dy}{dt}=0\quad\Rightarrow\quad \frac{dy}{dt}=-\frac38=-0.375\ \text{m/s}.
 $$
 
-The negative sign says the height is decreasing: the top slides **down** at $0.375\ \text{m/s}$. **Sanity check:** the $3$–$4$–$5$ triangle is exact, and $|dy/dt|<|dx/dt|$ here because the top is higher than the foot's distance — a small horizontal move produces a smaller vertical drop.
+The negative sign says the height is decreasing: the top slides **down** at $0.375\ \text{m/s}$. **Sanity check:** the $3$–$4$–$5$ triangle is exact, and $|dy/dt|<|dx/dt|$ here because the top is further up the wall than the foot is from it ($y>x$) — a small horizontal move then produces a smaller vertical drop.
 
 <learning-block type="mistake" title="Confusing the variable you differentiate with">
 

@@ -1,6 +1,6 @@
 ## The derivative as a slope in the concrete world
 
-A car's headlight beam leaves the car along the tangent to its path at that instant; a banked racing track is designed from the gradient of the intended curve. In each case the useful object is not the curve itself but the straight line that just touches it at one point and has the same direction there. That line is the **tangent**, and its slope is precisely the derivative. The line perpendicular to it through the same point is the **normal** — the direction a reflecting surface or a support force often takes.
+A car's headlight beam leaves the car along the tangent to its path at that instant: the light travels in a straight line that matches the curve's direction there. That line is the **tangent**, and its slope is precisely the derivative. The line perpendicular to it through the same point is the **normal** — the direction a reflecting surface or a support force takes, and the reason a banked track can carry a car through a bend.
 
 ## 1. Equation of the tangent
 

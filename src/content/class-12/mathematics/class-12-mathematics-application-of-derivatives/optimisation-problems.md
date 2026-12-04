@@ -17,7 +17,7 @@ Skipping steps 4 and 6 is the usual source of wrong answers: a critical point ma
 
 A rectangle has perimeter $40\ \text{m}$. Choose its sides to maximise the area.
 
-Let one side be $x$ metres. Since $2(x+y)=40$, the other side is $y=20-x$, and
+Let one side be $x$ metres and the other $y$ metres. Since $2(x+y)=40$, we have $y=20-x$, and
 
 $$
 A(x)=x(20-x)=20x-x^2,\qquad 0<x<20.

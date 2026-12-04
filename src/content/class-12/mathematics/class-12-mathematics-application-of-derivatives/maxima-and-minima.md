@@ -32,7 +32,7 @@ If $f'(c)=0$ and $f''(c)$ exists, then:
 - $f''(c)>0$ $\Rightarrow$ local minimum;
 - $f''(c)=0$ $\Rightarrow$ the test is inconclusive.
 
-Why it works: $f''(c)=\lim_{x\to c}\frac{f'(x)-f'(c)}{x-c}$. With $f'(c)=0$ and $f''(c)>0$, the derivative $f'$ is negative just left of $c$ and positive just right — the first-derivative pattern of a minimum. If $f''(c)=0$, switch to the first derivative test; for $x^4$ at $0$ the second derivative vanishes, yet $x=0$ is a clear minimum.
+Why it works: $f''(c)=\lim_{x\to c}\frac{f'(x)-f'(c)}{x-c}$. With $f'(c)=0$ and $f''(c)>0$, the derivative $f'$ is negative just left of $c$ and positive just right — the first-derivative pattern of a minimum. When $f''(c)=0$ the test gives no information, so switch to the first derivative test; for $x^4$ at $0$ the second derivative vanishes, yet $x=0$ is a clear minimum.
 
 ## 4. Absolute extrema on a closed interval
 
