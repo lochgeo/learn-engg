@@ -14,6 +14,8 @@ Work through the questions below from a blank page, then open the reveals. Take 
 
 ## First choose the tool
 
+When the shape of an integrand is not obvious, use this table to pick a starting point.
+
 | Clue in the integrand or limits | Start with |
 | --- | --- |
 | A function and its derivative appear together | Substitution: $u=g(x)$, $du=g'(x)\,dx$ |

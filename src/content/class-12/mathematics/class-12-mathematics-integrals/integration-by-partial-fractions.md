@@ -17,7 +17,7 @@ The polynomial part integrates immediately, and the remainder is proper. Skippin
 
 ## 2. Distinct linear factors: deriving the cover-up rule
 
-Suppose the denominator has two different linear factors, and the fraction is proper:
+The simplest case is a proper fraction with two different linear factors in the denominator:
 
 $$
 \frac{px+q}{(x-a)(x-b)}=\frac{A}{x-a}+\frac{B}{x-b},\qquad a\ne b.
@@ -90,6 +90,8 @@ Applying partial fractions directly to $\frac{x^2}{x^2-1}$ would leave no polyno
 </learning-block>
 
 ## Try it yourself
+
+Check the degrees first, then choose the decomposition that fits the denominator.
 
 **A.** Evaluate $\displaystyle\int\frac{5x-4}{(x-1)(x-2)}\,dx$.
 

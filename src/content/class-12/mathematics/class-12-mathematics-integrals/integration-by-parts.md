@@ -83,6 +83,8 @@ For $\int x e^{2x}dx$, taking $u=e^{2x}$ and $dv=x\,dx$ gives $v=x^2/2$ and a ne
 
 ## Try it yourself
 
+Choose $u$ and $dv$ before starting, and check that the new integral is simpler.
+
 **A.** Evaluate $\displaystyle\int x\cos x\,dx$.
 
 <details><summary>Show the reasoning</summary>

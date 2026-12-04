@@ -54,7 +54,7 @@ where the additive constant $-\ln a$ has been absorbed into $C$. The same outer 
 
 ## 4. Completing the square
 
-A quadratic with leading coefficient $1$ is handled by writing
+Most quadratics are not in standard form until the square is completed. A quadratic with leading coefficient $1$ is handled by writing
 
 $$
 x^2+px+q=\left(x+\frac p2\right)^2+\left(q-\frac{p^2}{4}\right).
@@ -82,6 +82,8 @@ Writing $\int\frac{dx}{x^2+9}=\tan^{-1}(x/3)+C$ looks plausible but fails on dif
 </learning-block>
 
 ## Try it yourself
+
+Match each integrand to a standard form, then check the scale factor by differentiating.
 
 **A.** Evaluate $\displaystyle\int\frac{dx}{\sqrt{9-x^2}}$.
 

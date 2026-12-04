@@ -50,7 +50,7 @@ The excluded case is genuine, not a technicality: $x^{n+1}/(n+1)$ would mean $x^
 | $1/(1+x^2)$ | $\tan^{-1}x$ | all $x$ |
 | $1/\sqrt{1-x^2}$ | $\sin^{-1}x$ | $-1<x<1$ |
 
-Every row can be checked by differentiating the right-hand column. Make that check a habit rather than an emergency measure.
+Every row can be checked by differentiating the right-hand column, so make that check a habit rather than an emergency measure.
 
 ## 3. Substitution reverses the chain rule
 
@@ -66,7 +66,7 @@ $$
 \int f(g(x))\,g'(x)\,dx=\int f(u)\,du,\qquad u=g(x),\quad du=g'(x)\,dx.
 $$
 
-In practice: choose an inner function $u$, compute $du$, and check that the rest of the integrand supplies $du$ up to a constant factor. If it does not, substitution is not yet the right tool.
+In practice: choose an inner function $u$, compute $du$, and check that the rest of the integrand supplies $du$ up to a constant factor. If it does not, substitution is not yet the right tool. The next two examples show the two common cases: an exact match, then a match up to a constant.
 
 ## 4. Worked example: the derivative is already present
 
@@ -102,6 +102,8 @@ It is tempting to write $\int\cos(x^2)\,dx=\sin(x^2)+C$. Differentiating the rig
 </learning-block>
 
 ## Try it yourself
+
+Work each integral, then differentiate your answer to check it.
 
 **A.** Evaluate $\displaystyle\int 3x^2\cos(x^3)\,dx$.
 

@@ -33,6 +33,8 @@ Reversal follows from $F(b)-F(a)=-\bigl(F(a)-F(b)\bigr)$. Splitting follows from
 
 ## 3. The King property (reflection about the midpoint)
 
+Reflecting the interval about its midpoint leaves the area unchanged. In symbols:
+
 $$
 \int_a^b f(x)\,dx=\int_a^b f(a+b-x)\,dx.
 $$
@@ -106,6 +108,8 @@ It is wrong to conclude $\int_0^2x^3\,dx=0$ just because $x^3$ is odd. The inter
 </learning-block>
 
 ## Try it yourself
+
+Decide first whether symmetry, the King property or a direct antiderivative is the better route.
 
 **A.** Find $\displaystyle\int_0^{\pi}\frac{x\sin x}{1+\cos^2x}\,dx$.
 

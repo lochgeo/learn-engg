@@ -4,7 +4,7 @@ So far integration has been an algebraic reversal of differentiation, and defini
 
 ## 1. First part: the area function is an antiderivative
 
-Fix $a$ and define, for $x\ge a$,
+The first part answers a natural question: how fast does the accumulated area grow as the upper limit moves? Fix a starting point $a$ and define, for $x\ge a$,
 
 $$
 A(x)=\int_a^x f(t)\,dt.
@@ -78,6 +78,8 @@ Applying the evaluation theorem blindly across $x=0$ gives $\displaystyle\int_{-
 </learning-block>
 
 ## Try it yourself
+
+Try each one before opening the reasoning.
 
 **A.** Evaluate $\displaystyle\int_0^2(3x^2-1)\,dx$.
 

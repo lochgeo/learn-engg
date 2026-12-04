@@ -316,6 +316,8 @@ Statements (a), (b) and (c) are true; (d) is false in general.
 
 ## Review by error, not by score
 
+Use the table below to turn each miss into a specific revision step.
+
 | If you missed… | Revisit | Then retry |
 | --- | --- | --- |
 | 1, 8 or 15 | Special integrals | Complete the square and keep the $1/a$ factor. |
