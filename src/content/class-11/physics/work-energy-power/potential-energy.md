@@ -61,7 +61,7 @@ When released, this energy can become the kinetic energy of a block, gravitation
 
 ## 4. Force from a potential-energy graph
 
-In one dimension, the conservative force points toward decreasing potential energy:
+So far we have built potential energy from work. We can also go the other way: in one dimension, the conservative force points toward decreasing potential energy:
 
 $$
 F_x=-\frac{dU}{dx}.
@@ -79,7 +79,9 @@ A point where $dU/dx=0$ is an **equilibrium**. Its stability depends on the shap
 | $U$ maximum | unstable | force pushes farther away |
 | flat $U$ | neutral | no force in that region |
 
-For a particle with total mechanical energy $E$, the kinetic energy is $K=E-U(x)$. Because $K\ge0$, the particle can only be where $U(x)\le E$. A point where $U(x)=E$ has $K=0$ and is a **turning point**; the particle reverses there. A region where $U>E$ is classically forbidden.
+For a particle with total mechanical energy $E$, the kinetic energy is $K=E-U(x)$. Because $K\ge0$, the particle can only be where $U(x)\le E$.
+
+A point where $U(x)=E$ has $K=0$ and is a **turning point**; the particle reverses there. A region where $U>E$ is classically forbidden.
 
 ### Worked example: reading a potential-energy curve
 

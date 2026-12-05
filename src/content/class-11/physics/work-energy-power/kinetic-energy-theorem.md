@@ -54,7 +54,7 @@ The negative sign says that $180\ \text{kJ}$ of kinetic energy was removed. It d
 
 ## 4. When the theorem is the easier tool
 
-Use it when the question asks for speed after a displacement or the work needed to change speed. It is especially useful when forces vary or when time is not given. You may not need acceleration or a full motion equation.
+The theorem is not the only route, but it is often the shortest. Use it when the question asks for speed after a displacement or the work needed to change speed. It is especially useful when forces vary or when time is not given. You may not need acceleration or a full motion equation.
 
 For a $4\ \text{kg}$ object initially at rest, a net $50\ \text{J}$ of work gives
 

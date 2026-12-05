@@ -367,6 +367,8 @@ The sign of $F_x=6-2x$ is a quick sanity check: for $x<3$ the force is toward $+
 
 ## Review by error, not by score
 
+Your score matters less than the pattern of mistakes. Match each miss to a row below and revisit that lesson.
+
 | If you missed… | Revisit | Then retry |
 | --- | --- | --- |
 | 1–3 or 11–12 | Work: force through displacement | Identify signs and the force component before calculating. |

@@ -50,7 +50,7 @@ The ramp can be steep or gentle; with no friction, the final speed depends on th
 
 ## 4. Add friction when it is present
 
-The same block slides down a ramp with friction doing $-18\ \text{J}$ of work. Then
+Now let the ramp be rough. The same block slides down with friction doing $-18\ \text{J}$ of work. Then
 
 $$
 \Delta K+\Delta U=W_f=-18\ \text{J}.
@@ -80,7 +80,7 @@ Both masses have the same speed because the string is inextensible. For one bloc
 
 ## 6. Springs and turning points
 
-At a turning point, instantaneous speed is zero, so $K=0$. That does **not** mean total energy is zero: energy may be stored in a spring or gravitational field. For a horizontal frictionless block–spring system released from rest at stretch $A$, the maximum speed occurs as the spring passes its relaxed length:
+The same bookkeeping explains the extremes of a spring’s motion. At a turning point, instantaneous speed is zero, so $K=0$. That does **not** mean total energy is zero: energy may be stored in a spring or gravitational field. For a horizontal frictionless block–spring system released from rest at stretch $A$, the maximum speed occurs as the spring passes its relaxed length:
 
 $$
 \frac12kA^2=\frac12mv_{max}^2\quad\Rightarrow\quad v_{max}=A\sqrt{\frac{k}{m}}.

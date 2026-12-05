@@ -17,6 +17,8 @@ After this core pass, use the optional **JEE Main timed practice** module for a 
 
 ## First choose the tool
 
+The hardest part is often choosing the right principle. Use this table as a quick lookup:
+
 | Clue in the question | Start with |
 | --- | --- |
 | Force and displacement are known | Work: $W=F\Delta r\cos\theta$ |

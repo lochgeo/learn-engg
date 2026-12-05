@@ -47,7 +47,7 @@ This is the minimum **at the bottom** for an ideal loop with a string, neglectin
 
 ## 3. Worked example
 
-A $0.20\ \text{kg}$ bead on a string moves in a vertical circle of radius $0.80\ \text{m}$. Take $g=10\ \text{m/s}^2$ and suppose it just maintains a taut string at the top.
+Let us combine the two ideas in a numerical case. A $0.20\ \text{kg}$ bead on a string moves in a vertical circle of radius $0.80\ \text{m}$. Take $g=10\ \text{m/s}^2$ and suppose it just maintains a taut string at the top.
 
 At the top, $v^2=gR=8$, so $v_{top}=2.83\ \text{m/s}$. At the bottom, $v^2=5gR=40$, so $v_{bottom}=6.32\ \text{m/s}$. The bottom tension is
 
@@ -89,7 +89,14 @@ For a string, the corresponding result is $\sqrt{5gR}$. Always check whether the
 
 ## 5. Check each point
 
-For any point in a vertical circle: (1) use energy to find speed from the height change; (2) choose inward as positive; (3) sum radial force components and set them equal to $mv^2/R$; (4) check whether the string tension or track normal force is physically possible. A string cannot push, so its tension cannot be negative.
+For any point in a vertical circle:
+
+1. Use energy to find the speed from the height change.
+2. Choose inward as positive.
+3. Sum the radial force components and set them equal to $mv^2/R$.
+4. Check whether the string tension or track normal force is physically possible.
+
+A string cannot push, so its tension cannot be negative.
 
 ## Practice
 

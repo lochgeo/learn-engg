@@ -29,7 +29,7 @@ The student’s body uses more metabolic energy because muscles are not perfectl
 
 ## 2. Instantaneous power
 
-Power at a particular instant is the rate of doing work:
+Average power hides the ups and downs. Power at a particular instant is the rate of doing work:
 
 $$
 P=\frac{dW}{dt}=\vec F\cdot\vec v=Fv\cos\theta.
@@ -69,7 +69,7 @@ A $100\ \text{W}$ fan running for $10\ \text{h}$ uses $1\ \text{kWh}$, often cal
 
 ## 4. Efficiency
 
-Not all input energy becomes the useful output we want. Efficiency is
+Not all input energy becomes the useful output we want. Efficiency (symbol $\eta$) is
 
 $$
 \eta=\frac{\text{useful output energy}}{\text{input energy}}=\frac{\text{useful output power}}{\text{input power}}.

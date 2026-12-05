@@ -9,13 +9,15 @@ In everyday speech, “work” can mean effort. In mechanics, work measures ener
 
 ## 1. The scalar product: the mathematical tool for work
 
-Work uses the **scalar product** (or dot product) of two vectors. For vectors $\vec A$ and $\vec B$ separated by angle $\theta$,
+To make the idea precise, work uses the **scalar product** (or dot product) of two vectors. For vectors $\vec A$ and $\vec B$ separated by angle $\theta$,
 
 $$
 \vec A\cdot\vec B=AB\cos\theta.
 $$
 
-The result is a scalar, not a new vector. It measures how much one vector lies along the other: parallel vectors have a positive dot product, perpendicular vectors have zero dot product, and oppositely directed vectors have a negative dot product. In components,
+The result is a scalar, not a new vector. It measures how much one vector lies along the other: parallel vectors have a positive dot product, perpendicular vectors have zero, and oppositely directed vectors have a negative dot product.
+
+In components,
 
 $$
 \vec A\cdot\vec B=A_xB_x+A_yB_y+A_zB_z.
@@ -67,7 +69,9 @@ $$
 W_{a\to b}=\int_a^b F_x(x)\,dx.
 $$
 
-On a graph of force against position, work is the **signed area** between the curve and the position axis. Areas above the axis are positive; areas below are negative. A changing force does not mean “use the average force” unless that average has been calculated correctly.
+On a graph of force against position, work is the **signed area** between the curve and the position axis. Areas above the axis are positive; areas below are negative.
+
+A changing force does not mean “use the average force” unless that average has been calculated correctly.
 
 In two or three dimensions, add the contributions along the actual path:
 

@@ -27,7 +27,7 @@ In an **inelastic** collision, some initial kinetic energy becomes internal ener
 
 ## 2. A perfectly inelastic collision
 
-A $2\ \text{kg}$ cart moving at $3\ \text{m/s}$ hits and sticks to a stationary $1\ \text{kg}$ cart. Momentum conservation gives
+Start with the simplest case, where the bodies stick together. A $2\ \text{kg}$ cart moving at $3\ \text{m/s}$ hits and sticks to a stationary $1\ \text{kg}$ cart. Momentum conservation gives
 
 $$
 v_f=\frac{(2)(3)+(1)(0)}{2+1}=2\ \text{m/s}.
