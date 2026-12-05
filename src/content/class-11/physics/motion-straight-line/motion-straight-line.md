@@ -14,7 +14,7 @@ Once that is done, every position is a signed number, and signs carry the direct
 
 ## Displacement and path length are different
 
-With every position reduced to a signed number, the first useful quantity is the *change* in position — but that change needs careful bookkeeping, because two natural measures of "how much ground was covered" disagree as soon as the motion reverses.
+With every position reduced to a signed number, the first useful quantity is the *change* in position — but that change needs careful bookkeeping, because two natural measures of “how much ground was covered” disagree as soon as the motion reverses.
 
 An object that moves from $x_1$ to $x_2$ along the line has
 

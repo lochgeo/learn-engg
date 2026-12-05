@@ -112,4 +112,4 @@ Locations: slower bus covers $10\times8.0=80\ \text{m}$, faster bus $15\times8.0
 - Boat problems are the same arithmetic with a stream speed added or subtracted.
 - Verify by computing the meeting event in the ground frame as well; the two views must agree.
 
-One line all along, most problems here have $a$ constant. But nature is not always so tidy: when acceleration varies, the definitions themselves become tools, with derivatives and integrals — the closing concept module of this chapter.
+So far the motion has stayed on one line with $a$ constant. But nature is not always so tidy: when acceleration varies, the definitions themselves become tools, with derivatives and integrals — the closing concept module of this chapter.

@@ -1,6 +1,6 @@
 ## Graphs as the motion's biography
 
-Instead of computing every position and velocity by hand, we can draw the whole journey once and then simply *read* the interesting numbers off it — that is the promise of this module. A position–time or velocity–time graph is not an illustration of a solved problem; it is often the fastest way to **read off** the whole story. Two facts make the graphs work, and they follow directly from the definitions in the opening module:
+Instead of computing every position and velocity by hand, we can draw the whole journey once and then simply *read* the interesting numbers off it — that is the promise of this module. A position–time or velocity–time graph is not an illustration of a solved problem; it is a compact record of the motion itself. Two facts make the graphs work, and they follow directly from the definitions in the opening module:
 
 - On an $x$–$t$ graph (position plotted against time), the **slope is velocity** (steepness = speed, sign = direction).
 - On a $v$–$t$ graph (velocity plotted against time), the **slope is acceleration** and the **signed area is displacement**.

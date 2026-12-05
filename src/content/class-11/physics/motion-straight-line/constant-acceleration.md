@@ -2,7 +2,7 @@
 
 The question this module answers is a practical one: if the acceleration stays steady, can we predict position and speed without doing any calculus? The answer is yes — one short list of symbols and three equations cover nearly every textbook journey.
 
-Most textbook problems — and a surprising share of real ones, from braking cars to accelerating lifts — involve acceleration that holds steady for the interval of interest. That single restriction, $a=\text{constant}$, is powerful enough to compress all kinematics into three short equations, because two of the defining relations become exactly solvable.
+That restriction is common: most textbook problems — and a surprising share of real ones, from braking cars to accelerating lifts — hold $a$ steady over the interval of interest. It is powerful enough to compress all kinematics into three short equations, because two of the defining relations become exactly solvable.
 
 The cast of symbols, used throughout:
 
@@ -12,7 +12,7 @@ The cast of symbols, used throughout:
 - $s$ — displacement in the interval, $s=x_t-x_0$
 - $t$ — elapsed time
 
-The equations **ignore nothing about direction**: every symbol carries the sign your convention assigns. That is why the sign convention of the first module matters most here.
+The equations **carry direction throughout**: every symbol takes the sign your convention assigns. That is why the sign convention of the first module matters most here.
 
 ## Equation 1: velocity from time
 
