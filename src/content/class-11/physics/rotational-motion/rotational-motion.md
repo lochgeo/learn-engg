@@ -12,7 +12,7 @@ $$
 \vec r_{cm}=\frac{m_1\vec r_1+m_2\vec r_2+\cdots+m_n\vec r_n}{m_1+m_2+\cdots+m_n}=\frac{\sum m_i\vec r_i}{M},
 $$
 
-where $M=\sum m_i$ is the total mass. Work component by component: each coordinate of the centre of mass is the same weighted average of that coordinate alone.
+where $M=\sum m_i$ is the total mass. Work component by component: each coordinate of the centre of mass is the same weighted average, taken over that coordinate alone.
 
 Two properties follow immediately and are worth internalising:
 
@@ -20,6 +20,8 @@ Two properties follow immediately and are worth internalising:
 - **The centre of mass need not lie inside the body.** A ring's centre of mass is at its empty centre; a boomerang's lies in the air of its inner gap.
 
 ## 2. Two masses and composite bodies
+
+Two worked examples show the method in action — one for point masses, one for a composite body.
 
 **Worked example (two masses).** A $2\ \text{kg}$ mass sits at $x=0$ and a $6\ \text{kg}$ mass at $x=4\ \text{m}$. Then
 
@@ -61,7 +63,7 @@ Removing material pushes the centre of mass **away** from the hole by $R/3$. San
 
 ## 4. Motion of the centre of mass
 
-So far the centre of mass has been a static address. Now let the system move. Differentiate the definition twice with respect to time. Because $\sum m_i\vec r_i = M\vec r_{cm}$ is constant in structure, the second derivative gives
+So far the centre of mass has been a static address. Now let the system move. Since $\sum m_i\vec r_i = M\vec r_{cm}$ holds at every instant, differentiating the definition twice with respect to time gives
 
 $$
 M\vec a_{cm}=\sum \vec F_{ext}.

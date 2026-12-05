@@ -15,7 +15,7 @@ The unit is $\text{kg·m}^2$, and $I$ is always positive. Two features dominate 
 - **$I$ depends on the axis.** A metre rod has one value about its centre and four times as much about its end. Never quote a moment of inertia without naming the axis.
 - **Distant mass dominates.** Doubling a particle's distance from the axis quadruples its contribution. This is why a ring ($I=MR^2$, all mass at the rim) beats a disc ($I=\tfrac12MR^2$) in rotational sluggishness — the disc's mass is spread inward.
 
-Moment of inertia plays the role of mass in rotation: it is the resisting factor in $\tau=I\alpha$ and the "mass" hidden inside rotational kinetic energy $\tfrac12 I\omega^2$. Because the $r^2$ weighting is brutal, moment of inertia is a purely geometric property of mass distribution — two bodies with identical shapes and density profiles have identical $I/M$ ratios even if one is steel and the other wood.
+Moment of inertia plays the role of mass in rotation: it is the resisting factor in $\tau=I\alpha$ and the "mass" hidden inside rotational kinetic energy $\tfrac12 I\omega^2$. Because the $r^2$ weighting is so strong, moment of inertia is a purely geometric property of the mass distribution. Two bodies with identical shapes and density profiles have identical $I/M$ ratios, even if one is steel and the other wood.
 
 ## 2. Radius of gyration
 

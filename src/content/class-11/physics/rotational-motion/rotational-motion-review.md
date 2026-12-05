@@ -149,7 +149,7 @@ a_{\text{cyl}}=\tfrac23(10)(0.5)=3.3,\quad
 a_{\text{sph}}=\tfrac57(10)(0.5)\approx3.6\ \text{m/s}^2.
 $$
 
-Order: **sphere first, cylinder second, ring last**; all beat nothing — a frictionless block ($a=5\ \text{m/s}^2$) would still outrun them.
+Order: **sphere first, cylinder second, ring last** — and a frictionless block ($a=5\ \text{m/s}^2$) would still outrun them all.
 
 Cylinder's time:
 
@@ -206,7 +206,7 @@ $$
 R_L=800-300=500\ \text{N}.
 $$
 
-Torque about the right support confirms: $R_L(2.4)=200(1.2)+600(1.6)=240+960=1200\Rightarrow R_L=500\ \text{N}$. ✓ The person stands left of centre, so the left support — and not merely the near person-side calculation — carries the majority: $500\ \text{N}$ against $300\ \text{N}$.
+Torque about the right support confirms: $R_L(2.4)=200(1.2)+600(1.6)=240+960=1200\Rightarrow R_L=500\ \text{N}$. ✓ The person stands left of centre, so the left support carries the majority: $500\ \text{N}$ against $300\ \text{N}$.
 </details>
 
 ### 10. Explain, don't just calculate

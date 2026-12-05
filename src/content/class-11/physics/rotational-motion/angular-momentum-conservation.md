@@ -4,7 +4,7 @@ A figure skater arms outstretched spins slowly; she draws her arms in and sudden
 
 ## 1. When is angular momentum conserved?
 
-The exact law from the torque module was
+Recall the exact law from the torque module:
 
 $$
 \vec\tau_{net}=\frac{d\vec L}{dt}.
@@ -89,7 +89,7 @@ $$
 \omega_f=\frac{I_1\omega_1}{I_1+I_2}=\frac{12}{6}=2.0\ \text{rad/s}.
 $$
 
-Rotational kinetic energy falls from $K_i=\tfrac12(2.0)(36)=36\ \text{J}$ to $K_f=\tfrac12(6.0)(4)=12\ \text{J}$: friction is *internal* to the coupled pair, does no external torque, and dissolves $24\ \text{J}$ into heat. Perfectly mirroring perfectly inelastic collisions from the momentum chapter.
+Rotational kinetic energy falls from $K_i=\tfrac12(2.0)(36)=36\ \text{J}$ to $K_f=\tfrac12(6.0)(4)=12\ \text{J}$: friction is *internal* to the coupled pair, exerts no external torque, and dissolves $24\ \text{J}$ into heat. It mirrors the perfectly inelastic collisions from the momentum chapter.
 
 **A man on a turntable.** A man standing (not spinning) on a freely rotating turntable starts walking along its rim. He exerts a backwards force on the turntable; it spins one way while he circles the other, and the pair's total angular momentum — zero before, zero after — is conserved. Stop walking and both stop. Whatever angular momentum he generates in himself, the platform carries the equal and opposite share.
 

@@ -2,7 +2,7 @@
 
 Everything you know about a block sliding on a table has a rotation twin: $\vec F\to\vec\tau$, $m\to I$, $\vec v\to\vec\omega$, $\vec p\to\vec L$. The equations are *identical in form* — only the actors change. This module writes out that dictionary, uses it on the standard pulley-with-mass problem, and adds the energy bookkeeping that makes many rotational problems a one-line calculation.
 
-## 1. The rotational kinetic energy
+## 1. Rotational kinetic energy
 
 A spinning body is a crowd of particles in circular motion. Each particle of mass $m_i$ at radius $r_i$ moves with speed $v_i=\omega r_i$ — a shared property of rigid rotation. Its kinetic energy is $\tfrac12 m_i v_i^2=\tfrac12 m_i r_i^2\omega^2$, and the sum factorises:
 

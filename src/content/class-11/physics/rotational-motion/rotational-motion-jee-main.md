@@ -1,6 +1,6 @@
 ## JEE Main sprint: how to use this set
 
-This is a **50-minute, no-notes** timed paper covering the whole rotational-motion chapter: centre of mass, torque, moment of inertia, rotational energy, rolling, angular momentum and equilibrium. Use $g=10\ \text{m/s}^2$ unless a question states otherwise. A realistic budget: **15 minutes** for Section A, **12** for Section B, **13** for Section C and **10** for Section D, leaving a minute to re-attack starred questions. Answer numerical-value questions without options to lean on — write the formula first, the number second.
+This is a **50-minute, no-notes** timed paper covering the whole rotational-motion chapter: centre of mass, torque, moment of inertia, rotational energy, rolling, angular momentum and equilibrium. Use $g=10\ \text{m/s}^2$ unless a question states otherwise. A realistic budget: **15 minutes** for Section A, **12** for Section B, **13** for Section C and **10** for Section D, leaving a minute to re-attack any questions you flagged. Answer numerical-value questions without options to lean on — write the formula first, the number second.
 
 The discipline being tested is the same as in the chapter review: name the tool *before* touching algebra.
 

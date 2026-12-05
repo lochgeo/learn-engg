@@ -59,9 +59,9 @@ $$
 L=mvr.
 $$
 
-Straight-line motion can carry angular momentum too: a particle sliding along the line $y=2\ \text{m}$ at speed $3\ \text{m/s}$ (a $2\ \text{kg}$ particle) has constant torque-free momentum but $L_z = -(2)(3)(2)=-12\ \text{kg·m}^2/\text{s}$ about the origin, because its lever arm $r_\perp=2\ \text{m}$ stays fixed. Angular momentum is about *the point you measure from*, not about turning as such.
+Straight-line motion can carry angular momentum too. A $2\ \text{kg}$ particle sliding along the line $y=2\ \text{m}$ at $3\ \text{m/s}$ feels no torque and keeps a constant momentum, yet it has $L_z = -(2)(3)(2)=-12\ \text{kg·m}^2/\text{s}$ about the origin, because its lever arm $r_\perp=2\ \text{m}$ stays fixed. Angular momentum is about *the point you measure from*, not about turning as such.
 
-Like torque, $\vec L$ changes origin to origin. And like momentum, it is a vector: two wheels on one axle spinning oppositely carry angular momenta that subtract, not add.
+Like torque, $\vec L$ depends on the origin you measure it from. And like momentum, it is a vector: two wheels on one axle spinning oppositely carry angular momenta that subtract, not add.
 
 ## 4. The rotational second law: $\vec\tau_{net}=d\vec L/dt$
 

@@ -12,7 +12,7 @@ $$
 
 Why? The contact point has two velocity contributions: $+v_{cm}$ from translation and $-\omega R$ from spin (the bottom point moves backwards relative to the centre). They cancel only when $v_{cm}=\omega R$.
 
-The condition is a *velocity constraint*, not a force law. It holds while static friction (or gear teeth, or a rack) prevents sliding; if the demanded static friction exceeds $\mu_sN$, the wheel skids, the condition breaks, and kinetic friction takes over. A skidding wheel has $v_{cm}\neq\omega R$, burns rubber, and transfers mechanical energy to heat.
+The condition is a *velocity constraint*, not a force law. It holds while static friction (or gear teeth, or a rack) prevents sliding; if the demanded static friction exceeds $\mu_sN$ (with $\mu_s$ the coefficient of static friction and $N$ the normal force), the wheel skids, the condition breaks, and kinetic friction takes over. A skidding wheel has $v_{cm}\neq\omega R$, burns rubber, and transfers mechanical energy to heat.
 
 Every particle in a rolling wheel traces a curtate cycloid, but the distribution of speeds is memorable: top of the wheel $2v_{cm}$, centre $v_{cm}$, contact point $0$.
 
@@ -56,7 +56,7 @@ $$
 
 ## 3. Rolling down an incline with Newton's laws
 
-Put names on a solid sphere of mass $M$ rolling down an incline of angle $\theta$: $mg\sin\theta$ forward along the slope, static friction $f$ acting **up** the slope, normal $N=mg\cos\theta$.
+Energy gave the speeds; forces now give the acceleration and the friction that makes rolling possible. Put names on a solid sphere of mass $M$ rolling down an incline of angle $\theta$: $mg\sin\theta$ forward along the slope, static friction $f$ acting **up** the slope, normal $N=mg\cos\theta$.
 
 Force equation along the slope:
 

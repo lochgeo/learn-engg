@@ -63,7 +63,7 @@ $$
 V=mg-T\sin30^\circ=40-20=20\ \text{N (upward)} .
 $$
 
-Check the whole vertical book: the hinge and wire together supply exactly $20+20=40\ \text{N}$, the rod's weight. ✓ Notice that the wire is *not* a two-force support in the vertical sense alone — its tension is a single number with two jobs.
+Check the whole vertical book: the hinge and wire together supply exactly $20+20=40\ \text{N}$, the rod's weight. ✓ Notice that the wire's tension is one number doing two jobs: its vertical component helps hold the rod up, while its horizontal component pulls the rod toward the wall.
 
 ## 5. Worked example: the ladder
 
