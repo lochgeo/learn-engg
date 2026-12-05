@@ -1,6 +1,6 @@
 ## Gravity only acts one way
 
-A ball kicked at an angle rises, slows, hesitates at the top of its arc, and falls — yet the whole time it drifts forward at an apparently unchanging pace. The reason is simple and powerful: with air resistance neglected, **gravity is the only force**, and it points straight down. Nothing pushes or pulls horizontally, so the horizontal velocity never changes; the vertical motion is just an ordinary free-fall problem running simultaneously with uniform horizontal motion. The curved path — a **projectile's trajectory** — is the sum of one constant-speed drift and one accelerated drop.
+A ball kicked at an angle rises, slows, hesitates at the top of its arc, and falls — yet the whole time it drifts forward at an apparently unchanging pace. The reason is simple and powerful: with air resistance neglected, **gravity is the only force**, and it points straight down. Nothing pushes or pulls horizontally, so the horizontal velocity never changes; the vertical motion is just an ordinary free-fall problem running simultaneously with uniform horizontal motion. The curved path is the **trajectory** of a **projectile** — a body moving under gravity alone after launch — and it is the sum of one constant-speed drift and one accelerated drop.
 
 This decomposition into two independent one-dimensional motions is the entire strategy of projectile analysis. Everything else is bookkeeping.
 

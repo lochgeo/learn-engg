@@ -6,6 +6,8 @@ Before writing any equation, answer two questions about the problem: *what frame
 
 ## Conditions and formula sheet
 
+Keep this table beside you as a starting point, not a substitute for reading the question. The last column is the licence check: the formula is valid only while its stated condition holds.
+
 | Situation | Start with | Check before using |
 | --- | --- | --- |
 | Two vectors combine | Components, or $R^2 = A^2+B^2+2AB\cos\theta$ | Angle is between the **vectors**, not w.r.t. an axis |

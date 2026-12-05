@@ -10,7 +10,7 @@ This chapter taught one core habit — treat every planar motion as vectors anal
 6. **Non-uniform circular motion** — 18 min
 7. **This mastery check** — 25 min
 
-Rework each module's worked example from a blank page before moving on; then attempt the questions below without notes. Take $g = 10\ \text{m/s}^2$ unless a question says otherwise. Keep the two-frame discipline: every velocity must say *relative to what*.
+Rework each module's worked example from a blank page before moving on; then attempt the questions below without notes. Take $g = 10\ \text{m/s}^2$ unless a question says otherwise. Keep the two-frame discipline: every velocity must say *relative to what*. The table just below is the quickest way to pick a method when a question's wording is the only clue.
 
 ## First choose the tool
 

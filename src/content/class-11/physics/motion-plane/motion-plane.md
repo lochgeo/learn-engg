@@ -2,7 +2,7 @@
 
 When a fielder throws a ball across a pitch, the ball climbs while it also travels sideways, and the path traced out is a smooth curve. A single signed number — the tool that served so well in Motion in a Straight Line — cannot say where the ball is, because a point on a plane needs two coordinates. The physics has not changed: position, velocity and acceleration keep their meanings. What changes is that each of them is now a **vector**, a quantity that carries a direction with its magnitude, and combinations of such quantities follow geometric rules rather than grade-school arithmetic.
 
-This module builds that geometric toolkit: what counts as a vector, how to record a change of position, and how to combine vectors — first graphically, then by components, which is the method every later module uses.
+This module builds that geometric toolkit: what counts as a vector, how to record a change of position, and how to combine vectors — first graphically, then by components, which is the method every later module uses. The guiding question is simple: how do we describe an arrow, and how do we add two of them?
 
 ## 1. Scalars and vectors
 
@@ -79,7 +79,7 @@ $$
 A_x = A\cos\theta, \qquad A_y = A\sin\theta.
 $$
 
-Components convert geometry into arithmetic. To add several vectors, add all the $\hat i$ parts and all the $\hat j$ parts separately, then rebuild the resultant:
+Once every vector is written this way, geometry becomes arithmetic. To add several vectors, add all the $\hat i$ parts and all the $\hat j$ parts separately, then rebuild the resultant:
 
 $$
 R_x = A_x + B_x + \cdots, \qquad R_y = A_y + B_y + \cdots,

@@ -100,7 +100,7 @@ leaning at $\psi = \arctan(1.67/2) \approx 40^\circ$ inward from the tangent.
 
 ## 4. Reading real situations
 
-The two-component view turns qualitative questions into one-line answers:
+The two-component view turns qualitative questions into one-line answers. Here are three recurring cases:
 
 - *Braking on a bend:* $a_t < 0$, so the total acceleration points inward-and-backward — combined with any forward skid risk, this is why hard braking on a curve is doubly dangerous.
 - *A viaduct or loop-the-loop:* on the inside of a vertical loop the required radial force is $mv^2/r$ upward at the bottom and downward at the top, while $a_t$ depends on whether gravity's tangential component speeds up or slows the body — the Work, Energy and Power chapter carries this analysis through with energy conservation.

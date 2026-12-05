@@ -2,6 +2,8 @@
 
 Level-ground projectile formulas carry a hidden gift: the flight rises exactly as high as it falls, so the trip down mirrors the trip up and closed-form results follow. Real launches often break the mirror — a cannon on a cliff, a stone thrown off a bridge, a shell fired up a hillside. Then no symmetric shortcut exists, but the strategy does not change: keep the two independent motions, let the **vertical column again find the time**, and substitute into the horizontal column. The incline merely tilts both axes, and the same freedom to choose a convenient frame does the rest.
 
+We take the three cases in order: a horizontal launch, an angled launch from a height, then a launch on an incline.
+
 ## 1. Horizontal launch from a height
 
 A ball leaves a platform of height $h$ with horizontal speed $u$ and no vertical velocity. Vertical column: free fall from rest, so the fall time is set purely by $h$:

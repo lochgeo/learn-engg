@@ -83,7 +83,7 @@ The centripetal acceleration is perpendicular to the velocity at every instant (
 
 ## 4. What provides the centripetal force
 
-"Centripetal force" is a job description, not a new kind of force: whatever agent points the net force inward plays the role. Friction does it for a car on a flat road: the available grip is at most $\mu m g$, so the sharpest affordable turn caps the speed at
+So far the inward force has been taken as given; the practical question is which real force supplies it. "Centripetal force" is a job description, not a new kind of force: whatever agent points the net force inward plays the role. Friction does it for a car on a flat road: the available grip is at most $\mu m g$, so the sharpest affordable turn caps the speed at
 
 $$
 v_{\max} = \sqrt{\mu g r}
@@ -127,7 +127,7 @@ which is about $68\ \text{km/h}$. Any faster and friction alone cannot turn the 
 
 ## Remember
 
-- uniform circular motion means constant *speed*, never constant *velocity*: direction changes at every instant.
+- Uniform circular motion means constant *speed*, never constant *velocity*: direction changes at every instant.
 - $v = \omega r$ links linear and angular descriptions; $a_c = v^2/r = \omega^2 r$ quantifies the inward acceleration.
 - Centripetal acceleration is perpendicular to velocity, does no work, and leaves the speed alone.
 - The centripetal force is whatever inward force is available — friction, tension or gravity — and must equal $mv^2/r$.

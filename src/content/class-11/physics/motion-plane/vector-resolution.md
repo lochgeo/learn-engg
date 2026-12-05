@@ -4,7 +4,7 @@ A porter drags a trolley with a rope inclined above the horizontal. Part of the 
 
 ## 1. Components, briefly restated
 
-Given $\vec A$ of magnitude $A$ at angle $\theta$ above the $+x$ axis:
+We begin with the component rule from the last module, since everything below builds on it. Given $\vec A$ of magnitude $A$ at angle $\theta$ above the $+x$ axis:
 
 $$
 \vec A = A\cos\theta\ \hat i + A\sin\theta\ \hat j.
