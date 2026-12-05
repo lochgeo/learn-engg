@@ -52,7 +52,7 @@ Three relations are worth memorising as one set, because exam questions cycle am
 | Potential energy | $U=-\dfrac{GMm}{r}$ | negative, twice $K$ in magnitude |
 | Total energy | $E=-\dfrac{GMm}{2r}$ | negative, equals $-K$, equals $U/2$ |
 
-The planetary sign scheme from Kepler's geometry section falls out here too: more negative $E$ means a more tightly bound orbit. The bracket $-E$ is the **binding energy** — the bill for dismantling the orbit, paid when escaping.
+The sign scheme from the Kepler module falls out here too: more negative $E$ means a more tightly bound orbit. The bracket $-E$ is the **binding energy** — the bill for dismantling the orbit, paid when escaping.
 
 Signs also sort the orbit families: $E<0$ is a bound ellipse (including circle), $E=0$ is the escape boundary, $E>0$ a fly-past hyperbola.
 
@@ -64,7 +64,9 @@ $$
 \Delta E=\frac{GMm}{2}\left(\frac{1}{r_1}-\frac{1}{r_2}\right)>0.
 $$
 
-The engines must supply this; the reverse trip releases energy that re-entry brakes must remove. Note the counter-intuitive bookkeeping: the new, higher orbit has **less** kinetic energy (the satellite moves more slowly), yet raising it still costs positive work — because the total energy must become *less negative*, and it is the total that rocket fuel pays for.
+The engines must supply this; the reverse trip releases energy that re-entry brakes must remove.
+
+Note the counter-intuitive bookkeeping: the new, higher orbit has **less** kinetic energy (the satellite moves more slowly), yet raising it still costs positive work — because the total energy must become *less negative*, and it is the total that rocket fuel pays for.
 
 ## 5. Weightlessness: falling, not floating
 

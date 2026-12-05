@@ -1,6 +1,8 @@
 ## The same influence, measured two ways
 
-Newton's law answers one specific question: what force acts between *this* pair of masses. It is usually more useful to describe what one mass does to the space around it, once and for all. That is the field picture: at every point, how hard would a $1\ \text{kg}$ probe be pulled? Pairing the field with a scalar bookkeeping quantity — the **potential**, which records work per kilogram — turns many three-body problems into simple addition. This module builds both quantities for the inverse-square force and shows how they are linked.
+Newton's law answers one specific question: what force acts between *this* pair of masses. It is usually more useful to describe what one mass does to the space around it, once and for all. That is the field picture: at every point, how hard would a $1\ \text{kg}$ probe be pulled?
+
+Pairing the field with a scalar bookkeeping quantity — the **potential**, which records work per kilogram — turns many three-body problems into simple addition. This module builds both quantities for the inverse-square force and shows how they are linked.
 
 ## 1. Field strength: force per unit mass
 
@@ -43,7 +45,7 @@ $$
 g=-\frac{dV}{dr}.
 $$
 
-The minus sign says the field points **down the potential slope**, toward where $V$ decreases. For a point mass, $V=-GM/r$ steepens as $1/r^2$ on differentiating, matching the field formula exactly. So $g$–distance and $V$–distance graphs describe the same physics twice: the field is the steepness of the potential. This is why a handy strategy for awkward mass distributions is *add the potentials, then differentiate*.
+The minus sign says the field points **down the potential slope**, toward where $V$ decreases. For a point mass, $V=-GM/r$ steepens as $1/r^2$ on differentiating, matching the field formula exactly. So $g$–distance and $V$–distance graphs describe the same physics twice: the field is the steepness of the potential. That is why a handy strategy for awkward mass distributions is to *add the potentials, then differentiate*.
 
 ## 4. Worked example: climbing out of the potential pit
 

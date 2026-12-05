@@ -10,7 +10,7 @@ where $\rho$ is the body's average density. Anything that changes the distance f
 
 ## 1. Higher up: g falls with altitude
 
-At height $h$ above the surface, the distance from the centre is $R+h$:
+At height $h$ above the surface, the distance from the centre is $R+h$, so the new value $g'$ is:
 
 $$
 g'=\frac{GM}{(R+h)^2}=g\left(\frac{R}{R+h}\right)^2.

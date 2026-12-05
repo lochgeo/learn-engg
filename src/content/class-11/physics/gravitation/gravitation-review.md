@@ -14,6 +14,8 @@ Work each module with a blank page: derive the star formulas ($g=GM/R^2$, $V=-GM
 
 ## First choose the tool
 
+Before the questions, use this table to name the tool each one needs.
+
 | Clue in the question | Reach for |
 | --- | --- |
 | Two masses and a distance | $F=Gm_1m_2/r^2$, vector superposition |
@@ -70,7 +72,7 @@ A planet has Earth's radius but half the average density. Find its surface gravi
 
 <details><summary>Answer and reasoning</summary>
 
-With $M=\rho\cdot\frac43\pi R^3$, half the density halves the mass, so $g'=\frac{g}{2}=5\ \text{m/s}^2$. Alternatively $g\propto\rho R$ with $R$ unchanged. Escape speed scales as $\sqrt{\rho}$: bigger planets are not just heavier to escape, they are denser deep down.
+With $M=\rho\cdot\frac43\pi R^3$, half the density halves the mass, so $g'=\frac{g}{2}=5\ \text{m/s}^2$. Alternatively $g\propto\rho R$ with $R$ unchanged. Escape speed scales as $\sqrt{\rho}$ at fixed radius, so it drops too.
 </details>
 
 ### 5. Down the mine

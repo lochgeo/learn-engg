@@ -46,7 +46,9 @@ $$
 \Delta E=(4.1\times10^{14})\left(\frac{1}{6.4\times10^6}-\frac{1}{1.36\times10^7}\right)\approx3.4\times10^7\ \text{J/kg}.
 $$
 
-Per kilogram, that is about half the full escape bill of $GM/R=6.4\times10^7\ \text{J/kg}$ — orbiting is genuinely cheaper than escaping. Real rockets spend far more than this minimum: air drag, gravity losses during the slow climb and propulsion inefficiency all add to the invoice; the minimum is the physics, not the pricing.
+Per kilogram, that is about half the full escape bill of $GM/R=6.4\times10^7\ \text{J/kg}$ — orbiting is genuinely cheaper than escaping.
+
+Real rockets spend far more than this minimum: air drag, gravity losses during the slow climb and propulsion inefficiency all add to the invoice; the minimum is the physics, not the pricing.
 
 ## 4. Geostationary satellites: the $24$-hour perch
 
@@ -98,7 +100,7 @@ matching the measured $2.38\ \text{km/s}$. **Sanity check** via $\sqrt{2GM/R}$ d
 
 <learning-block type="mistake" title="Escape and parking errors">
 
-- **Treating escape speed as needing "more energy per kilogram at higher mass only".** $v_e=\sqrt{2GM/r}$ drops both from mass and radius; a compact heavy star escapes faster.
+- **Thinking escape speed depends only on the planet's mass.** $v_e=\sqrt{2GM/r}$ falls with radius as well; a compact heavy star escapes faster.
 - **Using the surface formula from orbit.** Escape from radius $r$ is $\sqrt{2GM/r}$, not $\sqrt{2GM/R}$.
 - **Explaining geostationary satellites as "beyond gravity".** They are held up by gravity exactly as much as any satellite; their special property is a matched $T$, a circular path and an equatorial plane.
 - **Adding weights to the launch-energy minimum.** The $\Delta E=GMm(1/R-1/2r)$ figure is the ideal change in mechanical energy; drag and gravity losses are extra, real-world terms.

@@ -4,7 +4,7 @@ Around 1600 Tycho Brahe had logged twenty years of planetary positions, good to 
 
 1. **Law of orbits:** every planet moves in an ellipse with the Sun at one focus.
 2. **Law of areas:** the line from Sun to planet sweeps equal areas in equal times.
-3. **Law of periods:** the square of the period is proportional to the cube of a fixed ellipse length: $T^2\propto a^3$.
+3. **Law of periods:** the square of the period is proportional to the cube of the orbit's semi-major axis $a$: $T^2\propto a^3$.
 
 Sixty years later Newton showed all three follow from a single assumption: a central attraction $F=GMm/r^2$. Keep both ends in view — the geometry Kepler *measured*, and the gravitation that *produces* it.
 
@@ -22,7 +22,7 @@ A circle is the special case $e=0$. Real orbits span the range: Earth's $e=0.016
 
 ## 2. Law of areas: equal areas in equal times
 
-Gravity is a **central force**: it always acts along the line joining planet and Sun. A central force exerts no torque about the Sun, $\tau=rF\sin 0^\circ=0$, so the planet's angular momentum $L$ is conserved. The link to swept area is geometry: in a small time, the radius vector of length $r$ swings through $d\theta$ and cuts off a triangle of area $\tfrac12r^2\,d\theta$. Since $v\,d\theta\,r$ relates to the component of motion perpendicular to the radius, $v\sin\theta=r\,d\theta/dt$:
+Gravity is a **central force**: it always acts along the line joining planet and Sun. A central force exerts no torque about the Sun, $\tau=rF\sin 0^\circ=0$, so the planet's angular momentum $L$ is conserved. The link to swept area is geometry: in a small time, the radius vector of length $r$ swings through $d\theta$ and cuts off a triangle of area $\tfrac12r^2\,d\theta$. The velocity component perpendicular to the radius is $v\sin\theta=r\,d\theta/dt$, so:
 
 $$
 \frac{dA}{dt}=\frac12r^2\frac{d\theta}{dt}=\frac12rv\sin\theta=\frac{L}{2m}=\text{constant}.
@@ -52,7 +52,7 @@ $$
 \frac{v_p}{v_a}=\frac{r_a}{r_p}=\frac{1+e}{1-e}.
 $$
 
-Speed trades against distance — steepest at the ends, smoothest in between.
+Speed trades against distance: fastest at perihelion, slowest at aphelion.
 
 ## Worked example: a comet's speed swing
 
@@ -66,7 +66,7 @@ $$
 
 **Sanity check.** Halley's comet ($e=0.967$) moves about $54.6\ \text{km/s}$ at perihelion against roughly $0.9\ \text{km/s}$ at aphelion — a ratio near $60$, and indeed $(1+0.967)/(1-0.967)\approx60$. The area law survives real data.
 
-A second, period-flavoured check: Mars has $a=1.52\ \text{AU}$. Kepler's law predicts $T=(1.52)^{3/2}\approx1.87\ \text{yr}\approx684$ days, against an observed $687$ days — the empirical law breathing.
+A second, period-flavoured check: Mars has $a=1.52\ \text{AU}$. Kepler's law predicts $T=(1.52)^{3/2}\approx1.87\ \text{yr}\approx684$ days, against an observed $687$ days — the empirical law holding up.
 
 <learning-block type="mistake" title="Ellipse, radius and reasoning errors">
 

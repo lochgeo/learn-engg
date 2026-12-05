@@ -21,7 +21,7 @@ Use $g=10\ \text{m/s}^2$ unless a question states otherwise, Earth radius $R_E=6
 
 <learning-block type="mistake" title="The quickest sanity alarms">
 
-If you find a **positive total orbital energy**, a **null point inside a shell**, or a **period shrinking** when the orbit grows, stop and re-check: each violates a chapterwide law. Links below the questions route you back to the guilty module.
+If you find a **positive total orbital energy**, a **null point inside a shell**, or a **period shrinking** when the orbit grows, stop and re-check: each violates a chapter-wide law. Links below the questions route you back to the guilty module.
 
 </learning-block>
 
@@ -328,11 +328,11 @@ Only 1 and 2 survive.
 | 3, 6 or 16 | Field, potential and potential energy | Deriving $g=-dV/dr$ and the shell's flat interior. |
 | 12 | How g varies | Redoing the exact ratio before touching approximations. |
 | 5 or 13 | Kepler's laws | Deriving $T^2=4\pi^2a^3/GM$ and doing ratio arithmetic. |
-| 4, 9, 14, 18 or 20 | Orbital speed and energy | Rebuilding the ledger $K=-E$, $U=2E$ and drying it from scratch. |
+| 4, 9, 14, 18 or 20 | Orbital speed and energy | Rebuilding the ledger $K=-E$, $U=2E$ and trying it from scratch. |
 | 7, 8, 10, 15, 17 or 19 | Escape speed and satellites | Re-deriving $v_e=\sqrt{2gR}$ and its $\sqrt2$ rule from any radius. |
 
 <learning-block type="recap" title="Reading your set">
 
-Aim for **16 of 20** with a written reason written next to every answer. A question answered by luck or elimination is a revision job wearing solved clothes; route each miss through the table above, then take the set again in $48$ hours.
+Aim for **16 of 20** with a written reason next to every answer. A question answered by luck or elimination is a revision job wearing solved clothes; route each miss through the table above, then take the set again in $48$ hours.
 
 </learning-block>

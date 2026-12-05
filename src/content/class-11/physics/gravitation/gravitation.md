@@ -23,7 +23,9 @@ The word *universal* matters: one constant governs two marbles and the Sun–Jup
 
 ## 2. Superposition: forces add vectorially
 
-If several masses pull on one test mass, the net force is the **vector sum** of the individual pulls; each pair interacts as if the others did not exist. This principle of superposition is what makes gravitation tractable: a complicated distribution can be handled piece by piece. Along one line it reduces to careful signed arithmetic; pulls at an angle must be combined by components before the final magnitude is quoted.
+If several masses pull on one test mass, the net force is the **vector sum** of the individual pulls; each pair interacts as if the others did not exist.
+
+This principle of superposition is what makes gravitation tractable: a complicated distribution can be handled piece by piece. Along one line it reduces to careful signed arithmetic; pulls at an angle must be combined by components before the final magnitude is quoted.
 
 ## 3. What spherical bodies pull with
 
@@ -49,7 +51,9 @@ Both laws share the $1/r^2$ form, so intuition transfers between them — but th
 
 ## 5. Measuring G — and weighing the Earth
 
-Cavendish's torsion balance measured $G$ by timing the twist of a fine fibre when known lead spheres were brought near two hanging ones: even $10^{-7}\ \text{N}$ forces give a measurable twist. Once $G$ is known, the Earth can be weighed using its own surface gravity:
+Cavendish's torsion balance measured $G$ by timing the twist of a fine fibre when known lead spheres were brought near two hanging ones: even $10^{-7}\ \text{N}$ forces give a measurable twist.
+
+Once $G$ is known, the Earth can be weighed using its own surface gravity:
 
 $$
 M_E=\frac{gR_E^2}{G}.
