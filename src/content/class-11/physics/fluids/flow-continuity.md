@@ -32,7 +32,7 @@ Q_1=Q_2
 A_1v_1=A_2v_2.
 $$
 
-This is the **equation of continuity**. Narrow the tube and the speed rises proportionally: water accelerates through a nozzle's constriction for the same reason a traffic lane narrows but cars keep the same spacing. The qualitative takeaway used constantly in problems: **velocity is inversely proportional to cross-sectional area** (strictly, density stays constant along the tube).
+This is the **equation of continuity**. Narrow the tube and the speed rises proportionally: the same volume of water must squeeze through a smaller opening, so it moves faster. The qualitative takeaway used constantly in problems: **velocity is inversely proportional to cross-sectional area** (strictly, density stays constant along the tube).
 
 If instead density can vary (compressible gas), the conserved quantity is *mass*:
 

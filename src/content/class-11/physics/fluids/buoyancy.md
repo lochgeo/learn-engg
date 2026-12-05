@@ -1,6 +1,6 @@
 ## The push you never see
 
-Hold a stone underwater on a string and it pulls less — then why is the buoyant force called a force at all, and why does a steel ship float while a steel ball sinks? The answer to both is the same: pressure increases with depth, so the *bottom* of any submerged object is pushed up harder than the *top* is pushed down. The leftover push is the buoyant force, and this module makes it exact.
+Hold a stone underwater on a string and the string pulls less than it did in air. Why? And why does a steel ship float while a steel ball sinks? The answer to both is the same: pressure increases with depth, so the *bottom* of any submerged object is pushed up harder than the *top* is pushed down. The leftover push is the buoyant force, and this module makes it exact.
 
 ## 1. Archimedes' principle from pressure difference
 

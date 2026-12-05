@@ -29,7 +29,7 @@ $$
 \Delta p=\frac{2S}{R}.
 $$
 
-One roof: **excess pressure $\Delta p=2S/R$** for a liquid drop in air or an air bubble in liquid (each has one surface); double it for a **soap bubble in air**, whose film has two surfaces and pulls twice:
+One rule: **excess pressure $\Delta p=2S/R$** for a liquid drop in air or an air bubble in liquid (each has one surface); double it for a **soap bubble in air**, whose film has two surfaces and pulls twice:
 
 $$
 \Delta p_{\text{drop}}=\frac{2S}{R},\qquad
@@ -73,7 +73,7 @@ With $R=1.0\ \mathrm{mm}$, $S=0.072\ \mathrm{N/m}$: $W=4\pi\times10^{-6}\times0.
 
 Where a liquid meets a solid wall across another fluid (usually air), the surface meets the wall at a definite angle measured *inside the liquid* between the wall tangent and the free-surface tangent: the **angle of contact** $\theta$.
 
-- **Wetting pair** (water on clean glass): $\theta$ small (water, near zero). The surface curves *up* at the edge, the meniscus is **concave** (dips in the middle); the liquid climbs walls.
+- **Wetting pair** (water on clean glass): $\theta$ small (near zero for water). The surface curves *up* at the edge, the meniscus is **concave** (dips in the middle); the liquid climbs walls.
 - **Non-wetting pair** (mercury on glass): $\theta$ large, about $140^\circ$. Mercury's surface bulges at the edges, the meniscus is **convex**; the liquid retreats downhill.
 
 Whether cohesive (liquid-liquid) forces beat adhesive (liquid-solid) forces sets $\theta$. The contact angle belongs to the *pair of materials* plus the surface finish — glass smeared with grease, water no longer wets it, angle jumps. It is a property of the interface, not of the liquid alone.

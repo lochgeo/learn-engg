@@ -17,6 +17,8 @@ After this, take the optional **JEE Main timed practice** module: a 50-minute mi
 
 ## First choose the tool
 
+Most problems in this chapter announce themselves in their first line. Scan for the clue, then start with the matching tool:
+
 | Clue in the question | Start with |
 | --- | --- |
 | Force spread over an area, pistons | $p=F/A$; Pascal: $F_1/A_1=F_2/A_2$ |

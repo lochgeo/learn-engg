@@ -10,7 +10,9 @@ $$
 p=\frac{F}{A},
 $$
 
-where $F$ is the force acting perpendicular to a surface of area $A$. Because both force and area are usually large or small numbers, remember the unit ladder: the SI unit is the pascal, $1\ \text{Pa}=1\ \text{N/m}^2$, and $1\ \text{bar}=10^5\ \text{Pa}$, $1\ \text{atm}=1.013\times10^5\ \text{Pa}$. A number worth memorising: the weight of the whole atmosphere pushes on every square metre of you with about $10^5\ \text{N}$ — the force of a small car spread over a metre squared.
+where $F$ is the force acting perpendicular to a surface of area $A$. Because both force and area are usually large or small numbers, remember the unit ladder: the SI unit is the pascal, $1\ \text{Pa}=1\ \text{N/m}^2$, and $1\ \text{bar}=10^5\ \text{Pa}$, $1\ \text{atm}=1.013\times10^5\ \text{Pa}$.
+
+A number worth memorising: the weight of the whole atmosphere pushes on every square metre of you with about $10^5\ \text{N}$ — the force of a small car spread over a metre squared.
 
 Pressure, not total force, decides what happens at a contact. A person of mass $60\ \text{kg}$ standing on high heels presses with about $600\ \text{N}$ over a contact area of roughly $8\ \text{cm}^2=8\times10^{-4}\ \text{m}^2$:
 
@@ -28,6 +30,8 @@ Two consequences you will use constantly:
 
 - A dam wall feels a push perpendicular to its face, no matter how the wall is tipped.
 - Any imagined surface inside the liquid has fluid on both sides pushing on it normally from each side.
+
+This all-directions pressure leads directly to the next idea: change the pressure at one point, and the whole enclosed fluid must feel it.
 
 ## 3. Pascal's law
 

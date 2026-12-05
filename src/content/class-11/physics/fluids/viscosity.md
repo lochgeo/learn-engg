@@ -24,7 +24,7 @@ How $\eta$ responds to temperature is the examiner's favourite contrast:
 The same law yields the driving term of pipe flow. For a given pressure drop $\Delta p$ along a pipe of length $L$ and radius $r$, the volume flow delivered is
 
 $$
-Q=\frac{\pi\,\Delta p\,r^4}{8\eta L},
+Q=\frac{\pi\,\Delta p\,r^4}{8\eta L}
 $$
 
 This is Poiseuille's result — the idea behind sizing pipelines and understanding narrowed arteries. Note the cruel fourth power: halving the radius cuts the flow **sixteen-fold** at the same pressure drop. It is the basis of a classic exam scaling question, and the reason an arteriosclerotic artery forces the heart to work so much harder.
