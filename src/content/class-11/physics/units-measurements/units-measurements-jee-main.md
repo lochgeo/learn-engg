@@ -13,7 +13,7 @@ Use $g = 10\ \text{m/s}^2$ unless a question states otherwise. For numerical ans
 | A quantity is raised to the power $n$ | multiply its percentage error by $n$ | The exponent matters even when $n = \tfrac12$. |
 | Sum or difference of measurements | add the **absolute** errors | The result keeps the fewest decimal places of the inputs. |
 | Rounding a value with a trailing 5 | round so the last kept digit is even | Applies when nothing non-zero follows the 5. |
-| "Which equation could be correct?" | match dimensions of every term | Dimless constants ($2$, $\tfrac12$, $\pi$) are invisible to this check. |
+| "Which equation could be correct?" | match dimensions of every term | Dimensionless constants ($2$, $\tfrac12$, $\pi$) are invisible to this check. |
 | Naming a derived quantity from its formula | write the dimensions, then simplify | Cancel $L$ and $T$ exponents explicitly. |
 
 <learning-block type="mistake" title="Fast sanity checks for this chapter">

@@ -8,7 +8,7 @@ Physics turns observations into statements we can compare, test, and share. A **
 
 ### Number × unit
 
-If a desk is 1.2 metres long, **1.2** is the numerical value and **metre (m)** is the unit. Together they describe the length. The same length can be written as 120 centimetres because the unit changed while the physical length stayed the same.
+Every measurement, however simple, has the same two-part structure. If a desk is 1.2 metres long, **1.2** is the numerical value and **metre (m)** is the unit. Together they describe the length. The same length can be written as 120 centimetres because the unit changed while the physical length stayed the same.
 
 $$
 \text{physical quantity} = \text{numerical value} \times \text{unit}
@@ -25,6 +25,8 @@ So where do units come from? Some quantities are chosen as foundations, and ever
 | Length | metre (m) | A base quantity |
 | Time | second (s) | A base quantity |
 | Speed | metre per second (m/s) | Length divided by time |
+
+With this vocabulary in place, a quick calculation shows how the number and the unit travel together.
 
 ## Worked example
 

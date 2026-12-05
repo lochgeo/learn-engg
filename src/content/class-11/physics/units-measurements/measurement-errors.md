@@ -44,7 +44,9 @@ $$
 Z=\frac{A^{p}\,B^{q}}{C^{r}} \quad\Rightarrow\quad \frac{\Delta Z}{Z}=p\,\frac{\Delta A}{A}+q\,\frac{\Delta B}{B}+r\,\frac{\Delta C}{C},
 $$
 
-with $p$, $q$, $r$ positive numbers. Two warnings. First, these sums give the **maximum** error; they assume every measurement missed in the unlucky direction at once. Independent random errors usually partly cancel, and a more realistic estimate combines them in quadrature ($\Delta Z \approx \sqrt{(\Delta A)^2+(\Delta B)^2}$ for a sum). Exams conventionally ask for the worst case. Second, subtracting two nearly equal measurements is the danger zone: the absolute error stays $\Delta A+\Delta B$ while the result itself shrinks, so the *percentage* error can blow up.
+with $p$, $q$, $r$ positive numbers. Two warnings. First, these sums give the **maximum** error; they assume every measurement missed in the unlucky direction at once. Independent random errors usually partly cancel, and a more realistic estimate combines them in quadrature ($\Delta Z \approx \sqrt{(\Delta A)^2+(\Delta B)^2}$ for a sum). Exams conventionally ask for the worst case.
+
+Second, subtracting two nearly equal measurements is the danger zone: the absolute error stays $\Delta A+\Delta B$ while the result itself shrinks, so the *percentage* error can blow up.
 
 ## Significant figures and rounding
 
@@ -58,7 +60,9 @@ The digits you write are a claim about how well you measured. The rules for whic
 
 **Scientific notation removes the ambiguity.** Write $1.2 \times 10^{3}$ for two figures or $1.200 \times 10^{3}$ for four; the power of ten does not affect the count. Exact counts and defined conversions (12 eggs, $1\ \text{km} = 1000\ \text{m}$) carry unlimited significant figures — they never limit a result.
 
-When rounding to $n$ figures, look at the first dropped digit: below 5 it leaves the kept digit alone (3.14 → 3.1), above 5 raises it (2.497 → 2.50 to three figures), and exactly 5 with nothing after it is commonly resolved to the nearest *even* digit (2.35 → 2.4, but 2.45 → 2.4 as well). Rounding a 5 always upward is also seen; either convention is fine as long as you use it consistently. Carry the full unrounded digits through every intermediate step and round **once**, at the end — rounding after each step feeds small errors into the next one.
+When rounding to $n$ figures, look at the first dropped digit: below 5 it leaves the kept digit alone (3.14 → 3.1), above 5 raises it (2.497 → 2.50 to three figures), and exactly 5 with nothing after it is commonly resolved to the nearest *even* digit (2.35 → 2.4, but 2.45 → 2.4 as well). Rounding a 5 always upward is also seen; either convention is fine as long as you use it consistently.
+
+Carry the full unrounded digits through every intermediate step and round **once**, at the end — rounding after each step feeds small errors into the next one.
 
 For arithmetic on measurements:
 
@@ -79,7 +83,9 @@ Every instrument has a **least count** — the smallest difference it can displa
 
 The least count follows from the scale geometry. For a vernier whose $N$ divisions match $N-1$ main-scale divisions, $\text{LC}=\text{MSD}-\text{VSD}$: with $1\ \text{mm}$ main-scale divisions and $10\ \text{VSD}=9\ \text{MSD}$, $\text{LC}=0.1\ \text{mm}$. For a screw gauge, $\text{LC}=\text{pitch}/\text{divisions}$: a $0.5\ \text{mm}$ pitch with 50 head-scale divisions gives $0.01\ \text{mm}$.
 
-Choose the instrument by comparing its least count with the **task's** required relative uncertainty, not with the manufacturer's catalogue. An uncertainty of $\pm 0.1\ \text{mm}$ is nothing on a $25\ \text{cm}$ tabletop ($0.04\%$) and ruinous on a $0.3\ \text{mm}$ wire ($33\%$). The reverse mistake happens too: a screw gauge cannot measure a room because its range is millimetres. For the size of the uncertainty a scale reading supports, school practicals often take half the least count and digital instruments $\pm 1$ in the last displayed digit, while many exam answers take one full least count; when a question is silent, say which convention you used.
+Choose the instrument by comparing its least count with the **task's** required relative uncertainty, not with the manufacturer's catalogue. An uncertainty of $\pm 0.1\ \text{mm}$ is nothing on a $25\ \text{cm}$ tabletop ($0.04\%$) and ruinous on a $0.3\ \text{mm}$ wire ($33\%$).
+
+The reverse mistake happens too: a screw gauge cannot measure a room because its range is millimetres. For the size of the uncertainty a scale reading supports, school practicals often take half the least count and digital instruments $\pm 1$ in the last displayed digit, while many exam answers take one full least count; when a question is silent, say which convention you used.
 
 ## Reporting a measurement honestly
 

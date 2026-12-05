@@ -26,7 +26,7 @@ Prefixes let us describe very large and very small measurements without long str
 
 ### Convert 72 km/h to m/s
 
-Replace each kilometre by 1000 metres and each hour by 3600 seconds:
+Here the prefix factor and the unit ratio do the same job: both let the units guide the arithmetic. Replace each kilometre by 1000 metres and each hour by 3600 seconds:
 
 $$
 72\ \frac{\text{km}}{\text{h}} \times \frac{1000\ \text{m}}{1\ \text{km}} \times \frac{1\ \text{h}}{3600\ \text{s}} = 20\ \text{m/s}

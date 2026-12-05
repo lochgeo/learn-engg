@@ -50,7 +50,9 @@ Two situations, two rules:
 - **Multiplication and division:** the result keeps as many significant figures as the input with the **fewest** significant figures. In $4.234 \times 1.3 = 5.5042$, the factor $1.3$ has only 2 significant figures, so report $5.5$.
 - **Addition and subtraction:** the result keeps as many **decimal places** as the input with the fewest. In $12.60 + 3.4 = 16.00$, the sum is honest only to one decimal place: $16.0$.
 
-**Exact numbers are free.** Counts, definitions such as $1\ \text{m} = 100\ \text{cm}$, and clean factors like the 2 in $2\pi r$ have unlimited precision and never limit the result. Timing twenty oscillations divides by exactly 20, so a stopwatch reading of $40.0\ \text{s}$ gives a period of $2.00\ \text{s}$: three significant figures in, three out. (Carrying the least-count uncertainty as in the previous lesson refines that to $(2.000 \pm 0.005)\ \text{s}$ — the extra digits are earned by the stated error, not invented.)
+**Exact numbers are free.** Counts, definitions such as $1\ \text{m} = 100\ \text{cm}$, and clean factors like the 2 in $2\pi r$ have unlimited precision and never limit the result.
+
+Timing twenty oscillations divides by exactly 20, so a stopwatch reading of $40.0\ \text{s}$ gives a period of $2.00\ \text{s}$: three significant figures in, three out. (Carrying the least-count uncertainty as in the previous lesson refines that to $(2.000 \pm 0.005)\ \text{s}$ — the extra digits are earned by the stated error, not invented.)
 
 ## Worked example
 
