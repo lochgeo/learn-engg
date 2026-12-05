@@ -1,6 +1,8 @@
 ## The laws need the right address
 
-Stand in a bus as it brakes hard. Nothing visibly touches you, yet you lurch forward. Physics students are tempted to invent a force to explain the lurch — but the first law says no force is needed to *keep* moving. The resolution is not about forces at all: it is about the **frame** from which you watch. Newton's laws hold only when stated in certain frames, and this module maps out exactly which, and how to patch the laws when you are stuck in the wrong one.
+Stand in a bus as it brakes hard. Nothing visibly touches you, yet you lurch forward. Physics students are tempted to invent a force to explain the lurch — but the first law says no force is needed to *keep* moving.
+
+The resolution is not about forces at all: it is about the **frame** from which you watch. Newton's laws hold only when stated in certain frames, and this module maps out exactly which, and how to patch the laws when you are stuck in the wrong one.
 
 ## 1. Inertial frames: where the first law is true
 
@@ -62,7 +64,7 @@ Run through the cases (all with $g = 10\ \text{m/s}^2$):
 | Accelerating downward at $2\ \text{m/s}^2$ | $m(g-a)$ | $400\ \text{N}$ |
 | Cable snaps ($a = -g$, free fall) | $0$ | $0$ — the person floats |
 
-A lift accelerating down fast enough *reduces* your apparent weight; with $a = g$ downward the floor cannot press at all and you float: weightlessness — as astronauts experience in orbit precisely because they are in free fall around the Earth, not because gravity is absent.
+A lift accelerating down fast enough *reduces* your apparent weight; with $a = g$ downward the floor cannot press at all and you float. That is weightlessness — as astronauts experience in orbit precisely because they are in free fall around the Earth, not because gravity is absent.
 
 ## 4. Physics at work: the block on an accelerating floor
 

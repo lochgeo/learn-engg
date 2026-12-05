@@ -50,7 +50,7 @@ The tension exceeds the vertical share ($60\ \text{N}$ each) precisely because t
 
 ### 2. Demand versus supply
 
-A $8\ \text{kg}$ crate on a level floor is pushed with a horizontal $15\ \text{N}$ and does not move. Find the friction force and the least possible $\mu_s$.
+An $8\ \text{kg}$ crate on a level floor is pushed with a horizontal $15\ \text{N}$ and does not move. Find the friction force and the least possible $\mu_s$.
 
 <details><summary>Answer and reasoning</summary>
 

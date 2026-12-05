@@ -1,6 +1,8 @@
 ## Why the catcher draws the glove back
 
-A cricketer catches a fast ball by pulling the hands backward as the ball arrives; an airbag inflates in front of you; a gymnast lands with bent knees. All three tricks do the same thing: they make the stopping *take longer*, so the force is smaller. They cannot make the stopping require any less *momentum change* — that amount is fixed by the ball's mass and speed. To reason this way you need two quantities: **momentum** (how much motion there is to stop) and **impulse** (force acting through time), and the theorem that connects them.
+A cricketer catches a fast ball by pulling the hands backward as the ball arrives; an airbag inflates in front of you; a gymnast lands with bent knees. All three tricks do the same thing: they make the stopping *take longer*, so the force is smaller.
+
+They cannot make the stopping require any less *momentum change* — that amount is fixed by the ball's mass and speed. To reason this way you need two quantities: **momentum** (how much motion there is to stop) and **impulse** (force acting through time), and the theorem that connects them.
 
 ## 1. Momentum: motion with a direction
 
@@ -72,7 +74,9 @@ $$
 \sum m\vec v_{\text{initial}} = \sum m\vec v_{\text{final}}.
 $$
 
-Isolated, colliding and exploding systems are the standard applications, because collisions are brief: during them large internal forces act, but gravity and friction — the external forces — do too little in so short a time to matter. That justification *must* be checked each time: momentum conservation is conditional, not automatic.
+Isolated, colliding and exploding systems are the standard applications, because collisions are brief: during them large internal forces act, but gravity and friction — the external forces — do too little in so short a time to matter.
+
+That justification *must* be checked each time: momentum conservation is conditional, not automatic.
 
 ### Recoil: conserving momentum from rest
 

@@ -1,6 +1,8 @@
 ## What really keeps you on the curve
 
-Take a curve too fast in a car and you slide *outward* — or so it seems. In truth nothing ever pushes you outward: the road beneath you simply cannot push hard enough *inward*, and the car continues in a straighter line than the curve demands. Uniform circular motion, met kinematically in Motion in a Plane, needs a net inward acceleration $v^2/r$; this module is about which **real** force supplies it, and how hard it can be pushed before the turn fails.
+Take a curve too fast in a car and you slide *outward* — or so it seems. In truth nothing ever pushes you outward: the road beneath you simply cannot push hard enough *inward*, and the car continues in a straighter line than the curve demands.
+
+Uniform circular motion, met kinematically in Motion in a Plane, needs a net inward acceleration $v^2/r$. This module is about which **real** force supplies it, and how hard it can be pushed before the turn fails.
 
 ## 1. Centripetal force is a role, not a force
 
@@ -78,11 +80,13 @@ $$
 v_{\max}^2 = rg\,\frac{\mu + \tan\theta}{1 - \mu \tan\theta},
 $$
 
-with $\mu$ the coefficient of static friction between tyres and road. As $\theta \to 0$ this reduces to the level-road result (§2), and it grows with both $\theta$ and $\mu$ — banking and grip stack in your favour. (For speeds below the design speed friction points *up* the bank instead, and the same algebra bounds $v_{\min}$.) The derivation is just a force balance with $N$ eliminated; the review module walks through it once.
+with $\mu$ the coefficient of static friction between tyres and road. As $\theta \to 0$ this reduces to the level-road result (§2), and it grows with both $\theta$ and $\mu$ — banking and grip stack in your favour. (For speeds below the design speed friction points *up* the bank instead, and the same algebra bounds $v_{\min}$.)
+
+The derivation is just a force balance with $N$ eliminated; the review module walks through it once.
 
 ## 4. The conical pendulum
 
-A bob swung in a horizontal circle at constant speed on a string that traces a cone: weight pulls down, tension pulls along the string at angle $\theta$ to the vertical.
+The same radial balance, applied to a string instead of a road, gives the conical pendulum. A bob swung in a horizontal circle at constant speed on a string that traces a cone: weight pulls down, tension pulls along the string at angle $\theta$ to the vertical.
 
 Vertical equilibrium and the radial equation give
 

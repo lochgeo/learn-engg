@@ -1,6 +1,8 @@
 ## The force that hides in every contact
 
-Idealised physics problems always say "frictionless". Real surfaces never are. Friction is the tangential force a surface exerts along the contact between two bodies, and it exists because no surface is truly smooth: microscopic bumps and welds interlock, and dragging one body across another means breaking and re-forming those tiny contacts continuously. Friction is why you grip, why brakes stop cars, and why ladder tops are pressed against walls even with nothing resting on them. Master its two regimes and almost every contact problem becomes routine.
+Idealised physics problems always say "frictionless". Real surfaces never are. Friction is the tangential force a surface exerts along the contact between two bodies, and it exists because no surface is truly smooth: microscopic bumps and welds interlock, and dragging one body across another means breaking and re-forming those tiny contacts continuously.
+
+Friction is why you grip, why brakes stop cars, and why ladder tops are pressed against walls even with nothing resting on them. Master its two regimes and almost every contact problem becomes routine.
 
 ## 1. Static versus kinetic friction
 
@@ -22,7 +24,9 @@ $$
 
 The inequality $\mu_k < \mu_s$ matches experience: the hardest shove is the one that just starts the slide; keeping it sliding takes less.
 
-$N$ is the normal force between the surfaces, and $\mu_s$, $\mu_k$ are dimensionless **coefficients of friction** depending on the material pair only (steel on steel, rubber on dry concrete, and so on). Typical values range from about $0.02$ (ice on ice) to above $1$ (rubber on dry road).
+$N$ is the normal force between the surfaces, and $\mu_s$, $\mu_k$ are dimensionless **coefficients of friction** depending on the material pair only (steel on steel, rubber on dry concrete, and so on).
+
+Typical values range from about $0.02$ (ice on ice) to above $1$ (rubber on dry road).
 
 <learning-block type="concept" title="What friction is not">
 
@@ -78,7 +82,7 @@ Any slope steeper than $\theta_r$ (for a dry, unaided block) makes the block sli
 
 ## 5. Friction on inclines
 
-On a slope at angle $\theta$, the weight splits as $mg\sin\theta$ down the slope and $mg\cos\theta$ pushing into it, so the available friction is governed by $N = mg\cos\theta$.
+The same balances now carry over to a slope. On a slope at angle $\theta$, the weight splits as $mg\sin\theta$ down the slope and $mg\cos\theta$ pushing into it, so the available friction is governed by $N = mg\cos\theta$.
 
 - **Block just holds on the slope:** $mg\sin\theta \le \mu_s mg\cos\theta$, i.e. $\tan\theta \le \mu_s$ — the repose condition again.
 - **Block slides down with kinetic friction:** net force along the slope is

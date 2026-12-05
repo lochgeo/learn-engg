@@ -1,6 +1,8 @@
 ## One string, many bodies
 
-A block on a table drags a hanging mass over a pulley; a lift carries a counterweight through a shaft; two crates are strapped together on a truck bed. Now the "one body" rule of the free-body diagram seems blocked — which body do you analyse? The answer is *each of them, separately*, joined by two extra pieces of machinery: **constraint relations** (what the string forces the accelerations to be) and clear bookkeeping about **internal versus external** forces. This module builds both.
+A block on a table drags a hanging mass over a pulley; a lift carries a counterweight through a shaft; two crates are strapped together on a truck bed. Now the "one body" rule of the free-body diagram seems blocked — which body do you analyse?
+
+The answer is *each of them, separately*, joined by two extra pieces of machinery: **constraint relations** (what the string forces the accelerations to be) and clear bookkeeping about **internal versus external** forces. This module builds both.
 
 ## 1. Constraint relations: what the string demands
 
@@ -47,7 +49,7 @@ $$
 
 ## 3. The Atwood machine: two hanging masses
 
-Two masses $m_1$ and $m_2 > m_1$ hang from a string over a pulley. The heavier one descends, the lighter rises, both with magnitude
+The same two-body machinery now gives the cleanest of all connected systems. Two masses $m_1$ and $m_2 > m_1$ hang from a string over a pulley. The heavier one descends, the lighter rises, both with magnitude
 
 $$
 a = \frac{m_2 - m_1}{m_2 + m_1}\, g,
@@ -73,7 +75,9 @@ $$
 F_{\text{net, system}} = m_2 g \quad\Rightarrow\quad a = \frac{m_2 g}{m_1+m_2},
 $$
 
-the same result in one line. This is the internal/external distinction in action: **a force between two parts of your chosen system is internal and never accelerates the system as a whole.** Choose the system so unknown messy internal forces vanish — but stay honest: if you later need that internal force (like $T$ here), analyse one part alone again.
+the same result in one line. This is the internal/external distinction in action: **a force between two parts of your chosen system is internal and never accelerates the system as a whole.**
+
+Choose the system so unknown messy internal forces vanish — but stay honest: if you later need that internal force (like $T$ here), analyse one part alone again.
 
 The same logic handles bodies in contact. Push two touching crates (masses $2\ \text{kg}$ and $1\ \text{kg}$) with $9\ \text{N}$ on the lighter one, on a frictionless floor: the system accelerates at $a = 9/3 = 3\ \text{m/s}^2$, and the contact force between them is *internal*; analysing the front crate alone gives it as $N = 2 \times 3 = 6\ \text{N}$.
 

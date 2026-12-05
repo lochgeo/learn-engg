@@ -1,6 +1,8 @@
 ## Why motion needs no push
 
-A rolling ball slows down; a pushed trolley stops when you let go. For two thousand years this suggested the wrong law: *motion needs a continuous force*. Newton's insight was the opposite. A body moving at constant velocity needs **no** force at all; friction and drag are what slow it, and removing them lets motion continue unchanged. A force does not maintain velocity — it **changes** velocity. Every result in this chapter grows from that single correction, so it is worth pinning down precisely.
+A rolling ball slows down; a pushed trolley stops when you let go. For two thousand years this suggested the wrong law: *motion needs a continuous force*. Newton's insight was the opposite. A body moving at constant velocity needs **no** force at all; friction and drag are what slow it, and removing them lets motion continue unchanged.
+
+A force does not maintain velocity — it **changes** velocity. Every result in this chapter grows from that single correction, so it is worth pinning down precisely.
 
 ## 1. The first law: inertia
 
@@ -15,7 +17,7 @@ Everyday experience seems to contradict the first law only because friction is n
 
 ## 2. What a force is
 
-A **force** is a push or a pull: an interaction between two bodies that can change a velocity. Three features specify one completely:
+With the first law in place, the natural next question is what a force actually is. A **force** is a push or a pull: an interaction between two bodies that can change a velocity. Three features specify one completely:
 
 | Feature | What it fixes |
 | --- | --- |

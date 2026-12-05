@@ -1,6 +1,8 @@
 ## Isolate, then account
 
-Why does a crane's cable sometimes go slack, and why does a table holding an $8\ \text{kg}$ lamp with two slanted cords care about the angle? Questions like these become trivial — or impossible — depending on how systematically you account for forces. The free-body diagram (FBD) is that system: a single chosen body, drawn alone, with every external force acting on it drawn as an arrow at its point of application. Every successful mechanics solution in this chapter starts with one.
+Why does a crane's cable sometimes go slack, and why does a table holding an $8\ \text{kg}$ lamp with two slanted cords care about the angle? Questions like these become trivial — or impossible — depending on how systematically you account for forces.
+
+The free-body diagram (FBD) is that system: a single chosen body, drawn alone, with every external force acting on it drawn as an arrow at its point of application. Every successful mechanics solution in this chapter starts with one.
 
 ## 1. The four-step recipe
 
@@ -20,7 +22,9 @@ For an object at rest or at constant velocity, the right-hand sides are zero: th
 
 ## 2. The normal force: not always $mg$
 
-A surface, pushed on, pushes back perpendicular to itself. That contact response is the **normal force** $N$ — *normal* here simply means perpendicular, from the Latin *normalis*. Writing $N = mg$ is a habit to break: $N$ adjusts itself to whatever is needed to keep the surfaces from interpenetrating, *up to the limit of breaking contact*.
+Of the forces in the recipe, two cause the most trouble, so treat them in turn. First, the normal force. A surface, pushed on, pushes back perpendicular to itself. That contact response is the **normal force** $N$ — *normal* here simply means perpendicular, from the Latin *normalis*.
+
+Writing $N = mg$ is a habit to break: $N$ adjusts itself to whatever is needed to keep the surfaces from interpenetrating, *up to the limit of breaking contact*.
 
 | Situation | Normal force on a block of mass $m$ |
 | --- | --- |
