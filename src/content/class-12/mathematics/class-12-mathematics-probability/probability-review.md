@@ -13,6 +13,8 @@ This chapter is a decision-making chapter: most mistakes come from choosing the 
 
 ## Which tool do I reach for?
 
+Read the clue in the wording first, then use this table to confirm the choice.
+
 | Clue in the question | Reach for | Watch out for |
 | --- | --- | --- |
 | "Given that...", "if it is known that..." | Conditional probability $P(A\mid B)=\frac{P(A\cap B)}{P(B)}$ | The denominator is the condition, not the whole sample space. |

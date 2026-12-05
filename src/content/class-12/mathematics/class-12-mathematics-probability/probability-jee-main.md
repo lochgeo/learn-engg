@@ -1,6 +1,6 @@
 ## JEE Main sprint: how to use this set
 
-This is a **50-minute, no-notes** practice set for after you complete the Probability chapter. Use $g=10\ \text{m/s}^2$ unless a question states otherwise. Spend roughly 15 minutes on Section A, 15 minutes on Section B, 10 minutes on Section C, and 10 minutes on Section D. If a question takes more than 90 seconds without a clear plan, mark it and move on.
+This is a **50-minute, no-notes** practice set for after you complete the Probability chapter. Spend roughly 15 minutes on Section A, 15 minutes on Section B, 10 minutes on Section C, and 10 minutes on Section D. If a question takes more than 90 seconds without a clear plan, mark it and move on.
 
 Before calculating, name the tool: conditional probability, multiplication theorem, independence test, total probability, Bayes' theorem, random-variable summary, or binomial distribution.
 
@@ -322,7 +322,7 @@ Which statements are correct?
 
 <details><summary>Answer</summary>
 
-**A.** 
+**A.**
 
 Statement 1 is true: number of heads in 4 tosses is 0 to 4.
 

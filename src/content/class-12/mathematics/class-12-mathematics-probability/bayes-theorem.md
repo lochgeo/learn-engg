@@ -66,7 +66,7 @@ Bayes' theorem does not invent information. It redistributes probability among c
 
 ## 4. Worked example: defective item from two machines
 
-A factory produces items using Machine A and Machine B. Machine A produces 60% of the items and Machine B produces 40%. Of the items produced by Machine A, 2% are defective; of those produced by Machine B, 5% are defective. One item is chosen at random and found to be defective. What is the probability that it was produced by Machine A?
+Let us now work through the question from the opening in full. A factory produces items using Machine A and Machine B. Machine A produces 60% of the items and Machine B produces 40%. Of the items produced by Machine A, 2% are defective; of those produced by Machine B, 5% are defective. One item is chosen at random and found to be defective. What is the probability that it was produced by Machine A?
 
 Let $E_A$ be "item from Machine A", $E_B$ be "item from Machine B", and $D$ be "item is defective". The events $E_A,E_B$ form a partition.
 

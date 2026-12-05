@@ -23,7 +23,7 @@ If any of these conditions fails, the binomial formula may not apply. For exampl
 
 ## 2. The binomial distribution
 
-Let $X$ be the number of successes in $n$ Bernoulli trials, each with success probability $p$. Then $X$ can take values $0,1,2,\ldots,n$. The probability that exactly $r$ successes occur is
+With the conditions in place, we can write down the probability of any success count. Let $X$ be the number of successes in $n$ Bernoulli trials, each with success probability $p$. Then $X$ can take values $0,1,2,\ldots,n$. The probability that exactly $r$ successes occur is
 
 $$
 P(X=r)=\binom{n}{r}p^r q^{n-r}, \qquad r=0,1,\ldots,n,

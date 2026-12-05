@@ -78,7 +78,7 @@ Deviations $x_i-\mu$ can be positive or negative, and their weighted sum is zero
 
 ## 4. Worked example: a full distribution
 
-A fair coin is tossed three times. Let $X$ be the number of heads. Find the probability distribution of $X$, then compute $E(X)$ and $\operatorname{Var}(X)$.
+We can now put the definitions together on one complete distribution. A fair coin is tossed three times. Let $X$ be the number of heads. Find the probability distribution of $X$, then compute $E(X)$ and $\operatorname{Var}(X)$.
 
 There are $8$ equally likely outcomes. The number of outcomes giving $k$ heads is $\binom{3}{k}$:
 

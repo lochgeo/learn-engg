@@ -46,7 +46,7 @@ The numerator keeps only outcomes compatible with both the event and the conditi
 
 ## 3. A worked numerical example
 
-A fair die is rolled once. Let $A$ be the event "the number is even" and $B$ be the event "the number is greater than 2". Find $P(A\mid B)$ and $P(B\mid A)$.
+Let us test both conditional probabilities on a simple example. A fair die is rolled once. Let $A$ be the event "the number is even" and $B$ be the event "the number is greater than 2". Find $P(A\mid B)$ and $P(B\mid A)$.
 
 The sample space is $S=\{1,2,3,4,5,6\}$, with each outcome having probability $1/6$.
 

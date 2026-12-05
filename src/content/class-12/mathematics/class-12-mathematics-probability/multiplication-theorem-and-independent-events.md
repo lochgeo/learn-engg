@@ -100,7 +100,7 @@ $$
 
 The last condition is the one students often forget. At JEE Main and board level, unless stated otherwise, repeated trials such as coin tosses or die rolls are usually taken as independent.
 
-## 5. Worked example: with replacement
+## 5. Worked example: independent trials
 
 A fair coin is tossed and a fair die is rolled. Find the probability of getting a head and a number greater than 4.
 
