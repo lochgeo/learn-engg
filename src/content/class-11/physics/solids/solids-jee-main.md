@@ -166,6 +166,8 @@ In SI units, the elastic energy density of a strained material has the same unit
 
 ## Section B — 5 numerical-value questions
 
+There are no options to eliminate here, so write the working cleanly and carry the units through every step.
+
 ### 11. Extension of a steel wire
 
 A steel wire of length $1.5\ \text{m}$ and cross-sectional area $1.0\times10^{-6}\ \text{m}^2$ carries a tension of $100\ \text{N}$. With $Y=2.0\times10^{11}\ \text{Pa}$, find the extension in mm.

@@ -4,7 +4,7 @@ Pulling a wire longer, squeezing a block smaller and sliding the top face of a b
 
 ## 1. Young's modulus: resistance to stretching
 
-For a body under tensile or compressive stress, Young's modulus is the ratio of normal stress to longitudinal strain:
+The previous module treated $Y$ as a given constant; here we define it properly. For a body under tensile or compressive stress, Young's modulus is the ratio of normal stress to longitudinal strain:
 
 $$
 Y=\frac{\sigma}{\varepsilon}=\frac{F/A}{\Delta L/L}
@@ -54,7 +54,9 @@ $$
 
 where $h$ is the height over which the slide occurs and $\gamma$ is in radians. Shear strain is an angle, hence dimensionless. Note what happens geometrically: layers **slide** over one another while the volume stays constant — shear changes shape, not size.
 
-Shear moduli are smaller than Young's moduli (for steel, $G\approx7.7\times10^{10}\ \text{Pa}$), so solids deform in shape more easily than in length. A quick worked check: a shear stress of $7.7\times10^6\ \text{Pa}$ on a steel block with $G=7.7\times10^{10}\ \text{Pa}$ gives $\gamma=10^{-4}\ \text{rad}$; with $h=10\ \text{cm}$ the top face slides only $\Delta x=h\gamma=10\ \mu\text{m}$. Tiny — yet that is what a shaft under torsion exploits: every transmitted torque rides on these small shears.
+Shear moduli are smaller than Young's moduli (for steel, $G\approx7.7\times10^{10}\ \text{Pa}$), so solids deform in shape more easily than in length.
+
+A quick worked check: a shear stress of $7.7\times10^6\ \text{Pa}$ on a steel block with $G=7.7\times10^{10}\ \text{Pa}$ gives $\gamma=10^{-4}\ \text{rad}$; with $h=10\ \text{cm}$ the top face slides only $\Delta x=h\gamma=10\ \mu\text{m}$. Tiny — yet that is what a shaft under torsion exploits: every transmitted torque rides on these small shears.
 
 ## 4. Poisson's ratio: the sideways consequence
 
@@ -73,7 +75,9 @@ $$
 \frac{\Delta V}{V}=(1-2\nu)\,\varepsilon.
 $$
 
-Check the limit $\nu=0.5$: the volume change is zero — the material stretches by thinning, without growing. That is what "rubber is nearly incompressible" means quantitatively. A computed example: a steel wire stretched $0.6\%$ with $\nu=0.3$ has lateral strain $-0.18\%$; a $2.0\ \text{mm}$ diameter wire thins by $\Delta d=(1.8\times10^{-3})(2.0\ \text{mm})=3.6\ \mu\text{m}$.
+Check the limit $\nu=0.5$: the volume change is zero — the material stretches by thinning, without growing. That is what "rubber is nearly incompressible" means quantitatively.
+
+A computed example: a steel wire stretched $0.6\%$ with $\nu=0.3$ has lateral strain $-0.18\%$; a $2.0\ \text{mm}$ diameter wire thins by $\Delta d=(1.8\times10^{-3})(2.0\ \text{mm})=3.6\ \mu\text{m}$.
 
 ## 5. The moduli are connected
 

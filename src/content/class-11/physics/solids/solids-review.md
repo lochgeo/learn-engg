@@ -16,6 +16,8 @@ Once you can solve each lesson's tools one at a time, run the final **JEE Main t
 
 ## First choose the tool
 
+Most errors in this chapter come from reaching for the wrong formula. Use this table to pick the tool before you calculate.
+
 | Clue in the question | Start with |
 | --- | --- |
 | A force on a known area, or a load to rate | Stress: $\sigma=F/A$ |

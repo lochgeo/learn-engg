@@ -22,7 +22,7 @@ Two consequences follow immediately. The stress grows linearly from zero at the 
 
 ## 2. Why the I-beam has its shape
 
-For a section made of two flanges of area $A_f$ each, with their centres separated by depth $d$, the second moment of area is approximately
+The answer is a piece of geometry. For a section made of two flanges of area $A_f$ each, with their centres separated by depth $d$, the second moment of area is approximately
 
 $$
 I\approx2\,A_f\!\left(\frac{d}{2}\right)^{\!2}

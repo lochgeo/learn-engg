@@ -1,6 +1,8 @@
 ## Why a solid behaves like a bundle of springs
 
-Every solid holds its shape because neighbouring atoms sit at fixed separations, held by electromagnetic bonds that behave like tiny springs. Pull slightly on a solid and those bonds stretch by a minute amount, producing restoring forces large enough to balance everyday loads. That is why a table top under a heavy book sags by far less than a micrometre, yet still pushes back hard enough to support it. Elasticity is the study of this microscopic springiness, written in quantities you can measure on a real specimen: stress, strain and their ratio.
+Every solid holds its shape because neighbouring atoms sit at fixed separations, held by electromagnetic bonds that behave like tiny springs. Pull slightly on a solid and those bonds stretch by a minute amount, producing restoring forces large enough to balance everyday loads. That is why a table top under a heavy book sags by far less than a micrometre, yet still pushes back hard enough to support it.
+
+Elasticity is the study of this microscopic springiness, written in quantities you can measure on a real specimen: stress, strain and their ratio.
 
 ## 1. Stress: force per unit area
 
@@ -30,6 +32,8 @@ $$
 Concrete typically survives $20$–$40\ \text{MPa}$ in compression, so this pier works at only a few per cent of its limit — a sensible margin for a structure.
 
 ## 2. Longitudinal strain: fractional change of length
+
+Stress tells us how hard the material is being pushed; **strain** tells us how much it actually gives in response.
 
 A tensile load stretches a wire from $L$ to $L+\Delta L$. The **longitudinal strain** is the fractional extension
 

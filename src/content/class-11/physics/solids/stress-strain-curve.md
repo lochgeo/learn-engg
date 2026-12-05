@@ -37,7 +37,9 @@ A subtle point worth knowing: plastic stretching *strengthens* the material that
 
 ## 3. Elastomers: elastic, but not Hookean
 
-Rubber and similar polymers sit far outside the ordinary rules. They stretch by hundreds of per cent and return fully, withstand no linear proportionality at all anywhere, and have a very small effective modulus. Their behaviour changes strongly with temperature and with how fast they are stretched. The microscopic reason is that rubber chains are long, coiled molecules that uncurl when pulled and re-coil when released — a different elastic mechanism from the slight stretching of atomic bonds in a metal. You cannot compute a meaningful Young's modulus from a single point on a rubber stress–strain curve unless you also state the strain where you measured the slope.
+Rubber and similar polymers sit far outside the ordinary rules. They stretch by hundreds of per cent and return fully, withstand no linear proportionality at all anywhere, and have a very small effective modulus. Their behaviour changes strongly with temperature and with how fast they are stretched.
+
+The microscopic reason is that rubber chains are long, coiled molecules that uncurl when pulled and re-coil when released — a different elastic mechanism from the slight stretching of atomic bonds in a metal. You cannot compute a meaningful Young's modulus from a single point on a rubber stress–strain curve unless you also state the strain where you measured the slope.
 
 ## 4. Elastic hysteresis: the loop that costs you energy
 

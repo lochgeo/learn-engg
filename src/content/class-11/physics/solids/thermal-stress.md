@@ -1,6 +1,8 @@
 ## Expansion that cannot happen must become force
 
-Heat a steel rail on a summer afternoon and physics demands that the rail lengthen: $\Delta L=L\alpha\Delta T$. If the rail is one of these continuously welded rails whose ends are clamped to its neighbours and anchored to the ground, the expansion *cannot* happen. What happens instead is quietly dramatic — a large compressive stress appears inside the rail, put there by nothing you can see pushing on it. Thermal stress is the physics of forces born from blocked thermal deformation.
+Heat a steel rail on a summer afternoon and physics demands that the rail lengthen: $\Delta L=L\alpha\Delta T$. If the rail is one of these continuously welded rails whose ends are clamped to its neighbours and anchored to the ground, the expansion *cannot* happen.
+
+What happens instead is quietly dramatic — a large compressive stress appears inside the rail, put there by nothing you can see pushing on it. Thermal stress is the physics of forces born from blocked thermal deformation.
 
 ## 1. Thermal strain: what heating wants to do
 

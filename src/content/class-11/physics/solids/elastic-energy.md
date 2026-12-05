@@ -38,7 +38,9 @@ k=\frac{YA}{L},
 U=\frac12\,k\,(\Delta L)^2.
 $$
 
-The formula carries real intuition: thick, short, stiff-material objects are stiff springs; thin, long, soft wires are compliant ones. Cut a wire into two equal halves and each half has $k'=2k$ and stores half the energy of the original under the same total load. This is also why real machinery does not try to store elastic energy in straight bars: a helical coil multiplies the extension a given piece of metal can experience, capturing far more energy per kilogram than a straight wire ever could.
+The formula carries real intuition: thick, short, stiff-material objects are stiff springs; thin, long, soft wires are compliant ones. Cut a wire into two equal halves and each half has $k'=2k$ and stores half the energy of the original under the same total load.
+
+This is also why real machinery does not try to store elastic energy in straight bars: a helical coil multiplies the extension a given piece of metal can experience, capturing far more energy per kilogram than a straight wire ever could.
 
 ### What a change of length does to stiffness and energy
 
@@ -84,7 +86,9 @@ $$
 \text{dissipated per cycle}=(\text{loop area})\times(\text{volume}).
 $$
 
-That energy is gone from the mechanical account; it has become thermal energy inside the material. A practical estimate makes the idea concrete. A $50\ \text{g}$ rubber ball dropped from $1.0\ \text{m}$ rebounds to $0.6\ \text{m}$: the mechanical energy lost per bounce is $mg\,\Delta h$, about $(0.05)(10)(0.40)=0.20\ \text{J}$. With a ball volume of $5\times10^{-5}\ \text{m}^3$, the loop area contributes roughly $0.20/5\times10^{-5}=4\times10^3\ \text{J/m}^3$ of energy per cycle per unit volume — small numbers per bounce, large numbers across thousands of bounces, and tyres, dampers and mounts warm up accordingly.
+That energy is gone from the mechanical account; it has become thermal energy inside the material. A practical estimate makes the idea concrete. A $50\ \text{g}$ rubber ball dropped from $1.0\ \text{m}$ rebounds to $0.6\ \text{m}$: the mechanical energy lost per bounce is $mg\,\Delta h$, about $(0.05)(10)(0.40)=0.20\ \text{J}$.
+
+With a ball volume of $5\times10^{-5}\ \text{m}^3$, the loop area contributes roughly $0.20/5\times10^{-5}=4\times10^3\ \text{J/m}^3$ of energy per cycle per unit volume — small numbers per bounce, large numbers across thousands of bounces, and tyres, dampers and mounts warm up accordingly.
 
 So the design question is always which role the material plays. Spring steel is chosen where the loop must be thin (clock springs, machine suspensions); rubber compounds are chosen where the loop must be thick (vibration isolation, shoe soles, tyre tread rubber for grip).
 
