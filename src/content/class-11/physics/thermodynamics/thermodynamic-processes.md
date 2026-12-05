@@ -76,7 +76,9 @@ The internal energy change is $\Delta U=nC_V\,\Delta T=1\times12.465\times900=11
 
 ## 5. Comparing the curves
 
-With all four processes priced, the useful skill is telling their curves apart at a glance. On a $P$–$V$ diagram, both isothermal and adiabatic paths fall from upper left to lower right, but not at the same rate. Slopes at a shared point: isothermal $dP/dV=-P/V$ (from $PV=\text{constant}$), adiabatic $dP/dV=-\gamma P/V$ (from $PV^\gamma=\text{constant}$). Since $\gamma>1$, **the adiabatic curve is steeper through any shared state**. Physically: an expanding adiabatic gas loses pressure for two reasons at once — more volume, and a falling temperature — while an expanding isothermal gas keeps its temperature and loses pressure for one reason only.
+With all four processes priced, the useful skill is telling their curves apart at a glance. On a $P$–$V$ diagram, both isothermal and adiabatic paths fall from upper left to lower right, but not at the same rate. Slopes at a shared point: isothermal $dP/dV=-P/V$ (from $PV=\text{constant}$), adiabatic $dP/dV=-\gamma P/V$ (from $PV^\gamma=\text{constant}$). Since $\gamma>1$, **the adiabatic curve is steeper through any shared state**.
+
+Physically: an expanding adiabatic gas loses pressure for two reasons at once — more volume, and a falling temperature — while an expanding isothermal gas keeps its temperature and loses pressure for one reason only.
 
 | Process | Holds fixed | Work by gas | Heat | $\Delta U$ |
 | --- | --- | --- | --- | --- |

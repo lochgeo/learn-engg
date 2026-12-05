@@ -47,7 +47,9 @@ $$
 \boxed{\eta_{Carnot}=1-\frac{T_c}{T_h}}
 $$
 
-— kelvin throughout, working substance irrelevant. Reaching $\eta=1$ would require $T_c=0$, an absolute zero no finite engine can access; reaching it with $T_h\to\infty$ is equally barred in practice. Note the *ratio*, not the difference, controls the ceiling: a modest hot reservoir at a low absolute temperature beats a blazing furnace sitting over a near-boiling sink.
+— kelvin throughout, working substance irrelevant. Reaching $\eta=1$ would require $T_c=0$, an absolute zero no finite engine can access; reaching it with $T_h\to\infty$ is equally barred in practice.
+
+Note the *ratio*, not the difference, controls the ceiling: a modest hot reservoir at a low absolute temperature beats a blazing furnace sitting over a near-boiling sink.
 
 ## 3. The ceiling claim: why no engine beats Carnot
 

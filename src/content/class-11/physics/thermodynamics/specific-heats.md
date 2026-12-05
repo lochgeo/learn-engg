@@ -1,6 +1,8 @@
 ## Why a gas needs two heat capacities
 
-Pour energy into a solid or a liquid and a single specific heat predicts the temperature rise well. A gas is awkward: heat it while it is free to push a piston outward and part of every joule escapes as work before it can warm anything; clamp it in a welded rigid box and every joule stays put. Identical temperature rise, very different heat bills. Gases therefore carry **two** molar heat capacities — $C_V$ at constant volume and $C_P$ at constant pressure — linked by one clean relation.
+Pour energy into a solid or a liquid and a single specific heat predicts the temperature rise well. A gas is awkward: heat it while it is free to push a piston outward and part of every joule escapes as work before it can warm anything; clamp it in a welded rigid box and every joule stays put. Identical temperature rise, very different heat bills.
+
+Gases therefore carry **two** molar heat capacities — $C_V$ at constant volume and $C_P$ at constant pressure — linked by one clean relation.
 
 ## 1. Heat capacity on a molar basis
 

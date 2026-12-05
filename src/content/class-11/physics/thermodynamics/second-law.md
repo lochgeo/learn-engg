@@ -12,7 +12,9 @@ Note the word **cyclic**. A non-cyclic change can turn heat wholly into work: an
 
 *No process is possible whose sole result is heat flowing from a colder body to a hotter one.* Left alone, heat runs downhill — temperature difference acts like voltage, and heat flows from hot to cold. Pumping heat back uphill is possible (your refrigerator does it nightly) but only at the price of work input, so the total result includes that price and the statement holds.
 
-The two statements are logically **equivalent**: violate one and you can build a device that violates the other. Spoof a perfect engine and drive a refrigerator with its output — heat flows cold-to-hot with no net work, flouting Clausius. Spoof a perfect refrigerator and couple it to an ordinary engine — the pair converts reservoir heat to work wholly, flouting Kelvin–Planck. One law, two doors.
+The two statements are logically **equivalent**: violate one and you can build a device that violates the other.
+
+Spoof a perfect engine and drive a refrigerator with its output — heat flows cold-to-hot with no net work, flouting Clausius. Spoof a perfect refrigerator and couple it to an ordinary engine — the pair converts reservoir heat to work wholly, flouting Kelvin–Planck. One law, two doors.
 
 ## 3. Heat engines and efficiency
 

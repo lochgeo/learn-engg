@@ -6,7 +6,7 @@ Two laws carry the chapter. The first law is energy conservation written for a s
 
 ## 1. System, surroundings and boundary
 
-Thermodynamics always studies a chosen portion of matter. Everything else is the **surroundings**, and the real or imaginary surface separating the two is the **boundary**.
+Thermodynamics always studies a chosen portion of matter — call it the **system**. Everything else is the **surroundings**, and the real or imaginary surface separating the two is the **boundary**.
 
 | Kind of system | Exchanges with surroundings | Example |
 | --- | --- | --- |

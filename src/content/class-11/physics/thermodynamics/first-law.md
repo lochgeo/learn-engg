@@ -50,7 +50,9 @@ $$
 
 Heating at fixed $V=6.0\ \text{L}$ back to state B does no work either. So $W_2=400\ \text{J}$ and $Q_2=\Delta U+W_2=450+400=850\ \text{J}$.
 
-**Comparison and checks.** The same endpoints, but $W_1=800\ \text{J}$ against $W_2=400\ \text{J}$, and $Q_1=1250\ \text{J}$ against $Q_2=850\ \text{J}$: both are path quantities. The internal energy change is $450\ \text{J}$ either way: a state quantity. The intermediate state of route 2 (half the pressure at six litres) sits at about half the absolute temperature of state B — an ordinary intermediate temperature, so nothing unphysical is assumed.
+**Comparison and checks.** The same endpoints, but $W_1=800\ \text{J}$ against $W_2=400\ \text{J}$, and $Q_1=1250\ \text{J}$ against $Q_2=850\ \text{J}$: both are path quantities. The internal energy change is $450\ \text{J}$ either way: a state quantity.
+
+The intermediate state of route 2 (half the pressure at six litres) sits at about half the absolute temperature of state B — an ordinary intermediate temperature, so nothing unphysical is assumed.
 
 ## 4. The law at a glance for the standard processes
 
