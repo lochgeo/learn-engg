@@ -73,6 +73,8 @@ The three laws are not rivals; each answers a different question, and together t
 
 ## 5. When each law applies
 
+Use this table when a problem describes a situation but does not name the law:
+
 | Situation | Law to reach for |
 | --- | --- |
 | Absolute power, or net loss to cooler surroundings | Stefan–Boltzmann, $e\sigma A(T^4 - T_0^4)$ |

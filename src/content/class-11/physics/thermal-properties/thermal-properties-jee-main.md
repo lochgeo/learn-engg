@@ -4,6 +4,8 @@ A **50-minute, no-notes** paper in the chapter's style. Budget roughly $20$ min 
 
 ## Conditions sheet
 
+Keep this as a lookup while you practise; in the exam you should recall it without the table.
+
 | Situation | Law to start with | Check before trusting it |
 | --- | --- | --- |
 | Size change with temperature | $\Delta L = \alpha L\Delta T$; $\Delta A = 2\alpha A\Delta T$; $\Delta V = 3\alpha V\Delta T$ | Small $\Delta T$; isotropic solid; holes expand like the material |

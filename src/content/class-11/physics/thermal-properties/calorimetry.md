@@ -48,7 +48,7 @@ A $100\ \text{g}$ copper cup ($c = 385$) then behaves like $(0.100\times385)/418
 
 ## 5. Worked example: identifying a metal from its specific heat
 
-A $0.10\ \text{kg}$ block of an unknown metal, heated to $100^\circ\text{C}$, is dropped into a calorimeter holding $0.200\ \text{kg}$ of water at $20.0^\circ\text{C}$; the calorimeter's water equivalent is $0.010\ \text{kg}$. Equilibrium settles at $27.4^\circ\text{C}$. Find the specific heat.
+The same balance, run in reverse, can expose an unknown material. A $0.10\ \text{kg}$ block of an unknown metal, heated to $100^\circ\text{C}$, is dropped into a calorimeter holding $0.200\ \text{kg}$ of water at $20.0^\circ\text{C}$; the calorimeter's water equivalent is $0.010\ \text{kg}$. Equilibrium settles at $27.4^\circ\text{C}$. Find the specific heat.
 
 Heat absorbed by water plus cup:
 

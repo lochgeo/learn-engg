@@ -55,7 +55,7 @@ Sanity checks: fourth powers make $600\ \text{K}$/$300\ \text{K}$ ratio into a f
 
 ## 4. Kirchhoff's law: good absorbers are good emitters
 
-At any given temperature and wavelength, thermal equilibrium forces a single statement on every body: the ratio (emissive power)/(absorptive power) is the **same constant for every body**, that constant being the emissive power of a perfect blackbody at that temperature. In symbols for a body $i$:
+At any given temperature and wavelength, thermal equilibrium forces a single statement on every body. The ratio (emissive power)/(absorptive power) is the **same constant for every body**, and that constant is the emissive power of a perfect blackbody at that temperature. In symbols for a body $i$:
 
 $$\frac{E_i}{a_i} = E_{blackbody}.$$
 

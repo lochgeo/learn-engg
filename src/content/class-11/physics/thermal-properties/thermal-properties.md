@@ -6,6 +6,8 @@ Heat, by contrast, is energy **in transit**, flowing because of a temperature di
 
 ## 1. Three scales, one quantity
 
+Every temperature scale picks the same two landmarks — freezing and boiling water — and then divides the gap in its own way:
+
 | Scale | Freezing point of water | Boiling point of water | Divisions between them |
 | --- | --- | --- | --- |
 | Celsius (°C) | $0$ | $100$ | $100$ |
@@ -58,7 +60,7 @@ A longer period means the clock runs **slow** on a hot day. This fractional rule
 
 ## 4. Area expansion — and the hole that grew
 
-For a flat sheet of length $L$ and width $W$, both dimensions expand:
+Area expansion is the same growth story in two dimensions. For a flat sheet of length $L$ and width $W$, both dimensions expand:
 
 $$A' = L(1+\alpha\Delta T)\times W(1+\alpha\Delta T) \approx A(1 + 2\alpha\Delta T),$$
 

@@ -16,6 +16,8 @@ Work without notes between questions; a method you cannot name is a question you
 
 ## First choose the tool
 
+Before any algebra, match the wording of the question to the tool it demands:
+
 | Clue in the question | Reach for |
 | --- | --- |
 | "New length/area/volume at a new temperature" | $\Delta L = \alpha L\Delta T$; $\Delta A = 2\alpha A\Delta T$; $\Delta V = 3\alpha V\Delta T$ |

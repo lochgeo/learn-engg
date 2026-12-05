@@ -4,7 +4,9 @@ Stir a hot pan with a wooden spoon and the handle stays comfortable forever; swi
 
 ## 1. What conduction is
 
-In a solid (or a still fluid), heat moves by microscopic hand-off: faster molecules and lattice vibrations jostle their slower neighbours, passing energy down the temperature gradient without any bulk movement of matter. Metals play with a stacked deck — a sea of free electrons drifts freely and ferries kinetic energy alongside the lattice, which is why the best thermal conductors (copper, silver, aluminium) are the best electrical conductors, and why the same electron-poor insulators (glass, wood, plastics) block both. Stagnant air is an excellent barrier, which is the entire principle behind wool sweaters, fur, fibreglass batts and double glazing: insulation as *trapped air*, not as "warm material".
+In a solid (or a still fluid), heat moves by microscopic hand-off: faster molecules and lattice vibrations jostle their slower neighbours, passing energy down the temperature gradient without any bulk movement of matter. Metals play with a stacked deck — a sea of free electrons drifts freely and ferries kinetic energy alongside the lattice, which is why the best thermal conductors (copper, silver, aluminium) are the best electrical conductors, and why the same electron-poor insulators (glass, wood, plastics) block both.
+
+Stagnant air is an excellent barrier, which is the entire principle behind wool sweaters, fur, fibreglass batts and double glazing: insulation as *trapped air*, not as "warm material".
 
 ## 2. Fourier's law: rate, not amount
 

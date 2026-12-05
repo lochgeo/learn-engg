@@ -20,6 +20,8 @@ For the same substance $L_s = L_f + L_v$: the two-step energy bill is identical 
 
 ## 2. Water's latent heats — and why vaporisation dwarfs fusion
 
+Two numbers for water carry most of this chapter's exam weight:
+
 | Transition | $L$ (per kg) | Old calorimetry units |
 | --- | --- | --- |
 | ice $\to$ water at $0^\circ\text{C}$ | $3.34\times10^{5}\ \text{J/kg}$ | $80\ \text{cal/g}$ |
