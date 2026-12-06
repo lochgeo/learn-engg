@@ -42,11 +42,11 @@ $$
 \boxed{pV=\tfrac13Nm\,v_{rms}^2=\tfrac13 m_{\text{tot}}v_{rms}^2}
 $$
 
-where $m_{\text{tot}}=Nm$ is the total mass of gas on the volume. Every term carries its meaning: $Nm$ counts how much momentum-carrying gas there is, $v_{rms}^2$ measures the typical squared momentum per unit mass, and the $\frac13$ is purely geometric — one of three directions is aimed at each wall.
+where $m_{\text{tot}}=Nm$ is the total mass of gas in the volume. Every term carries its meaning: $Nm$ counts how much momentum-carrying gas there is, $v_{rms}^2$ measures the typical squared momentum per unit mass, and the $\frac13$ is purely geometric — one of three directions is aimed at each wall.
 
 ### The numbers behind the drumming
 
-The result is worth pinning to the hook. A nitrogen molecule has mass $m=0.028/(6.02\times10^{23})=4.65\times10^{-26}\ \text{kg}$; at room temperature $v_{rms}\approx517\ \text{m/s}$, so the typical wall-facing component is $v_x\approx v_{rms}/\sqrt3\approx300\ \text{m/s}$ and each bounce hands over $2mv_x\approx2.8\times10^{-23}\ \text{N}\cdot\text{s}$. To add up to a full atmosphere ($1.0\times10^{5}\ \text{N}$ on one square metre), the wall therefore receives
+The result is worth pinning down with numbers. A nitrogen molecule has mass $m=0.028/(6.02\times10^{23})=4.65\times10^{-26}\ \text{kg}$; at room temperature $v_{rms}\approx517\ \text{m/s}$, so the typical wall-facing component is $v_x\approx v_{rms}/\sqrt3\approx300\ \text{m/s}$ and each bounce hands over $2mv_x\approx2.8\times10^{-23}\ \text{N}\cdot\text{s}$. To add up to a full atmosphere ($1.0\times10^{5}\ \text{N}$ on one square metre), the wall therefore receives
 
 $$
 \frac{1.0\times10^{5}}{2.8\times10^{-23}}\approx4\times10^{27}\ \text{collisions per square metre per second}.
@@ -80,7 +80,7 @@ $$
 p=\tfrac13\frac{N}{V}\left(3k_BT\right)=\frac{Nk_BT}{V}.
 $$
 
-Rig the picture: heavy molecules hit harder (each kick is bigger) but slower (arrivals are fewer). At the same temperature the two effects **exactly cancel**. That is why a flask of hydrogen and a flask of oxygen at the same pressure, volume and temperature hold the same number of molecules per unit volume, not the same mass — Avogadro's law has left the land of assumption and become kinematics.
+Read the picture: heavy molecules hit harder (each kick is bigger) but slower (arrivals are fewer). At the same temperature the two effects **exactly cancel**. That is why a flask of hydrogen and a flask of oxygen at the same pressure, volume and temperature hold the same number of molecules per unit volume, not the same mass — Avogadro's law has left the land of assumption and become kinematics.
 
 ### Worked example: pressure of a helium cylinder
 
@@ -130,7 +130,7 @@ i.e. about $1700\ \text{km/h}$ — molecular motion is fast, which is how the sa
 
 ## Remember
 
-- Pressure is **momentum per unit time per unit area**, summed over a very many brief events.
+- Pressure is **momentum per unit time per unit area**, summed over a very large number of brief events.
 - Follow one molecule's repeated round trips to a wall, add over all molecules, and randomness does the rest: $pV=\frac13Nm v_{rms}^2=\frac13m_{\text{tot}}v_{rms}^2$.
 - Dividing by density gives the speed directly: $v_{rms}=\sqrt{3p/\rho}$.
 - Pressure always involves $v^2$; never average speeds without squaring.

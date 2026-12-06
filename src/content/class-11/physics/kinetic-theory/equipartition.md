@@ -28,7 +28,9 @@ $$
 U=\frac{f}{2}RT.
 $$
 
-For a monatomic gas this recovers the temperature lesson's result, $U=\frac32RT$ per mole — there, only translation existed. For a diatomic gas at ordinary temperatures, $U=\frac52RT$, of which $\frac32RT$ is translation and $RT$ is rotation. Temperature measures the **total** random molecular energy now, not just the straight-line motion; the extra storage slots fill in proportion.
+For a monatomic gas this recovers the temperature lesson's result, $U=\frac32RT$ per mole — there, only translation existed. For a diatomic gas at ordinary temperatures, $U=\frac52RT$, of which $\frac32RT$ is translation and $RT$ is rotation.
+
+Temperature measures the **total** random molecular energy now, not just the straight-line motion; the extra storage slots fill in proportion.
 
 ## 3. Specific heats and the ratio γ
 
@@ -42,7 +44,7 @@ C_p=C_V+R=\frac{f+2}{2}R,
 \gamma=\frac{C_p}{C_V}=1+\frac{2}{f}.
 $$
 
-$C_p$ exceeds $C_V$ by exactly $R$ because heating a gas at constant pressure does double duty: it raises the internal energy **and** pays for the expansion work $p\,\Delta V=(nR)\Delta T$. The table assembles gas by gas:
+$C_p$ exceeds $C_V$ by exactly $R$ because heating a gas at constant pressure does double duty: it raises the internal energy **and** pays for the expansion work $p\,\Delta V=(nR)\Delta T$. The table works it out gas by gas:
 
 | Gas | $f$ | $C_V$ | $C_p$ | $\gamma$ |
 | --- | --- | --- | --- | --- |

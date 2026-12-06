@@ -14,7 +14,7 @@ The **ideal-gas model** describes a gas as a huge number of identical molecules 
 - There are no forces between molecules except during the instant of collision. Gravity acting on molecules is ignored.
 - Newtonian mechanics applies to every collision.
 
-Each assumption can fail. Section 4 says where, and later lessons in this chapter quantify the failures. Kept inside its limits, the model is astonishingly accurate, and every later formula — pressure, speeds, specific heats, mean free path — is a consequence of this list.
+Each assumption can fail. Section 4 says where the model breaks, and the later lessons quantify the failures. Kept inside its limits, the model is astonishingly accurate, and every later formula — pressure, speeds, specific heats, mean free path — is a consequence of this list.
 
 ## 2. The equation of state
 

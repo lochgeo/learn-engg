@@ -15,7 +15,9 @@ For an ideal gas $Z=1$ identically, whatever the conditions; $Z$ is the measured
 - $Z<1$: the gas occupies **less** volume (or pushes **less** pressure) than ideal — intermolecular attractions are pulling the molecules together. Long-range attraction is dominant.
 - $Z>1$: the gas is **harder to compress** than ideal — at very high densities the molecules' own volume and the short-range repulsion dominate.
 
-Plot $Z$ against pressure for a real gas at a modest temperature and the curve dips below $1$, passes through a minimum, then climbs above $1$ at high pressure. Cool the gas further and the dip deepens until it hits the condensation region. Warm it and the dip shallows, vanishing altogether at the **Boyle temperature**, where attractions and repulsions cancel over a pressure range and the gas obeys $pV=nRT$ almost exactly.
+Plot $Z$ against pressure for a real gas at a modest temperature and the curve dips below $1$, passes through a minimum, then climbs above $1$ at high pressure.
+
+Cool the gas further and the dip deepens until it hits the condensation region. Warm it and the dip shallows, vanishing altogether at the **Boyle temperature**, where attractions and repulsions cancel over a pressure range and the gas obeys $pV=nRT$ almost exactly.
 
 ### Worked example: extracting Z from measurements
 
@@ -119,7 +121,7 @@ Two corrections vanish at low pressure: the pair-attraction term $an^2/V^2$ shri
 
 - The compressibility factor $Z=pV/nRT$ measures the deviation: $Z=1$ ideal, below $1$ attractions rule, above $1$ molecular size and repulsion rule.
 - Van der Waals repairs the two broken assumptions: attractions give $(p+an^2/V^2)$, finite size gives $(V-nb)$.
-- Both corrections die out in dilute gases — hence "ideal gas" again describing dilute, warm gases, as the earlier modules of this chapter did.
+- Both corrections fade in dilute gases, so the ideal-gas description returns for dilute, warm gases, as in the earlier lessons of this chapter.
 - Above the critical temperature $T_c=8a/27Rb$, pressure alone can never liquefy the gas; below it, condensation is possible.
 - The Boyle temperature $T_{\text{B}}=a/Rb$ is where the gas behaves most nearly ideal.
 - Next module gathers the whole chapter for a mixed practice session.

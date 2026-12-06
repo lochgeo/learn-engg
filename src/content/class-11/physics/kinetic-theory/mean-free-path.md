@@ -13,7 +13,7 @@ Define the **mean free path** $\lambda$ as the average distance a molecule trave
 Two corrections complete the count:
 
 - The molecule moves among $n$ molecules per unit volume (number density), so a cylinder of length $\ell$ sweeps $\pi d^2\ell\,n$ potential partners.
-- Partners also move. Averaging the **relative** speeds of two randomly moving molecules replaces the molecule's own speed by $\sqrt2$ times it without changing the geometry, because the relative encounter rate rises by $\sqrt2$.
+- Partners also move. Averaging over the **relative** speeds of two randomly moving molecules raises the encounter rate by $\sqrt2$ while leaving the geometry unchanged.
 
 Hence
 

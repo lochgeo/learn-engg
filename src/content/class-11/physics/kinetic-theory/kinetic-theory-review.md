@@ -20,7 +20,7 @@ Afterwards, the **JEE Main timed practice** module gives a 50-minute, no-notes m
 | --- | --- |
 | A gas's state changes; two of $p,V,T,n$ held or asked | $pV=nRT$ in kelvin, applied to two states |
 | Pressure or density with speeds mentioned | Kinetic formula: $p=\frac13\rho v_{rms}^2$, hence $v_{rms}=\sqrt{3p/\rho}$ |
-| "Average kinetic energy per molecule" or temperature meaning | $\langle K\rangle=\tfrac32k_BT=\tfrac32RT$ per mole |
+| "Average kinetic energy per molecule" or temperature meaning | $\langle K\rangle=\tfrac32k_BT$ per molecule, or $\tfrac32RT$ per mole |
 | Fastest/compare speeds | $v\propto\sqrt{T/M}$; ratio table $v_{mp}:\langle v\rangle:v_{rms}=1:1.128:1.225$ |
 | Specific heat, $C_p$, $C_V$, $\gamma$ | Count degrees of freedom: $C_V=\frac f2R$, $\gamma=1+2/f$ |
 | Collisions, how far, vacuum | $\lambda=1/(\sqrt2\pi d^2n)=k_BT/(\sqrt2\pi d^2p)$; $z=\langle v\rangle/\lambda$ |
@@ -164,7 +164,7 @@ $$
 T_{\text{N}_2}=300\times\frac{28}{4.0}=2100\ \text{K}.
 $$
 
-Sanity check: nitrogen molecules are $7$ times heavier and slow by $\sqrt7$ at equal $T$; compensating needs $7$ times the temperature, i.e. $2100\ \text{K}$. Strength of habit: always write $v^2\propto T/M$ before plugging numbers.
+Sanity check: nitrogen molecules are $7$ times heavier and slow by $\sqrt7$ at equal $T$; compensating needs $7$ times the temperature, i.e. $2100\ \text{K}$. A good habit: always write $v^2\propto T/M$ before plugging numbers.
 </details>
 
 ## Self-check

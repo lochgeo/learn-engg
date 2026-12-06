@@ -10,7 +10,9 @@ $$
 \tfrac12m v_{rms}^2=\tfrac32k_BT.
 $$
 
-Read this as a statement about averages: the average translational kinetic energy of a **single molecule** is $\frac32k_BT$, regardless of the molecule's identity. A nitrogen molecule at $300\ \text{K}$ and a helium atom at $300\ \text{K}$ tie for the same translational energy content per particle; the lighter atom simply moves faster to arrive at the same $\frac12mv^2$. The kelvin scale now has a mechanical meaning: one kelvin corresponds to an energy change of $\frac32k_B\approx2.07\times10^{-23}\ \text{J}$ per molecule in translation.
+Read this as a statement about averages: the average translational kinetic energy of a **single molecule** is $\frac32k_BT$, regardless of the molecule's identity. A nitrogen molecule at $300\ \text{K}$ and a helium atom at $300\ \text{K}$ tie for the same translational energy content per particle; the lighter atom simply moves faster to arrive at the same $\frac12mv^2$.
+
+The kelvin scale now has a mechanical meaning: one kelvin corresponds to an energy change of $\frac32k_B\approx2.07\times10^{-23}\ \text{J}$ per molecule in translation.
 
 ### Worked example: energy per molecule, energy per mole
 
