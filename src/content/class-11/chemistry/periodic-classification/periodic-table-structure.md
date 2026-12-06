@@ -60,7 +60,7 @@ The odd reshuffling — $4s$ before $3d$ — follows from energy: the $(n+l)$ or
 
 ## 4. Metals, non-metals and metalloids
 
-A staircase line running from boron down to tellurium separates the electropositive left of the table from the electronegative right:
+Position also predicts a broad chemical character. A staircase line running from boron down to tellurium separates the electropositive left of the table from the electronegative right:
 
 - **Metals** lie left of and below the line — groups 1, 2, the d-block, the f-block and the lower p-block. They are lustrous, malleable, conduct electricity and heat, lose electrons to form cations, and their oxides tend to be basic.
 - **Non-metals** lie above and right of the line — hydrogen, carbon, nitrogen, oxygen, the halogens and the noble gases. They are brittle or gaseous, poor conductors, form anion-like species or covalent bonds, and their oxides tend to be acidic.

@@ -18,7 +18,7 @@ $$
 r_{\text{covalent}} < r_{\text{metallic}} < r_{\text{van der Waals}}.
 $$
 
-Chlorine shows the spread: covalent radius about $99\ \text{pm}$ (from the $198\ \text{pm}$ $\mathrm{Cl-Cl}$ bond), metallic not applicable, van der Waals radius about $180\ \text{pm}$. The comparison between chlorine atoms in the same molecule and chlorine atoms of neighbouring molecules is the whole difference.
+Chlorine shows the spread: covalent radius about $99\ \text{pm}$ (from the $198\ \text{pm}$ $\mathrm{Cl-Cl}$ bond), metallic not applicable, van der Waals radius about $180\ \text{pm}$. The whole difference is whether the two chlorine atoms are bonded or merely touching.
 
 **Practical rule:** never compare radii of different kinds. Compare covalent with covalent, or metallic with metallic.
 
@@ -32,7 +32,7 @@ For period 3 (values are metallic radii for the metals, covalent radii for the n
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Radius (pm) | 186 | 160 | 143 | 117 | 110 | 104 | 99 |
 
-The fall from sodium to chlorine is nearly a factor of two, achieved without adding a single shell. Halving one of the largest quantities on the chemist's bench using only nuclear charge is the single most consequential trend in the periodic table.
+The fall from sodium to chlorine is nearly a factor of two, achieved without adding a single shell. Shrinking atoms by that much using only nuclear charge is the single most consequential trend in the periodic table.
 
 **Two wrinkles.** In the d-block the added electrons enter an inner $(n-1)$ subshell that shields well, so radii shrink only slightly across the row. And in period 6 the fourteen lanthanoids ahead of the 5d metals shield so poorly that the 5d block starts unusually contracted — hafnium ($159\ \text{pm}$) is the same size as zirconium ($160\ \text{pm}$) one period above. That is the **lanthanoid contraction**.
 

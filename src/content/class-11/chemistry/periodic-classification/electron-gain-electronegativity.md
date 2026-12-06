@@ -35,6 +35,8 @@ For most atoms the nucleus attracts the incoming electron, energy is released, a
 
 ## 3. The three scales worth knowing
 
+The three scales are built from different measurements, so their numbers differ; what matters is that they agree on the *ordering* of elements. That agreement is what makes electronegativity usable.
+
 | Scale | Built from | Character |
 | --- | --- | --- |
 | Pauling | extra stability of the polar bond (bond enthalpies) | the oldest and most widely quoted numbers |

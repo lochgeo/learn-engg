@@ -1,12 +1,14 @@
 ## Pulling the first electron
 
-Every atomic-size trend taught in the previous module can be re-read as one question: how hard is it to pull an electron out of the atom? Remove an electron from a gaseous atom in its ground state and the energy you must supply is the **ionisation enthalpy**:
+Every atomic-size trend taught in the previous module can be re-read as one question: how hard is it to pull an electron out of the atom? The answer decides how readily an atom loses electrons, which in turn shapes much of its metallic character and reducing power. Remove an electron from a gaseous atom in its ground state and the energy you must supply is the **ionisation enthalpy**:
 
 $$
 \mathrm{M(g)} + \Delta_i H_1 \longrightarrow \mathrm{M^+(g)} + e^-.
 $$
 
-Breaking an attraction always costs energy, so $\Delta_i H_1$ is **positive** — there is no sign convention to trip over, unlike electron gain enthalpy later. The unit in chemistry tables is $\text{kJ mol}^{-1}$ (older texts quote eV per atom; $1\ \text{eV} \approx 96.5\ \text{kJ mol}^{-1}$). The gas-phase condition matters: in a solid or solution, neighbours modify the energy, so only gas-phase values belong on the periodic trend.
+Breaking an attraction always costs energy, so $\Delta_i H_1$ is **positive** — there is no sign convention to trip over, unlike electron gain enthalpy later.
+
+The unit in chemistry tables is $\text{kJ mol}^{-1}$ (older texts quote eV per atom; $1\ \text{eV} \approx 96.5\ \text{kJ mol}^{-1}$). The gas-phase condition matters: in a solid or solution, neighbours modify the energy, so only gas-phase values belong on the periodic trend.
 
 ## 1. Why every removal after the first costs more
 
@@ -16,7 +18,7 @@ $$
 \Delta_i H_1 < \Delta_i H_2 < \Delta_i H_3 < \cdots
 $$
 
-The pattern deepens step by step, because each smaller, more positively charged ion holds its remaining electrons more tightly than the last.
+The cost climbs step by step, because each smaller, more positively charged ion holds its remaining electrons more tightly than the last.
 
 ## 2. What decides how hard the first pull is
 

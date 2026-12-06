@@ -1,6 +1,8 @@
 ## Why chemistry needed a map
 
-By the 1860s a working chemist could meet 63 different elements, each with its own density, melting point, oxide and valency. Keeping that catalogue in the head was hopeless unless the elements could be ordered so that look-alikes sat together. Atomic mass was the only quantity measurable for every element, so the natural move was to stack them in increasing mass — and the surprises that ordering produced led, over about forty years, from several half-right schemes to the modern periodic law.
+Why does the periodic table matter? Because it turns a long list of facts into a pattern you can reason from: know where an element sits and you can predict much of its chemistry. By the 1860s a working chemist had to keep track of 63 different elements, each with its own density, melting point, oxide and valency. Holding that catalogue in your head was hopeless unless the elements could be ordered so that look-alikes sat together.
+
+Atomic mass was the only quantity measurable for every element, so the natural move was to stack them in increasing mass. The surprises that ordering produced led, over about forty years, from several half-right schemes to the modern periodic law.
 
 ## 1. Early orderings: triads, octaves and curves
 
@@ -12,7 +14,7 @@ $$
 
 Lithium ($7.0\ \text{g mol}^{-1}$), sodium ($23.0\ \text{g mol}^{-1}$) and potassium ($39.1\ \text{g mol}^{-1}$): the mean of 7.0 and 39.1 is $23.1$ — sodium, almost exactly. Calcium, strontium and barium (40.1, 87.6, 137.3): the mean is $88.7$, close to strontium's 87.6. The triads were genuine, but only a handful of the known elements fitted them, so the idea stalled.
 
-**Newlands' law of octaves (1865).** Listing elements by increasing mass, Newlands noticed that every eighth element (counting from the start of the list) repeated the properties of the first, like the eighth note of a musical scale repeating. The pattern worked up to calcium and then collapsed; chemists ridiculed the musical analogy because heavier elements kept breaking the count. The repetition was real, but the ordering variable was not yet right.
+**Newlands' law of octaves (1865).** Listing elements by increasing mass, Newlands noticed that every eighth element (counting from the start of the list) repeated the properties of the first — like the eighth note of a musical scale. The pattern worked up to calcium and then collapsed; chemists ridiculed the musical analogy because heavier elements kept breaking the count. The repetition was real, but the ordering variable was not yet right.
 
 **Lothar Meyer's volume curves (1868).** Meyer plotted atomic volume against atomic mass and obtained a curve that repeated its same distinctive shape — peaks on the alkali metals, dips on the small central elements — once every so many elements. He saw the periodicity clearly, but Mendeleev, who published first and made testable predictions, captured the credit and the influence.
 

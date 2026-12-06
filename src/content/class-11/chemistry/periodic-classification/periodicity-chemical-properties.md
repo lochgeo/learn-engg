@@ -1,6 +1,8 @@
 ## Same outer shell, same chemistry — almost
 
-Every qualitative trend so far — radius, ionisation, electron pull — pointed at one claim: the outermost electrons decide the chemistry. This module cashes that claim in. Walk across any period and the metallic character, the acid–base behaviour of the oxides, and the nature of the hydrides all march in step with the electronic changes; walk down a group and they march the other way. Then meet the two wrinkles that make the study interesting: the second-period elements that break their own family's pattern, and the diagonal pairings that run across the grain of the table.
+Every qualitative trend so far — radius, ionisation, electron pull — pointed at one claim: the outermost electrons decide the chemistry. This module cashes that claim in.
+
+Walk across any period and the metallic character, the acid–base behaviour of the oxides, and the nature of the hydrides all march in step with the electronic changes; walk down a group and they march the other way. Then meet the two wrinkles that make the study interesting: the second-period elements that break their own family's pattern, and the diagonal pairings that run across the grain of the table.
 
 ## 1. Metallic character
 

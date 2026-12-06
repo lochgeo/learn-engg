@@ -16,6 +16,8 @@ The optional **JEE Main timed practice** module is a $50$-minute no-notes paper.
 
 ## First choose the tool
 
+Most errors in this chapter come from applying the right trend to the wrong question. When a question looks ambiguous, the clue words below decide which tool to reach for.
+
 | Clue in the question | Start with |
 | --- | --- |
 | "Period", "group", "block" of an element | Configuration: highest $n$, last-entering subshell, 10 + outer electrons |
