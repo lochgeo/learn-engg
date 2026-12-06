@@ -26,6 +26,8 @@ Answers should fail loudly: a gas volume larger than $22.4$ L for one mole, a yi
 
 ## Section A — 10 rapid MCQs
 
+Work at exam pace: answer each question before opening the collapsed solution to check your reasoning.
+
 ### 1. Moles to mass
 
 The mass of $0.5$ mol of oxygen gas (O2) is:

@@ -4,7 +4,7 @@ Nobody has ever watched an atom rearrange into a molecule. What chemists *can* d
 
 ## 1. Sorting matter
 
-Every sample you will ever handle fits somewhere on this map.
+Chemistry's laws are statements about *pure* substances, so the first task is to recognise one. Every sample you will ever handle fits somewhere on this map.
 
 - **Pure substances** have a fixed, unvarying composition.
   - An **element** contains only one kind of atom and cannot be split into simpler substances by chemical means: iron, oxygen, copper.
@@ -24,7 +24,7 @@ The distinction matters practically, because the laws below hold for **pure subs
 
 ## 2. Mass is conserved
 
-Weighing tin as it calcined — that is, heated strongly until it turned into a white powder — in sealed vessels led Antoine Lavoisier to a law that still underwrites every calculation in this chapter:
+The first bookkeeping rule is also the most intuitive: matter is neither created nor destroyed. Weighing tin as it calcined — that is, heated strongly until it turned into a white powder — in sealed vessels led Antoine Lavoisier to a law that still underwrites every calculation in this chapter:
 
 *In any chemical reaction, the total mass of the reactants equals the total mass of the products.*
 
@@ -40,7 +40,7 @@ Conservation of mass is *why* every balanced equation shows equal numbers of ato
 
 ## 3. Definite proportions: a compound is a fixed recipe
 
-Analysing natural samples gathered from many places, Joseph Proust found that composition refuses to vary:
+If total mass is conserved, the next question is whether composition is equally fixed. Analysing natural samples gathered from many places, Joseph Proust found that composition refuses to vary:
 
 *In a pure compound, the elements are always present in the same mass proportion.*
 
@@ -54,7 +54,7 @@ Because every molecule of CO2 contains one carbon atom and two oxygen atoms, the
 
 ## 4. Multiple proportions: fixed amounts pair in simple ratios
 
-Elements that form several compounds obey a second rule, stated by Dalton:
+Some elements combine in more than one way. Elements that form several compounds obey a second rule, stated by Dalton:
 
 *When two elements form more than one compound, the masses of one element that combine with a fixed mass of the other are in a simple whole-number ratio.*
 

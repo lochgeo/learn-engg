@@ -4,7 +4,7 @@ Examination questions rarely stop after one conversion. "What mass of precipitat
 
 ## 1. The chain map
 
-Every quantitative route runs through **moles**. Five links cover nearly all questions in this chapter:
+Every quantitative route runs through **moles**, so the first habit is to sketch the links before computing. Five links cover nearly all questions in this chapter:
 
 | From | To | Link |
 | --- | --- | --- |

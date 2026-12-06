@@ -27,7 +27,7 @@ The four percentages sum to $100.1\%$ — rounding, not chemistry, explains the 
 
 ## 2. Reverse gear: percentages to an empirical formula
 
-The empirical formula is the **simplest whole-number ratio** of atoms in the compound. Reversing the table above takes three moves:
+So far we turned a formula into percentages; the more useful direction runs the other way. The empirical formula is the **simplest whole-number ratio** of atoms in the compound. Reversing the table above takes three moves:
 
 1. **Assume $100\ \text{g}$ of compound.** Each percentage becomes a mass in grams.
 2. **Divide each mass by that element's atomic mass** to get moles of atoms.
@@ -49,7 +49,7 @@ Smallest is $3.33$; dividing through gives $1 : 2 : 1$, so the empirical formula
 
 ## 3. The molar mass chooses the multiplier
 
-The molecular formula is the empirical formula repeated some whole number of times:
+An empirical formula is only a ratio, so a second measurement is needed to pin down the actual molecule. The molecular formula is the empirical formula repeated some whole number of times:
 
 $$
 \text{molecular formula}=(\text{empirical formula})\times\frac{\text{molar mass}}{\text{empirical formula mass}}.

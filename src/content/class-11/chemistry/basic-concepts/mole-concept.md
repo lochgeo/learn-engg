@@ -30,7 +30,7 @@ Note carefully: **no single chlorine atom weighs $35.5\ \text{u}$**. Individual 
 
 ## 3. Molecular mass and formula mass
 
-Sum the atomic masses over all atoms in a particle and you get its molecular (or formula) mass. In this book, worked examples use rounded integer values — H = 1, C = 12, N = 14, O = 16, Na = 23, S = 32, Cl = 35.5, Ca = 40, Fe = 56 — for clean arithmetic.
+With atomic masses settled, a molecule's mass is just the sum over its atoms: that is its molecular (or formula) mass. In this book, worked examples use rounded integer values — H = 1, C = 12, N = 14, O = 16, Na = 23, S = 32, Cl = 35.5, Ca = 40, Fe = 56 — for clean arithmetic.
 
 | Substance | Adding up | Mass in u |
 | --- | --- | --- |
@@ -44,7 +44,7 @@ NaCl is not made of molecules, so $58.5$ is called a **formula mass**: it is the
 
 ## 4. The mole and Avogadro's number
 
-The mole (symbol mol) is defined as the amount of substance containing as many elementary entities as there are atoms in exactly $12\ \text{g}$ of carbon-12:
+That exchange rate has a name. The mole (symbol mol) is defined as the amount of substance containing as many elementary entities as there are atoms in exactly $12\ \text{g}$ of carbon-12:
 
 $$
 N_A=6.022\times10^{23}\ \text{mol}^{-1}.
@@ -81,7 +81,7 @@ For gases only, one extra bridge exists: at standard temperature and pressure (S
 
 ## 5. Choosing the right bridge in a question
 
-With all four bridges in hand, most mole-concept questions reduce to one or two bridge applications:
+In a timed question the real skill is knowing which bridge to reach for. With all four bridges in hand, most mole-concept questions reduce to one or two applications:
 
 1. Name what is given (grams, litres at STP, or a particle count) and what is asked.
 2. Convert the given quantity to moles first — moles are the currency every other quantity is priced in.

@@ -16,6 +16,8 @@ After this core pass, the **JEE Main timed practice** module offers a $50$-minut
 
 ## First choose the tool
 
+Mixed questions are won or lost before any arithmetic, so name the tool first. Use this table as your decision guide:
+
 | Clue in the question | Reach for |
 | --- | --- |
 | "Same recipe in every sample", fixed composition | definite proportions: $m \% = \dfrac{\text{of element}}{\text{total}}\times100$ |

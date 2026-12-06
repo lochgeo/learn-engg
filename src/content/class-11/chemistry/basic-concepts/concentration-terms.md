@@ -6,7 +6,7 @@ This module keeps one running example: a solution made with $20\ \text{g}$ of Na
 
 ## 1. Mass percentage and ppm
 
-Mass percentage (written % w/w) is the simplest ratio:
+We begin with the simplest ratio, mass of solute to mass of solution. Mass percentage (written % w/w) is the simplest ratio:
 
 $$
 \%\ \text{by mass}=\frac{\text{mass of solute}}{\text{mass of solution}}\times100
@@ -65,7 +65,7 @@ To make $250\ \text{mL}$ of $0.1\ \text{M}$ solution from $0.5\ \text{M}$ stock,
 
 ## 4. Molality: moles per kilogram of solvent
 
-Molality (m, mol/kg) counts moles per kilogram of **solvent** — not solution:
+Molarity divides by solution volume, which drifts with temperature. Molality (m, mol/kg) avoids that by counting moles per kilogram of **solvent** — not solution:
 
 $$
 m=\frac{\text{moles of solute}}{\text{mass of solvent in kg}}

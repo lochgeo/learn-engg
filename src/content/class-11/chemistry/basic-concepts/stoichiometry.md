@@ -4,7 +4,7 @@ Weigh-laws and moles meet here. A balanced chemical equation is the recipe for a
 
 ## 1. Balancing: atom bookkeeping on both sides
 
-To balance an equation, adjust the **coefficients** (numbers before the formulae) until each element shows the same tally on both sides. Never touch subscripts; changing subscripts changes the substances.
+Everything starts with a correctly balanced equation. To balance an equation, adjust the **coefficients** (numbers before the formulae) until each element shows the same tally on both sides. Never touch subscripts; changing subscripts changes the substances.
 
 Take the combustion of propane. Start with the carbon and hydrogen, save oxygen for last:
 
@@ -24,7 +24,7 @@ Using molar masses $44$, $32$, $44$ and $18$: one mole worth of reactants is $44
 
 ## 2. The mole ratio as a conversion bridge
 
-The coefficients form a conversion factor between species. Working mass-to-mass takes three mini-steps:
+Once the equation balances, its coefficients become a conversion factor between species. Working mass-to-mass takes three mini-steps:
 
 **Mass of A → moles of A → moles of B (via the ratio) → mass of B.**
 
@@ -40,7 +40,7 @@ And the oxygen? $0.25\times5=1.25\ \text{mol}=40\ \text{g}$. Check the ledger: $
 
 ## 3. The limiting reagent: what runs out first
 
-Real feeds are rarely in exact recipe proportion, and one reactant always runs out first — that species sets a ceiling on the product. The limiting reagent is found **not by comparing masses** but by dividing each species' moles by its recipe coefficient:
+In the lab, feeds are rarely in exact recipe proportion. One reactant always runs out first — that species sets a ceiling on the product. The limiting reagent is found **not by comparing masses** but by dividing each species' moles by its recipe coefficient:
 
 $$
 \frac{n_i}{\text{coefficient}_i}\ \text{smallest}\ \Rightarrow\ \text{that reactant limits}.
