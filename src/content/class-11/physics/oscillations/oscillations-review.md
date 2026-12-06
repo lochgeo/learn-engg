@@ -14,6 +14,8 @@ After each lesson, close the file and reproduce its main formulas from a blank s
 
 ## First choose the tool
 
+Before solving anything, name the clue and the tool it calls for. This table is the whole chapter on one page.
+
 | Clue in the question | Reach for |
 | --- | --- |
 | Period, frequency or $\omega$ from data | $f=1/T$, $\omega=2\pi f=2\pi/T$ |

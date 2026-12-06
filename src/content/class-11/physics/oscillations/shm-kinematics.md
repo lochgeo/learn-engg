@@ -40,7 +40,7 @@ because $\sin^2=1-\cos^2$ (the Pythagorean identity). This "speed as a function 
 
 ## 3. One cycle, quarter by quarter
 
-Take the simplest case, $x=A\cos\omega t$ (released from rest at $+A$):
+With the formulas in hand, follow one full cycle to see how position, velocity and acceleration line up. Take the simplest case, $x=A\cos\omega t$ (released from rest at $+A$):
 
 | Clock time | Displacement $x$ | Velocity $v$ | Acceleration $a$ |
 | --- | --- | --- | --- |

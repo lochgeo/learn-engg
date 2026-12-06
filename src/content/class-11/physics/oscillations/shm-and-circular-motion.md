@@ -66,7 +66,7 @@ An oscillator has amplitude $A=4.0\ \text{cm}$ and at $t=0$ is at $x_0=+2.0\ \te
 
 ## 4. Adding two SHMs along the same line
 
-Two simple harmonic motions of **equal frequency** acting along the same direction — say two waves of a string, or two forces on one mass — produce a resultant that is itself SHM with that same frequency. If their amplitudes are $A_1$ and $A_2$ and their phases differ by $\delta$,
+The reference circle also answers a practical question: what happens when two oscillations act at once? Two simple harmonic motions of **equal frequency** acting along the same direction — say two waves of a string, or two forces on one mass — produce a resultant that is itself SHM with that same frequency. If their amplitudes are $A_1$ and $A_2$ and their phases differ by $\delta$,
 
 $$
 R^2=A_1^2+A_2^2+2A_1A_2\cos\delta.

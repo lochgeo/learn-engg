@@ -54,7 +54,7 @@ Fractions at $x=A/2$ (also popular): $U=\frac12k(A/2)^2=E/4$, so $K=3E/4$. Kinet
 
 ## 3. The energy–time graphs
 
-Substitute $x=A\cos\omega t$:
+The same exchange has a rhythm in time. Substitute $x=A\cos\omega t$:
 
 $$
 U(t)=\frac12kA^2\cos^2(\omega t+\phi),

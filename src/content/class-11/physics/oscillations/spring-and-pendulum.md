@@ -41,7 +41,7 @@ For springs of $k_1=100\ \text{N/m}$ and $k_2=300\ \text{N/m}$: in parallel, $k_
 
 ## 3. The vertical spring: gravity moves the centre, not the period
 
-Hang the block from a vertical spring. It sits in equilibrium where $k\,\delta=mg$, i.e. stretched by $\delta=mg/k$ below the natural length. Now displace by $y$ from *that equilibrium*: the net extra force is $-ky$, gravity being constant. Newton's law again reads $ma=-ky$, so
+A hanging spring looks like a new problem, but it is the same one in disguise. Hang the block from a vertical spring. It sits in equilibrium where $k\,\delta=mg$, i.e. stretched by $\delta=mg/k$ below the natural length. Now displace by $y$ from *that equilibrium*: the net extra force is $-ky$, gravity being constant. Newton's law again reads $ma=-ky$, so
 
 $$
 \omega=\sqrt{\frac{k}{m}}
@@ -132,5 +132,3 @@ Smaller $g$ means larger $T=2\pi\sqrt{L/g}$, so each beat lasts longer and the c
 ## Up next
 
 One family of formulas remains before oscillators meet resistance. The next lesson, *SHM and uniform circular motion*, closes the loop opened in the first lesson: the reference circle gives the general solution $x=A\cos(\omega t+\phi)$, a foolproof way to read the initial phase from initial conditions, and the method for combining two simple harmonic motions into one.
-
-*(Session note: this module's coverage of spring combinations, the vertical spring and the physical pendulum completes the toolkit used later in the chapter review.)*

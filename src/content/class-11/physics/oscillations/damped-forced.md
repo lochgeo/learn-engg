@@ -47,7 +47,7 @@ $$
 t_{1/2}=\frac{2(0.50)(0.693)}{0.10}\approx6.9\ \text{s}.
 $$
 
-So the amplitude falls to an eighth after three halvings, about $21\ \text{s}$ — consistent with the everyday experience that a kicked swing dies in well under a minute. As a proportion, after each further $6.9\ \text{s}$ the amplitude is half its earlier self; the *motion is never strictly finished*, it only sinks below every practical threshold.
+So the amplitude falls to an eighth after three halvings, about $21\ \text{s}$ — consistent with the everyday experience that a kicked swing dies in well under a minute. As a proportion, after each further $6.9\ \text{s}$ the amplitude is half its earlier self. The *motion is never strictly finished*; it only sinks below every practical threshold.
 
 </learning-block>
 

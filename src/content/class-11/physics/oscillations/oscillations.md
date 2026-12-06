@@ -2,7 +2,7 @@
 
 Disturb a guitar string, a twig bearing a bird, or an atom sitting in its groove of a crystal, and each one returns to where it was — and overshoots, again and again. That repetitive behaviour is not an accident of design. Whenever a system has a **stable equilibrium**, pushing it away creates a force that points back toward the equilibrium, and releasing it lets stored energy pour back into motion. The result is a to-and-fro motion that repeats: an **oscillation**.
 
-Because the same mechanism — restore, overshoot, restore — appears everywhere, one compact mathematical model describes springs, pendulums, guitar strings, vibrating molecules and the quivering of buildings in a gale. That model is **simple harmonic motion (SHM)**. This chapter builds it piece by piece; this lesson fixes the vocabulary and the one defining condition from which everything else follows.
+Because the same mechanism — restore, overshoot, restore — appears everywhere, one compact mathematical model describes springs, pendulums, guitar strings, vibrating molecules and the quivering of buildings in a gale. That model is **simple harmonic motion (SHM)**. This chapter builds it piece by piece. This lesson does the groundwork: it fixes the vocabulary, states the one defining condition from which everything else follows, and then offers two pictures that explain why that same condition keeps turning up.
 
 ## 1. The vocabulary of repetition
 
@@ -28,7 +28,7 @@ A heart beats 72 times per minute. Its frequency is $f=72/60=1.2\ \text{Hz}$, it
 
 ## 2. The defining condition: a = −ω²x
 
-Simple harmonic motion is **defined by its acceleration**, not by the shape of its graph:
+With the vocabulary settled, the physics reduces to a single equation. Simple harmonic motion is **defined by its acceleration**, not by the shape of its graph:
 
 $$
 a=-\omega^2 x,
