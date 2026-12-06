@@ -4,7 +4,7 @@ Drop a stone in a pond and the splash never reaches the shore — the ripples do
 
 ## 1. The disturbance travels; the matter does not
 
-Watch a floating leaf as ripples pass: it bobs up and down and never drifts to the bank. The water does not flow from the splash to the shore. What travels is a **disturbation** — a displacement, or a pressure change — and the medium only hands it on. For a wave to exist at all, the medium needs two properties:
+Watch a floating leaf as ripples pass: it bobs up and down and never drifts to the bank. The water does not flow from the splash to the shore. What travels is a **disturbance** — a displacement, or a pressure change — and the medium only hands it on. For a wave to exist at all, the medium needs two properties:
 
 - **inertia**: mass, so a disturbed element overshoots equilibrium and keeps oscillating;
 - **elasticity**: a restoring interaction, so a displaced element is pulled back toward its rest position.

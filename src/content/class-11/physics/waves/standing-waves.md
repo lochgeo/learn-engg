@@ -36,7 +36,7 @@ The special points:
   x=\left(n+\tfrac12\right)\frac{\lambda}{2}=\frac{(2n+1)\lambda}{4}.
   $$
 
-Nodes sit half a wavelength apart, and each node has an antinode exactly halfway between. Between two adjacent nodes every particle oscillates **in phase** — they all reach their extremes together — while neighbouring spans (one node apart) oscillate in *opposite* phases. Energy sloshes back and forth between kinetic and elastic forms near each antinode but crosses no node: a standing wave transports no net energy. Compare with the progressive wave, where the shape glides along carrying energy forever.
+Nodes sit half a wavelength apart, and each node has an antinode exactly halfway between. Between two adjacent nodes every particle oscillates **in phase** — they all reach their extremes together — while the spans on either side of a node oscillate in *opposite* phases. Energy sloshes back and forth between kinetic and elastic forms near each antinode but crosses no node: a standing wave transports no net energy. Compare with the progressive wave, where the shape glides along carrying energy forever.
 
 ## 2. Strings fixed at both ends
 
@@ -71,7 +71,7 @@ $$
 f=\frac{(2n-1)v}{4L}.
 $$
 
-Only **odd harmonics** sound: $f_1,\,3f_1,\,5f_1,\dots$ The $2f_1$ mode needs antinodes at *both* ends, which a closed pipe cannot supply. The fundamental wavelength $\lambda_1=4L$ — a closed pipe of the same length as an open pipe sounds an octave lower.
+Only **odd harmonics** sound: $f_1,\,3f_1,\,5f_1,\dots$ The $2f_1$ mode needs antinodes at *both* ends, which a closed pipe cannot supply. Since $\lambda_1=4L$, a closed pipe of the same length as an open pipe sounds an octave lower.
 
 **Pipe open at both ends.** Antinodes at both ends; a whole number of half-wavelengths fits:
 

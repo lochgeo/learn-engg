@@ -155,7 +155,7 @@ The $x$ and $t$ terms carry the *same* sign, so the wave travels toward $-x$. Sp
 
 - $y=A\sin(kx-\omega t+\phi)$ is one line containing everything: read $A$, $k$, $\omega$ off the coefficients, then $\lambda=2\pi/k$, $f=\omega/2\pi$, $v=\omega/k$.
 - Wave number $k$ is radians per metre; angular frequency $\omega$ is radians per second.
-- Phase difference between gridded points: $\Delta\phi=2\pi\Delta x/\lambda$; between times at one point: $\Delta\phi=\omega\Delta t$.
+- Phase difference across a separation $\Delta x$: $\Delta\phi=2\pi\Delta x/\lambda$; between two instants at one point: $\Delta\phi=\omega\Delta t$.
 - Maximum particle speed is $\omega A$ and varies; wave speed $\omega/k$ is constant. They almost never match.
 - Same signs on $kx$ and $\omega t$ mean travel toward $-x$; opposite signs mean $+x$.
 - Next lesson: where that constant speed comes from — tension, pressure and elasticity in different media.

@@ -1,6 +1,6 @@
 ## JEE Main sprint: how to use this set
 
-This is a **50-minute, no-notes** paper covering the whole Waves chapter: the wave equation, speeds in media, superposition, standing waves, beats and the Doppler effect. Aim for about 15 minutes on Section A, 12 on Section B, 12 on Section C and 11 on Section D. If a question resists for 90 seconds, mark it and move on — waves questions are short once the right tool is chosen, so cannot-afford-to-stall applies doubly here.
+This is a **50-minute, no-notes** paper covering the whole Waves chapter: the wave equation, speeds in media, superposition, standing waves, beats and the Doppler effect. Aim for about 15 minutes on Section A, 12 on Section B, 12 on Section C and 11 on Section D. If a question resists for 90 seconds, mark it and move on — waves questions are short once the right tool is chosen, so the cannot-afford-to-stall rule applies doubly here.
 
 Take the speed of sound in air as $340\ \text{m/s}$ unless a question states otherwise; there is little need for $g=10\ \text{m/s}^2$ in this chapter, but use it where a question invokes weight or tension through a hanging mass.
 

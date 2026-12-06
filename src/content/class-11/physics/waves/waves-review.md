@@ -1,6 +1,6 @@
 ## Your study plan for today
 
-Waves chapter concepts form one connected machine: frequency from the source, speed from the medium, phase from geometry, superposition everywhere. A focused pass takes about **2 hours 55 minutes**, plus a break:
+The concepts of the Waves chapter form one connected machine: frequency from the source, speed from the medium, phase from geometry, superposition everywhere. A focused pass takes about **2 hours 55 minutes**, plus a break:
 
 1. **Wave basics** — 20 min
 2. **The progressive wave equation** — 22 min

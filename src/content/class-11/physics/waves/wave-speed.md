@@ -10,7 +10,7 @@ $$
 v=\sqrt{\frac{T}{\mu}}.
 $$
 
-Why this shape? Restore the string element and you must pull it back into line — the transverse restoring force scales with $T$; resist the motion and you must accelerate the string's mass — that scales with $\mu$. Dimensional analysis already hints at the answer: $\sqrt{(\text{N})/(\text{kg/m})}=\sqrt{\text{m}^2/\text{s}^2}=\text{m/s}$, a speed. The full derivation from Newton's second law on a curved string element confirms it.
+Why this shape? To restore a displaced string element you must pull it back into line — the transverse restoring force scales with $T$; to resist the motion you must accelerate the string's mass — that scales with $\mu$. Dimensional analysis already hints at the answer: $\sqrt{(\text{N})/(\text{kg/m})}=\sqrt{\text{m}^2/\text{s}^2}=\text{m/s}$, a speed. The full derivation from Newton's second law on a curved string element confirms it.
 
 Three quantitative consequences, all worth testing on exam problems:
 
@@ -87,7 +87,7 @@ about $340\ \text{m/s}$ at room temperature — the value used throughout this c
 
 ## 4. Speeds in liquids and solids
 
-The same modulus-over-density skeleton by medium:
+The same modulus-over-density skeleton applies to each medium:
 
 | Medium | Modulus used | Formula | Typical value |
 | --- | --- | --- | --- |

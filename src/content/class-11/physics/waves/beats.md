@@ -1,6 +1,6 @@
 ## Two notes nearly the same
 
-Sound two tuning forks an octave apart and you hear a pleasant chord. Sound two forks only $1$ or $2\ \text{Hz}$ apart and you hear something stranger: a single tone that swells and fades — loud, soft, loud — several times a second. That slow throb is a **beat**, and it arises from the same superposition machinery as everything else in this chapter. Piano tuners exploit it daily: they adjust a string until the beats against a reference fork vanish.
+Sound two tuning forks an octave apart and you hear a pleasant, steady blend. Sound two forks only $1$ or $2\ \text{Hz}$ apart and you hear something stranger: a single tone that swells and fades — loud, soft, loud — several times a second. That slow throb is a **beat**, and it arises from the same superposition machinery as everything else in this chapter. Piano tuners exploit it daily: they adjust a string until the beats against a reference fork vanish.
 
 ## 1. Superposing close frequencies
 

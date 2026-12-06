@@ -17,7 +17,7 @@ The displacements add *with sign*: a positive crest and a negative trough arrivi
 A wave travelling down a string meets an end. What comes back depends on the end.
 
 - **Rigid (fixed) end** — the string is tied to a wall. The endpoint cannot move, so the returning displacement must cancel the incoming one there: the reflected pulse is **inverted** (crest comes back as trough). The reflection carries a **phase change of $\pi$**.
-- **Free end** — the string endpoint slides without resistance. No restoring force is needed to match a boundary condition, so the reflected pulse returns **un-reflected**, the same way up: **no phase change**.
+- **Free end** — the string endpoint slides without resistance. No restoring force is needed to match a boundary condition, so the reflected pulse returns **un-inverted**, the same way up: **no phase change**.
 
 The same rules apply to sound in a pipe: a closed (rigid) end reflects with a phase change of $\pi$ and forces a displacement **node**; an open end reflects with no phase change and behaves like a displacement **antinode**. This pairing of reflection rules with nodes and antinodes is exactly what the next lesson exploits to count the harmonics of strings and organ pipes.
 
@@ -93,7 +93,7 @@ then decide constructive versus destructive:
 | $\left(n+\tfrac12\right)\lambda$ | destructive |
 | anything between | partial |
 
-Two identical sources side by side radiating in phase paint alternating loud and quiet zones into space: step along a line and the sound swells and fades with period set by $\lambda$. Where the two routes grew by a wavelength between one loud zone and the next, the pattern's spacing is predictable — the basis of interference demonstrations with two speakers fed from one signal source.
+Two identical sources side by side radiating in phase paint alternating loud and quiet zones into space: step along a line and the sound swells and fades with a spacing set by $\lambda$. Between one loud zone and the next, the two routes differ by exactly one wavelength, so the pattern's spacing is predictable — the basis of interference demonstrations with two speakers fed from one signal source.
 
 <learning-block type="mistake" title="Interference errors to unlearn">
 
