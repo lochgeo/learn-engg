@@ -1,6 +1,6 @@
 ## Start with a contradiction
 
-Methane should not exist, on naive evidence. Carbon is $1s^2\,2s^2\,2p^2$: only two unpaired p-electrons, so valence bond theory predicts two bonds. Yet methane has four identical C–H bonds and a perfect tetrahedron. The resolution is **hybridisation**: atomic orbitals on the same atom mix into new, equivalent orbitals that point in chemically sensible directions before they overlap.
+On naive evidence, methane should not exist. Carbon is $1s^2\,2s^2\,2p^2$: only two unpaired p-electrons, so valence bond theory predicts two bonds. Yet methane has four identical C–H bonds and a perfect tetrahedron. The resolution is **hybridisation**: atomic orbitals on the same atom mix into new, equivalent orbitals that point in chemically sensible directions before they overlap.
 
 ## 1. Valence bond theory: a bond is an overlap
 
@@ -62,7 +62,7 @@ Two lone pairs push harder than one, and a rigid set of four equivalent $sp^3$ h
 
 ## 6. Where valence bond theory stops
 
-Be honest about its limits; these are favourite exam questions and the reason molecular orbital theory exists:
+Be honest about its limits; these are favourite exam questions, and they are the reason molecular orbital theory exists:
 
 1. **Magnetism.** VB theory cannot explain the two unpaired electrons observed in $\mathrm{O_2}$; its picture predicts all electron pairs are formed by overlap and the molecule should be diamagnetic.
 2. **Delocalisation.** Species with fractional or delocalised bonds (benzene, $\mathrm{NO_3^-}$, $\mathrm{CO_3^{2-}}$) need resonance structures in VB theory but are straightforward in MO theory.

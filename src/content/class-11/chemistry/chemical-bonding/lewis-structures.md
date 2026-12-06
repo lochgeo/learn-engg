@@ -1,10 +1,10 @@
 ## Start with the bookkeeping problem
 
-A chemical bond is an arrangement of electrons that lowers the energy of two nuclei. Before we can argue about *why* a bond forms, we need a reliable way to count electrons and record where they sit. The Lewis structure is that record: a straight line for each shared pair, a pair of dots for each lone pair. Everything later in this chapter — shapes, hybridisation, polarity — starts from a correct Lewis structure, so the counting has to be automatic.
+Before we can argue about *why* a bond forms, we need a reliable way to count electrons and record where they sit. A chemical bond is an arrangement of electrons that lowers the energy of two nuclei, and our record of that arrangement is the Lewis structure: a straight line for each shared pair, a pair of dots for each lone pair. Everything later in this chapter — shapes, hybridisation, polarity — starts from a correct Lewis structure, so the counting has to be automatic.
 
 ## 1. Lewis symbols and the octet rule
 
-A Lewis symbol shows the **valence electrons** of an atom as dots around its letter. Hydrogen has one, carbon has four, oxygen has six. The octet rule then states: atoms share or transfer electrons so as to be surrounded by eight valence electrons (or two, for hydrogen and helium), because that counts as a filled outer shell — an $ns^2np^6$ arrangement.
+A Lewis symbol shows the **valence electrons** of an atom — the electrons in its outermost shell — as dots around its letter. Hydrogen has one, carbon has four, oxygen has six. The octet rule then states: atoms share or transfer electrons so as to be surrounded by eight valence electrons (or two, for hydrogen and helium), because that counts as a filled outer shell — an $ns^2np^6$ arrangement.
 
 The rule works well for second-period elements, but it is a **guide, not a law**:
 
@@ -104,7 +104,7 @@ $5 + 4 - 1 = 8$ valence electrons, all four used in four N–H single bonds, lea
 
 <details><summary>Show the reasoning</summary>
 
-With two S=O bonds (FC: S $= 6 - (0+6) = 0$, double-bonded O $0$, single-bonded O $-1$ each), all single-bond version has FC $+2$ on S and $-1$ on each oxygen. The double-bond structure puts charges closer to zero and negative charge on oxygen, so it is the better formal-charge choice; it also expands sulphur's octet to 12, allowed from period 3 onward. True S–O bonds are intermediate: partial double-bond character with d–p π overlap, so all six S–O bonds are shorter than a plain single bond.
+With two S=O bonds (FC: S $= 6 - (0+6) = 0$, double-bonded O $0$, single-bonded O $-1$ each), the all-single-bond version has FC $+2$ on S and $-1$ on each oxygen. The double-bond structure puts charges closer to zero and negative charge on oxygen, so it is the better formal-charge choice; it also expands sulphur's octet to 12, allowed from period 3 onward. True S–O bonds are intermediate: partial double-bond character with d–p π overlap, so all six S–O bonds are shorter than a plain single bond.
 
 </details>
 

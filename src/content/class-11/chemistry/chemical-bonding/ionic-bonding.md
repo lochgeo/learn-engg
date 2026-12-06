@@ -61,13 +61,13 @@ The experimental formation enthalpy of NaCl is $-411\ \text{kJ mol}^{-1}$: the c
 
 ## 4. What favours ionic character
 
-A bond is ionic when the electronegativity difference is large enough for complete transfer. The favourites are:
+A bond is ionic when the electronegativity difference is large enough for complete transfer. The strongest ionic character appears with:
 
 - **high electropositivity of the metal**: group 1 and 2 elements, further down each group;
 - **high electronegativity of the non-metal**: F, O, Cl, N;
 - **large charge product but small ions**, which maximise the lattice enthalpy payoff.
 
-Abrupt in the ideal picture, but real bonds grade smoothly between ionic and covalent, which brings us to Fajans.
+The ideal picture is abrupt, but real bonds grade smoothly between ionic and covalent — which brings us to Fajans.
 
 ## 5. Fajans' rules: every "ionic" crystal has a covalent streak
 
@@ -77,7 +77,7 @@ A cation's electric field distorts (polarises) the electron cloud of its neighbo
 2. the **anion is large** and **highly charged**, so its outer electrons are loosely held: $\mathrm{I^- > Br^- > Cl^- > F^-}$, and $\mathrm{S^{2-} > O^{2-} > F^-}$;
 3. the cation has a **pseudo-noble-gas configuration** $\boldsymbol{(n-1)d^{10}}$, whose poor d-electron shielding lets the core charge pull harder: compare $\mathrm{AgCl}$ (covalent streak) against $\mathrm{NaCl}$.
 
-Consequences show up in ordinary properties. Insolubility and deep colours trend with covalent character: among lithium halides, covalent character rises $\mathrm{LiF < LiCl < LiBr < LiI}$, so LiI is far more soluble in organic solvents than LiF. Aluminium chloride is essentially covalent (it is volatile and dissolves in organic solvents) despite $\mathrm{Al^{3+}}$'s high charge — the tiny, highly charged cation polarises any anion too well for a fully ionic lattice.
+Consequences show up in ordinary properties. Insolubility and deep colours trend with covalent character: among lithium halides, covalent character rises $\mathrm{LiF < LiCl < LiBr < LiI}$, so LiI is far more soluble in organic solvents than LiF. The same logic explains aluminium chloride, which is essentially covalent (it is volatile and dissolves in organic solvents) despite $\mathrm{Al^{3+}}$'s high charge — the tiny, highly charged cation polarises any anion too well for a fully ionic lattice.
 
 <learning-block type="mistake" title="Ionic-bonding errors">
 

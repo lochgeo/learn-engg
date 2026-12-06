@@ -43,7 +43,7 @@ $$
 \text{bond order} = \tfrac12\,(N_b - N_a) = \tfrac12\,(\text{electrons in bonding MOs} - \text{electrons in antibonding MOs}).
 $$
 
-It averages over the whole molecule rather than counting from a Lewis structure, and works for fractional and even negative orders (linking to the bond-parameters module). Work through the second period:
+It averages over the whole molecule rather than counting from a Lewis structure, and works for fractional and even negative orders (linking to the bond-parameters module). Work through the light diatomics:
 
 | Molecule | Electrons | Config summary (valence) | Bond order | Stability |
 | --- | --- | --- | --- | --- |

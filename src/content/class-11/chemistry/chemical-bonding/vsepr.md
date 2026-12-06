@@ -1,6 +1,6 @@
 ## Start with the geometry problem
 
-Draw methane four ways and all are the same; draw water with its two lone pairs ignored and you would predict a linear molecule with no polarity — yet water is bent, $104.5^\circ$, and that single fact underlies nearly all its chemistry. Valence-shell electron-pair repulsion (VSEPR) theory answers the shape question with one assumption: electron pairs around a central atom arrange themselves to be **as far apart as possible**.
+Draw methane in any orientation and it is the same tetrahedron; draw water with its two lone pairs ignored and you would predict a linear molecule with no polarity — yet water is bent, $104.5^\circ$, and that single fact underlies nearly all its chemistry. Valence-shell electron-pair repulsion (VSEPR) theory answers the shape question with one assumption: electron pairs around a central atom arrange themselves to be **as far apart as possible**.
 
 ## 1. Counting regions of electron density
 
@@ -108,7 +108,7 @@ $\mathrm{H_2S}$. Four domains around S (two bonds, two lone pairs) make it **ben
 ## Remember
 
 - Draw the correct Lewis structure, then count **domains** — each single, double or triple bond is one, and so is each lone pair.
-- A lone pair is invisible in the name of the shape but bends angles by $2$–$5^\circ$ per compressive influence.
+- A lone pair is invisible in the name of the shape but bends angles by roughly $2$–$5^\circ$ each time one is added.
 - Lone pairs prefer the least-crowded positions: equatorial in a trigonal bipyramid, trans in an octahedron.
 - $\mathrm{AX_2E_3}$ and $\mathrm{AX_4E_2}$ species can look strange yet follow the same rule as everything else.
 - Shape feeds directly into polarity, which drives both solubility and boiling point — the last module of this chapter closes that loop.

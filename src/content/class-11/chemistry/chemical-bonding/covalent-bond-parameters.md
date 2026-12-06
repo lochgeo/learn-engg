@@ -1,6 +1,6 @@
 ## Start with the shared ends
 
-Between the extremes of transfer and sharing lies a middle ground where sharing is unequal. This module treats the measurable **parameters** of a covalent bond — its length, its strength, the angle it makes with a neighbour — and the reaction-enthalpy estimates they unlock. It also introduces the σ/π distinction that every later chapter on multiple bonds depends on.
+Most bonds sit somewhere between complete transfer and equal sharing, and this module is about the covalent side of that spectrum. It treats the measurable **parameters** of a covalent bond — its length, its strength, the angle it makes with a neighbour — and the reaction-enthalpy estimates they unlock. It also introduces the σ/π distinction that every later chapter on multiple bonds depends on.
 
 ## 1. How orbital overlap builds σ and π
 
@@ -59,7 +59,7 @@ $$
 
 Diatomic molecules quote a single value; polyatomic molecules have slightly different enthalpies for each break, so a **bond enthalpy** for, say, C–H in methane is an **average** over the four identical bonds ($+414$ kJ mol⁻¹ is the standard average).
 
-The stronger the bond, the shorter it needs and the higher its enthalpy. Reasonable benchmark values:
+The stronger the bond, the shorter it tends to be and the higher its enthalpy. Reasonable benchmark values:
 
 | Bond | Length (pm) | Enthalpy (kJ mol⁻¹) |
 | --- | --- | --- |

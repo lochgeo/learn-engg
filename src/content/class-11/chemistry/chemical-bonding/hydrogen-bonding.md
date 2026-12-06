@@ -1,6 +1,6 @@
 ## Start with thermometer evidence
 
-Compare the boiling points of the group-16 hydrides: $\mathrm{H_2O}$ boils at 373 K while $\mathrm{H_2S}$ boils at 212 K. On every intramolecular measure — bond lengths, bond enthalpies — $\mathrm{H_2S}$ is the heavier molecule and should need more heat to separate. Yet water's boiling point towers above every trend line. The culprit is not the covalent bond at all, but the forces **between** molecules: hydrogen bonds. This module covers the intermolecular family in order of strength, and what each one explains in everyday behaviour.
+Compare the boiling points of the group-16 hydrides: $\mathrm{H_2O}$ boils at 373 K while $\mathrm{H_2S}$ boils at 212 K. The usual intramolecular measures — bond length, bond enthalpy — suggest the heavier $\mathrm{H_2S}$ should need more heat to separate. Yet water's boiling point towers above every trend line. The culprit is not the covalent bond at all, but the forces **between** molecules: hydrogen bonds. This module covers the intermolecular family in order of strength, and what each one explains in everyday behaviour.
 
 ## 1. Dipole moment: measuring bond polarity
 
@@ -79,7 +79,7 @@ Salicylaldehyde shows the same trick as $o$-nitrophenol. Carboxylic acids do the
 
 ## 5. Effects on solubility and the structure of ice
 
-Hydrogen bonding decides who dissolves: alcohols dissolve freely in water as long as the hydrocarbon tail is short (ethanol, mixable; pentanol, partly; octanol, barely), because each –OH both donates and accepts H-bonds with water. Ammonia dissolves freely for the same reason; conversely, hexane (no donors, no acceptors) refuses water.
+Hydrogen bonding decides what dissolves in what: alcohols dissolve freely in water as long as the hydrocarbon tail is short (ethanol, mixable; pentanol, partly; octanol, barely), because each –OH both donates and accepts H-bonds with water. Ammonia dissolves freely for the same reason; conversely, hexane (no donors, no acceptors) refuses water.
 
 Ice is the architectural proof. Each water molecule locks into four neighbours in a tetrahedral, open lattice, and that emptiness is why **ice is less dense than liquid water** and floats on it. As ice melts the lattice partially collapses, so the density of the melt rises with temperature until $4^\circ\text{C}$ (277 K); beyond that ordinary thermal expansion takes over and water thins out again. Real lakes therefore freeze from the surface down, and the temperature-stratified water beneath the ice stays liquid at $4^\circ\text{C}$.
 
