@@ -1,6 +1,8 @@
 ## Most reactions refuse to hold their volume still
 
-The previous module ended with the rigid-vessel case: at constant volume, the heat absorbed equals $\Delta U$ and a bomb calorimeter measures it directly. But almost no real reaction is run that way. Burn fuel in an open vessel and the gases expand against the atmosphere; dissolve a salt and the solution's volume shifts slightly. The vessel stays at one pressure — the atmosphere's — while the volume does whatever it likes. That is the natural constraint of laboratory chemistry, and the heat exchanged under it deserves its own name and its own state function.
+The previous module ended with the rigid-vessel case: at constant volume, the heat absorbed equals $\Delta U$ and a bomb calorimeter measures it directly. But almost no real reaction is run that way. Burn fuel in an open vessel and the gases expand against the atmosphere; dissolve a salt and the solution's volume shifts slightly.
+
+The vessel stays at one pressure — the atmosphere's — while the volume does whatever it likes. That is the natural constraint of laboratory chemistry, and the heat exchanged under it deserves its own name and its own state function.
 
 ## 1. Defining enthalpy
 

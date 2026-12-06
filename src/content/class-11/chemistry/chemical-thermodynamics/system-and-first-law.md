@@ -1,6 +1,8 @@
 ## Start by drawing a boundary
 
-Thermodynamics is bookkeeping for energy. Before you write a single number, you must make one choice: what is the **system** — the small, well-defined piece of the universe whose energy you are going to track — and what is the **surroundings**, everything else. Real beakers, engines and cells are far too complicated to follow atom by atom, so the whole subject begins by drawing a boundary around a manageable chunk and asking only one question: what crosses it?
+Thermodynamics is bookkeeping for energy. Real beakers, engines and cells are far too complicated to follow atom by atom, so the whole subject begins by drawing a boundary around a manageable chunk and asking only one question: what crosses it?
+
+Before you write a single number, you must make one choice: what is the **system** — the small, well-defined piece of the universe whose energy you are going to track — and what is the **surroundings**, everything else.
 
 A **boundary** can be real (the glass of a beaker) or imaginary (the surface you draw around a reacting gas cloud), rigid or movable, adiabatic (no heat passes) or diathermal (heat passes freely). The kind of boundary you choose determines what the theory can say about your system.
 
@@ -18,7 +20,7 @@ Nothing in the laboratory is truly isolated, but the idealisation is powerful: f
 
 A property is **extensive** if its value scales with the amount of material, and **intensive** if it does not. The test is simple: split the system into two parts and compare each part's value with the whole.
 
-- Extensive: volume, mass, amount of substance $n$, internal energy $U$, enthalpy $H$. Each half has half the value.
+- Extensive: volume, mass, amount of substance $n$, internal energy $U$, enthalpy $H$ (defined in the next module). Each half has half the value.
 - Intensive: temperature $T$, pressure $P$, density, concentration. Each half is unchanged.
 
 Dividing one extensive property by another produces an intensive one: $V/n$ is the molar volume. This matters because tabulated thermodynamic data are quoted per mole, so they are intensive and do not depend on how much sample you happen to have.

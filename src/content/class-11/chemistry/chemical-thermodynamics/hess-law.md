@@ -1,6 +1,8 @@
 ## The reaction you cannot measure directly
 
-Burn carbon in a limited air supply and you want the enthalpy of $\mathrm{C(s) + \tfrac12 O_2(g) \rightarrow CO(g)}$. In practice the flame always makes a mixture of CO and CO$_2$, so the calorimeter reports a blend and you never get the clean number. Thermodynamics has a workaround: if enthalpy is a state function, then **the path does not matter**. Burn carbon all the way to CO$_2$ (easy to measure), then consider the reverse of burning CO to CO$_2$ (also easy), and the difference must be the enthalpy you could never measure directly. That trick is Hess's law, and it turns a table of measurable enthalpies into a construction kit for every reaction chemists care about.
+Burn carbon in a limited air supply and you want the enthalpy of $\mathrm{C(s) + \tfrac12 O_2(g) \rightarrow CO(g)}$. In practice the flame always makes a mixture of CO and CO$_2$, so the calorimeter reports a blend and you never get the clean number.
+
+Thermodynamics has a workaround: if enthalpy is a state function, then **the path does not matter**. Burn carbon all the way to CO$_2$ (easy to measure), then consider the reverse of burning CO to CO$_2$ (also easy), and the difference must be the enthalpy you could never measure directly. That trick is Hess's law, and it turns a table of measurable enthalpies into a construction kit for every reaction chemists care about.
 
 ## 1. Hess's law
 

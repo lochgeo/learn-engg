@@ -12,7 +12,9 @@ $$
 
 where $Q$ is the reaction quotient — products over reactants, each raised to its coefficient, evaluated at the *current* mixture.
 
-At the start of a synthesis from pure reactants, $Q = 0$ and $\ln Q \to -\infty$: $\Delta G$ is hugely negative, and the reaction sprints forward. As products accumulate, $Q$ climbs, $\Delta G$ rises toward zero, and the drive fades. **This** is why reactions slow down and stop rather than running to completion: the composition itself erases the motivation.
+At the start of a synthesis from pure reactants, $Q = 0$ and $\ln Q \to -\infty$: $\Delta G$ is hugely negative, and the reaction sprints forward.
+
+As products accumulate, $Q$ climbs, $\Delta G$ rises toward zero, and the drive fades. **This** is why reactions slow down and stop rather than running to completion: the composition itself erases the motivation.
 
 The sign rule follows immediately: $\Delta G<0$ while $Q<K$, $\Delta G=0$ at $Q=K$, $\Delta G>0$ beyond it. A reaction never "goes backwards because $\Delta G^\circ$ is positive"; it goes whichever way pushes $Q$ toward $K$.
 

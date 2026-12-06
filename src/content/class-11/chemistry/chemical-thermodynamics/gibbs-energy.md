@@ -20,7 +20,9 @@ $$
 G = H - TS, \qquad \Delta G = \Delta H - T\,\Delta S \quad (\text{at constant } T).
 $$
 
-$G$ is a state function, extensive, usually quoted in kJ. The equation is a statement that $\Delta G$ trades two things off: the enthalpy change (energy paid or received as heat at constant pressure) against the entropy change priced at $T$ joules per kelvin. **Watch the units:** $\Delta H$ in kJ and $\Delta S$ in $\text{J\,K}^{-1}$ — divide $\Delta S$ by $1000$ before subtracting, or the temperature term will be wrong by three orders of magnitude.
+$G$ is a state function, extensive, usually quoted in kJ. The equation is a statement that $\Delta G$ trades two things off: the enthalpy change (energy paid or received as heat at constant pressure) against the entropy change priced at $T$ joules per kelvin.
+
+**Watch the units:** $\Delta H$ in kJ and $\Delta S$ in $\text{J\,K}^{-1}$ — divide $\Delta S$ by $1000$ before subtracting, or the temperature term will be wrong by three orders of magnitude.
 
 ## 2. The criterion at constant temperature and pressure
 

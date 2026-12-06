@@ -1,6 +1,8 @@
 ## Energy conservation does not choose a direction
 
-Pour hot coffee into a cold cup and the two settle at a shared temperature. The reverse — coffee cooling while the cup, for no reason, boils — would violate nothing in the first law: the same joules would simply move the other way. Yet it never happens. Energy bookkeeping tells us *how much* changes; it is silent about *which way* changes go spontaneously. Filling that gap is the job of entropy and the second law.
+Pour hot coffee into a cold cup and the two settle at a shared temperature. The reverse — coffee cooling while the cup, for no reason, boils — would violate nothing in the first law: the same joules would simply move the other way. Yet it never happens.
+
+Energy bookkeeping tells us *how much* changes; it is silent about *which way* changes go spontaneously. Filling that gap is the job of entropy and the second law.
 
 ## 1. Spontaneity
 
