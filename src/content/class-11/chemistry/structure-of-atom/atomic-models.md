@@ -1,10 +1,10 @@
 ## Why atoms had to be taken apart
 
-By 1900 chemistry had convincing evidence that atoms exist and combine in fixed ratios — but no evidence at all about what an atom is made of. Electricity passing through gases, however, kept hinting that something smaller than the atom could be pulled out of it. This module follows the chain of experiments that cracked the atom open: the electron, the proton, the neutron, and the two atomic models the results produced.
+By 1900 chemistry had convincing evidence that atoms exist and combine in fixed ratios — but no evidence at all about what an atom is made of. The question was simple: is the atom one indivisible piece, or does it have parts? Electricity passing through gases, however, kept hinting that something smaller than the atom could be pulled out of it. This module follows the chain of experiments that cracked the atom open: the electron, the proton, the neutron, and the two atomic models the results produced.
 
 ## 1. Cathode rays and the discovery of the electron
 
-In a gas-discharge tube at very low pressure, a high potential difference makes the cathode emit rays that travel towards the anode. J. J. Thomson found in 1897 that these **cathode rays**
+In a gas-discharge tube at very low pressure, a high potential difference makes the cathode emit rays. These rays travel towards the anode. J. J. Thomson found in 1897 that these **cathode rays**:
 
 - travel in straight lines and cast sharp shadows;
 - are deflected by electric and magnetic fields in the direction expected for **negative** charges;
@@ -65,7 +65,7 @@ With the three particles identified, attention turned to how they are arranged i
 
 ## 5. Rutherford's alpha-scattering experiment
 
-Hans Geiger and Ernest Marsden, directed by Ernest Rutherford (1909–1911), fired alpha particles (helium nuclei, positively charged) at an extremely thin gold foil and counted the angles at which they emerged on a movable zinc sulphide screen, which flashes where an alpha particle strikes.
+Hans Geiger and Ernest Marsden, directed by Ernest Rutherford (1909–1911), fired alpha particles (helium nuclei, positively charged) at an extremely thin gold foil. They counted the angles at which the particles emerged on a movable zinc sulphide screen, which flashes where an alpha particle strikes.
 
 ![Diagram of the gold-foil experiment: the uniform small deflections predicted by Thomson's model, against the observed small number of large-angle rebounds](https://upload.wikimedia.org/wikipedia/commons/f/f9/Geiger-Marsden_experiment_expectation_and_result.svg)
 

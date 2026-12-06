@@ -76,7 +76,7 @@ The convention is to **write** the configuration in order of $n$ ($3d$ then $4s$
 
 ## 4. The anomalies: chromium and copper
 
-Strictly following the rules would give chromium ($Z=24$) $[\mathrm{Ar}]3d^44s^2$ and copper ($Z=29$) $[\mathrm{Ar}]3d^94s^2$. Spectroscopy says otherwise, and the configurations below are the measured ground states:
+The rules work for most elements, but two well-known cases refuse to obey them. Strictly following the rules would give chromium ($Z=24$) $[\mathrm{Ar}]3d^44s^2$ and copper ($Z=29$) $[\mathrm{Ar}]3d^94s^2$. Spectroscopy says otherwise, and the configurations below are the measured ground states:
 
 $$
 \mathrm{Cr}:\ [\mathrm{Ar}]\,3d^{5}4s^{1}\qquad\qquad \mathrm{Cu}:\ [\mathrm{Ar}]\,3d^{10}4s^{1}.

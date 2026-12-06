@@ -17,7 +17,7 @@ $$
 
 Since $\nu$ and $\lambda$ are inversely related, describing radiation by wavelength and by frequency carries the same information; remember to convert before comparing.
 
-### Worked example 1: red light
+### Worked example 1: sodium's yellow line
 
 Sodium's yellow "D" line has $\lambda=589\ \text{nm}$. Its frequency is
 
@@ -56,7 +56,7 @@ A line spectrum is therefore an atomic fingerprint: it identifies the element ev
 
 ## 4. Hydrogen's lines
 
-Hydrogen is the simplest atom — one electron — and its spectrum is correspondingly the cleanest. In the visible region (the part Balmer analysed first, from data collated around 1885) the lines squeeze closer together as the wavelength decreases, converging towards a limit near $364.6\ \text{nm}$.
+Hydrogen is the simplest atom — one electron — and its spectrum is correspondingly the cleanest. In the visible region — the part Balmer analysed first, from data collated around 1885 — the lines squeeze closer together as the wavelength decreases. They converge towards a limit near $364.6\ \text{nm}$.
 
 ![The visible emission spectrum of hydrogen: four coloured lines with their wavelengths labelled, crowding together towards the violet](https://upload.wikimedia.org/wikipedia/commons/f/fb/Emission_spectrum-H_labeled.svg)
 

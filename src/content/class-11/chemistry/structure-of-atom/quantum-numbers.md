@@ -44,7 +44,7 @@ In hydrogen, even whole shells are degenerate — $E$ depends only on $n$, so 2s
 
 ## 4. The spin quantum number $m_s$
 
-Spectroscopy revealed that even an s electron, with $l=0$ and therefore no orbital angular momentum, splits into two states in a magnetic field. Uhlenbeck and Goudsmit (1925) ascribed this to an intrinsic two-state property, the electron **spin**: $m_s=+\frac12$ or $-\frac12$, with two opposite spin directions — loosely, "up" and "down" — for every orbital. Two electrons can therefore share one orbital, provided their spins oppose. Notice spin is not an output of the Schrödinger equation; it is added to account for a fourth quantised feature of the electron itself.
+So far, $n$, $l$ and $m_l$ describe the orbital's size, shape and orientation. A fourth label is needed for the electron itself. Spectroscopy revealed that even an s electron, with $l=0$ and therefore no orbital angular momentum, splits into two states in a magnetic field. Uhlenbeck and Goudsmit (1925) ascribed this to an intrinsic two-state property, the electron **spin**: $m_s=+\frac12$ or $-\frac12$, with two opposite spin directions — loosely, "up" and "down" — for every orbital. Two electrons can therefore share one orbital, provided their spins oppose. Notice spin is not an output of the Schrödinger equation; it is added to account for a fourth quantised feature of the electron itself.
 
 All four together — $n$, $l$, $m_l$, $m_s$ — name a single electron state, and **no two electrons in one atom may share all four** (Pauli's principle, detailed later).
 

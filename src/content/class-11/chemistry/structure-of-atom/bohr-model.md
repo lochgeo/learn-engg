@@ -46,7 +46,7 @@ $$
 v_{n}=\frac{Z}{n}\times2.18\times10^{6}\ \text{m s}^{-1}.
 $$
 
-Electrons are fast: in hydrogen's ground state (the lowest orbit, $n=1$) about 1% of the speed of light. Notice this is where the model must eventually fail — speed and position together would pin the electron down completely, which the uncertainty principle (later in this chapter) forbids. Bohr's model pre-dates that principle and ignores it.
+Electrons are fast: in hydrogen's ground state (the lowest orbit, $n=1$) the electron moves at about 1% of the speed of light. Notice this is where the model must eventually fail — speed and position together would pin the electron down completely, which the uncertainty principle (later in this chapter) forbids. Bohr's model pre-dates that principle and ignores it.
 
 ## 4. The orbit energy
 

@@ -63,7 +63,7 @@ $$
 V_0=\frac{h\nu-W_0}{e}.
 $$
 
-Varying the light's frequency and reading the frequency where the current just dies maps out $\nu_0$; more precisely, plotting $V_0$ against $\nu$ gives a straight line of slope $h/e$ — Millikan used exactly this to measure $h$ and check Einstein's formula.
+Varying the light's frequency and reading the frequency where the current just dies maps out $\nu_0$. More precisely, plotting $V_0$ against $\nu$ gives a straight line of slope $h/e$ — Millikan used exactly this to measure $h$ and check Einstein's formula.
 
 ## 4. The photon
 

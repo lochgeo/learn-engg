@@ -15,6 +15,8 @@ Close each lesson before practising it, and redo its "Try it yourself" items fro
 
 ## Which tool do I reach for?
 
+Use the clue in the left column to pick the tool; the right column gives the relation to write first.
+
 | Clue in the question | Start with |
 | --- | --- |
 | Wavelength and frequency of radiation interchanged | $c=\nu\lambda=3.00\times10^{8}\ \text{m s}^{-1}$ |

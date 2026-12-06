@@ -1,6 +1,6 @@
 ## If light can be a particle, can matter be a wave?
 
-By 1924 physics had a split personality about light: interference and the previous module's photoelectric effect had shown decisively that radiation is *both* a wave and a stream of photons. Louis de Broglie turned the logic around. If waves can masquerade as particles, then the universe's particles — electrons, atoms, you — should also have a wave side. He asked what wavelength a particle of momentum $p=mv$ ought to have, and answered that it should mirror the photon's relation $p=h/\lambda$:
+By 1924 physics had a split personality about light: interference experiments and the photoelectric effect of the previous module had shown decisively that radiation is *both* a wave and a stream of photons. Louis de Broglie turned the logic around. If waves can masquerade as particles, then the universe's particles — electrons, atoms, you — should also have a wave side. He asked what wavelength a particle of momentum $p=mv$ ought to have, and answered that it should mirror the photon's relation $p=h/\lambda$:
 
 $$
 \lambda=\frac{h}{p}=\frac{h}{mv}.

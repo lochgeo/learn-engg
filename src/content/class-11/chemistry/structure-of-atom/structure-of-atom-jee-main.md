@@ -2,7 +2,7 @@
 
 This is a **50-minute, no-notes** paper on the whole Structure of Atom chapter. Attempt it only after finishing the seven concept modules and the mastery check. Spend roughly **15 minutes on Section A, 15 on Section B, 10 on Section C and 10 on Section D**. Mark anything still alive after 90 seconds and move on — every question here has a short solution, and dragging is how papers die.
 
-Before each equation, name the tool: wave relation, Rydberg formula, photoelectric balance, Bohr scaling, de Broglie, uncertainty, or the configuration rules. Writing the tool down is half the marking scheme.
+Before each equation, name the tool: wave relation, Rydberg formula, photoelectric balance, Bohr scaling, de Broglie, uncertainty, or the configuration rules. Writing the tool down is half the marking scheme. If a question stalls, the "Which tool do I reach for?" table in the previous module is the fastest way back in.
 
 ## Constants and conditions sheet
 
