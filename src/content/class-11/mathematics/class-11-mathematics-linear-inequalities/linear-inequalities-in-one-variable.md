@@ -22,7 +22,7 @@ If $a=0$ the expression is no longer linear: the inequality reduces to a stateme
 
 ## 2. Unknowns on both sides
 
-Collect the variable terms first:
+When $x$ appears on both sides, collect the variable terms first:
 
 $$ax+b\le cx+d\iff (a-c)x\le d-b.$$
 
@@ -34,7 +34,7 @@ The boundary $x=4$ is excluded because the inequality is strict. Substituting $x
 
 ## 3. Rational inequalities that reduce to linear ones
 
-An inequality such as $\dfrac{2x-1}{x+3}\le 1$ is not linear as written, but becomes linear after rearrangement. The golden rule is: **never multiply by an expression whose sign you do not know**. Instead, bring everything to one side and combine into a single fraction:
+Some inequalities are not linear as written but become linear after rearrangement. Take $\dfrac{2x-1}{x+3}\le 1$. The golden rule is: **never multiply by an expression whose sign you do not know**. Instead, bring everything to one side and combine into a single fraction:
 
 $$\frac{2x-1}{x+3}\le 1\iff\frac{(2x-1)-(x+3)}{x+3}\le 0\iff\frac{x-4}{x+3}\le 0.$$
 

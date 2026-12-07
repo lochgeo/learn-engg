@@ -34,7 +34,7 @@ Regions may be **bounded**, forming a polygon, or **unbounded**, stretching away
 
 ## 3. Worked example: find and check the region
 
-Solve the four-inequality system written above and identify its vertices.
+We now apply the test-point method to the system from Section 2 and identify its vertices.
 
 **Line 1, $x+y=4$.** It passes through $(4,0)$ and $(0,4)$. The origin gives $0\le 4$, true, so shade the side containing the origin — below and to the left of the line. The boundary is solid.
 

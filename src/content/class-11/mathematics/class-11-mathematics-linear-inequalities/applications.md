@@ -16,7 +16,7 @@ Then name the variables with their units: "let $t$ be the third-test score, out 
 
 ## 2. One-variable pattern: a bounded number
 
-Twice a number plus $5$ is at least $13$ but less than $25$. Find the possible integers.
+Start with the simplest shape: one quantity trapped between two limits. Twice a number plus $5$ is at least $13$ but less than $25$. Find the possible integers.
 
 Let the number be $x$. The sentence becomes the chain
 
@@ -28,7 +28,7 @@ Subtract $5$: $8\le 2x<20$. Divide by $2>0$: $4\le x<10$. Since $x$ must be an i
 
 ## 3. One-variable pattern: an average requirement
 
-A student scores $42$ and $58$ in two tests, each out of $100$. What is the lowest third-test score that gives an average of at least $55$?
+Averages are the most common exam version of the same idea. A student scores $42$ and $58$ in two tests, each out of $100$. What is the lowest third-test score that gives an average of at least $55$?
 
 Let the third score be $t$. Then
 

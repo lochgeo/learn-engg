@@ -1,6 +1,6 @@
 ## Your study plan for this chapter
 
-Linear inequalities is a set of small tools that combine: order rules, interval notation, algebraic solution, half-plane graphs and translation from words. A focused first pass takes about **1 hour 45 minutes**, plus a short break.
+Linear inequalities form a set of small tools that combine: order rules, interval notation, algebraic solution, half-plane graphs and translation from words. A focused first pass takes about **1 hour 45 minutes**, plus a short break.
 
 1. **Inequalities and the number line** — 20 min
 2. **Linear inequalities in one variable** — 20 min
@@ -49,7 +49,7 @@ $3x\ge 12$, so $x\ge 4$, that is $[4,\infty)$. Check: at $x=4$ both sides are $1
 
 </details>
 
-### 3. A negative denominator constant
+### 3. A leading negative sign
 
 Solve $-\dfrac{2x-1}{3}>4$.
 

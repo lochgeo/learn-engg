@@ -26,6 +26,8 @@ If an interval keeps the endpoint that a strict inequality excludes, redo the br
 
 ## Section A — 10 rapid MCQs
 
+Ten single-step checks follow; aim to finish each in under a minute.
+
 ### 1. A compound bound
 
 If $-3<2x+1\le 7$, the solution set is:
@@ -177,6 +179,8 @@ The number of integer solutions of $1\le\dfrac{x+2}{3}<4$ is:
 </details>
 
 ## Section B — 5 numerical-value questions
+
+These five have no options, so the full method must be written out.
 
 ### 11. The smallest integer
 

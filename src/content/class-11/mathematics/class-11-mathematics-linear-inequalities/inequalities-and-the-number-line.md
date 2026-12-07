@@ -10,7 +10,7 @@ For real numbers $a$ and $b$,
 
 $$a<b\iff b-a>0,\qquad a>b\iff a-b>0.$$
 
-Exactly one of $a<b$, $a=b$ or $a>b$ holds (trichotomy), and $a<b$ together with $b<c$ implies $a<c$ (transitivity). These are properties of the real numbers as an **ordered field**; they are what make inequality manipulation valid.
+Exactly one of $a<b$, $a=b$ or $a>b$ holds (trichotomy), so any two reals are comparable, and $a<b$ together with $b<c$ implies $a<c$ (transitivity), so comparisons can be chained. These are properties of the real numbers as an **ordered field**; they are what make inequality manipulation valid.
 
 Two order-preserving rules follow directly from what "positive" means:
 
@@ -44,6 +44,8 @@ A round bracket means the endpoint is not a solution, a square bracket means it 
 
 ## 3. Two relations worth deriving
 
+Two derived rules come up often enough to be worth stating on their own.
+
 **Reciprocals.** If $a$ and $b$ have the same sign and $a<b$, then $\dfrac1b<\dfrac1a$. Indeed $ab>0$, so dividing $a<b$ by $ab$ gives $\dfrac1b<\dfrac1a$. The "same sign" condition is essential: from $-1<2$ we get $\frac12>-1$, not $\frac12<-1$.
 
 **Squares.** Since $\sqrt{x^2}=|x|$ and squaring is increasing on non-negative numbers,
@@ -54,7 +56,7 @@ This is not the same as $x<k$. For example, $x^2<9$ keeps $-4$ out but also keep
 
 ## 4. A fully worked compound inequality
 
-Solve $-5\le 3-2x<7$ and write the solution as an interval.
+Here the earlier rules all appear in one problem. Solve $-5\le 3-2x<7$ and write the solution as an interval.
 
 The chain means two conditions at once: $-5\le 3-2x$ **and** $3-2x<7$. Subtract $3$ from every part:
 
