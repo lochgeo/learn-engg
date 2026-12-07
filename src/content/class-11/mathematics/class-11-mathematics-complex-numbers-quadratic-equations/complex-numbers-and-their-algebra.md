@@ -2,7 +2,7 @@
 
 The equation $x^2+1=0$ has no solution among the real numbers, because $x^2\ge 0$ for every real $x$. Yet the same equation appears whenever we ask every polynomial to have roots, and refusing it would leave whole families of equations unsolved. Extending the reals by a single new number $i$ with $i^2=-1$ resolves this: $x^2+1=0$ now has the two solutions $x=\pm i$.
 
-The extension is not a trick. It gives every quadratic two roots, produces the roots of unity used throughout engineering, and turns a rotation into a multiplication. We begin with the arithmetic.
+The extension is not a trick. It gives every quadratic two roots, produces the roots of unity used throughout engineering, and turns a rotation into a multiplication. We begin with the arithmetic, building it one operation at a time.
 
 ## 1. Defining a complex number
 
@@ -46,7 +46,7 @@ Hence, for any integer $n$, $i^{4n}=1$, $i^{4n+1}=i$, $i^{4n+2}=-1$ and $i^{4n+3
 
 ## 4. The complex conjugate
 
-For $z=a+ib$, the **conjugate** is $\bar z=a-ib$: the sign of the imaginary part flips. Geometrically this is a reflection in the real axis. Directly from the definition,
+The conjugate is the next tool, and unlike the power cycle it applies to every complex number. For $z=a+ib$, the **conjugate** is $\bar z=a-ib$: the sign of the imaginary part flips. Geometrically this is a reflection in the real axis. Directly from the definition,
 
 $$z+\bar z=2a,\qquad z-\bar z=2ib,\qquad \overline{\bar z}=z,$$
 

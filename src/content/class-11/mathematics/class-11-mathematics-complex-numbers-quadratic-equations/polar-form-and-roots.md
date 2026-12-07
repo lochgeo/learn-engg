@@ -8,7 +8,7 @@ From the previous module, a number with modulus $r$ and argument $\theta$ satisf
 
 $$z=r(\cos\theta+i\sin\theta),\qquad \text{written } r\,\mathrm{cis}\,\theta.$$
 
-Here $r=|z|\ge0$ and $\theta$ is any argument of $z$. For example,
+Here $\mathrm{cis}\,\theta$ abbreviates $\cos\theta+i\sin\theta$, $r=|z|\ge0$, and $\theta$ is any argument of $z$. For example,
 
 $$1+i=\sqrt2\left(\cos\frac\pi4+i\sin\frac\pi4\right)=\sqrt2\,\mathrm{cis}\,\frac\pi4,$$
 
@@ -47,7 +47,7 @@ For $n=0$ both sides are $1$; for negative $n$ use the reciprocal and $\cos(-x)=
 
 ## 4. Finding all $n$th roots
 
-We want every $w$ with $w^n=z$. Write $z=r\,\mathrm{cis}\,\theta$ and $w=\rho\,\mathrm{cis}\,\phi$. Then
+De Moivre raises a number to a power; finding roots asks the reverse question. We want every $w$ with $w^n=z$. Write $z=r\,\mathrm{cis}\,\theta$ and $w=\rho\,\mathrm{cis}\,\phi$. Then
 
 $$\rho^n=r\quad\Rightarrow\quad \rho=r^{1/n},$$
 

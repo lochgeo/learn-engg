@@ -24,7 +24,7 @@ The quantity under the root is the **discriminant** $D=b^2-4ac$. Every question 
 
 ## 2. The three cases
 
-Assume from here that $a,b,c$ are real and $a\ne0$.
+The sign of $D$ sorts the roots into three cases. Assume from here that $a,b,c$ are real and $a\ne0$.
 
 | Discriminant | Roots |
 | --- | --- |
@@ -32,7 +32,9 @@ Assume from here that $a,b,c$ are real and $a\ne0$.
 | $D=0$ | Two equal real roots $x=-\dfrac{b}{2a}$ |
 | $D<0$ | Two non-real roots $\dfrac{-b\pm i\sqrt{-D}}{2a}$, a conjugate pair |
 
-When $a,b,c$ are rational, a positive $D$ that is a perfect square gives rational roots; a positive $D$ that is not a perfect square gives a pair of conjugate irrational surds $p\pm\sqrt q$. The key structural fact is that for real coefficients, non-real roots always arrive in **conjugate pairs**: if $p+iq$ is a root, so is $p-iq$.
+When $a,b,c$ are rational, a positive $D$ that is a perfect square gives rational roots; a positive $D$ that is not a perfect square gives a pair of conjugate irrational surds $p\pm\sqrt q$.
+
+The key structural fact is that for real coefficients, non-real roots always arrive in **conjugate pairs**: if $p+iq$ is a root, so is $p-iq$.
 
 ## 3. Sum and product of roots
 

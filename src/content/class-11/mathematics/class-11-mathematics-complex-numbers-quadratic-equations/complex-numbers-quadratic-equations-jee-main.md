@@ -2,7 +2,7 @@
 
 This is a **50-minute, no-notes** paper for after you have finished the chapter lessons. Spend about 15 minutes on Section A, 15 on Section B, 10 on Section C and 10 on Section D. Mark any question still open after 90 seconds and move on; a quick return later often solves it.
 
-The goal is not only an answer. Before writing anything, name the tool: Cartesian algebra, modulus and argument, polar form, de Moivre, roots of unity, or the discriminant. Check every computed root with $\alpha+\beta$ and $\alpha\beta$, and every argument against its quadrant.
+The goal is not only an answer. Before writing anything, name the tool: Cartesian algebra, modulus and argument, polar form, de Moivre, roots of unity, or the discriminant. Check every computed root with $\alpha+\beta$ and $\alpha\beta$, and every argument against its quadrant. If a tool is unclear, the formula sheet below is the place to check it before starting the clock.
 
 ## Formula and conditions sheet
 

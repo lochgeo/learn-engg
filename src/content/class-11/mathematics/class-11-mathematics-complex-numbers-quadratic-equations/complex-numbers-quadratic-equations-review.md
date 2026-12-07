@@ -15,6 +15,8 @@ Once you can solve these tools one at a time, use the optional **JEE Main timed 
 
 ## First choose the tool
 
+Most lost marks in this chapter come from starting with the wrong form. Use the table below as a lookup when a question's first move is not obvious.
+
 | Clue in the question | Start with |
 | --- | --- |
 | Add, subtract or multiply two numbers in $a+ib$ form | Cartesian algebra; use $i^2=-1$ |

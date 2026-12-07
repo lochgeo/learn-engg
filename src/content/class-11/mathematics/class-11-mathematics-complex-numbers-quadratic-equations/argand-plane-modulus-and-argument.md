@@ -36,7 +36,7 @@ Thus $|z-2-i|=3$ describes a circle of radius $3$ centred at $2+i$; the equation
 
 ## 3. Argument: direction from the origin
 
-Let $r=|z|$ and let $\theta$ be the angle measured anticlockwise from the positive real axis to the line $Oz$. Then
+Let $r=|z|$ and let $\theta$ be the angle measured anticlockwise from the positive real axis to the line $Oz$, where $O$ is the origin. Then
 
 $$a=r\cos\theta,\qquad b=r\sin\theta,$$
 
@@ -60,6 +60,8 @@ but this equation fixes only the reference angle, not the quadrant. The quadrant
 Points on the axes are handled directly: positive real axis $0$, positive imaginary axis $\pi/2$, negative real axis $\pi$, negative imaginary axis $-\pi/2$. The argument of $z=0$ is undefined.
 
 ## 4. Worked examples with numbers
+
+The procedure is easier to trust once it has been run on a few actual numbers.
 
 **Example 1 — modulus and argument.** Take $z=-\sqrt3+i$. Here $a=-\sqrt3<0$ and $b=1>0$, so the point lies in quadrant II.
 

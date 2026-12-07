@@ -52,11 +52,13 @@ This works only for a **finite** sum: $|i|=1$, so an infinite geometric series i
 
 ## 4. Complex numbers as rotations
 
-Multiplication by $i$ sends $a+ib$ to
+The algebra above has a geometric twin: multiplication by a unit complex number is a rotation. Multiplication by $i$ sends $a+ib$ to
 
 $$i(a+ib)=ia+i^2b=-b+ia,$$
 
-so the point $(a,b)$ moves to $(-b,a)$: a rotation by $90^\circ$ anticlockwise about the origin, with no change in modulus. More generally, multiplying by $\mathrm{cis}\,\phi$ rotates through $\phi$ and multiplies the distance from the origin by $1$. Combined with the modulus interpretation of $|z_1-z_2|$, this turns many geometry statements into short algebraic manipulations: $|z-z_0|=r$ is a circle, and a rotation about $z_0$ is $z\mapsto z_0+(z-z_0)\mathrm{cis}\,\phi$.
+so the point $(a,b)$ moves to $(-b,a)$: a rotation by $90^\circ$ anticlockwise about the origin, with no change in modulus.
+
+More generally, multiplying by $\mathrm{cis}\,\phi$ rotates through $\phi$ and multiplies the distance from the origin by $1$. Combined with the modulus interpretation of $|z_1-z_2|$, this turns many geometry statements into short algebraic manipulations: $|z-z_0|=r$ is a circle, and a rotation about $z_0$ is $z\mapsto z_0+(z-z_0)\mathrm{cis}\,\phi$.
 
 ## 5. Worked examples
 
