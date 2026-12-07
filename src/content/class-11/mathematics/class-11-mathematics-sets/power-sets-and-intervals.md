@@ -47,7 +47,9 @@ $$
 [1,3]\cup[2,4]=[1,4],\qquad [1,3]\cap[2,4]=[2,3],\qquad [1,3]\cap[4,5]=\emptyset.
 $$
 
-Two intervals that merely touch at one included point do overlap there. Thus $[1,2]\cup(2,3]=[1,3]$, because $2$ belongs to the first interval and every number above $2$ up to $3$ belongs to the second. By contrast $(1,2)\cup(2,3)$ is *not* a single interval, because the point $2$ is missing. Complements are taken in $\mathbb{R}$ unless another universe is stated:
+Two intervals that merely touch at one included point do overlap there. Thus $[1,2]\cup(2,3]=[1,3]$, because $2$ belongs to the first interval and every number above $2$ up to $3$ belongs to the second. By contrast $(1,2)\cup(2,3)$ is *not* a single interval, because the point $2$ is missing.
+
+Complements are taken in $\mathbb{R}$ unless another universe is stated:
 
 $$
 [a,b]'=(-\infty,a)\cup(b,\infty).

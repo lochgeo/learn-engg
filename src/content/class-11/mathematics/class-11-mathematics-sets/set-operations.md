@@ -2,6 +2,8 @@
 
 A registration list holds every student; the cricket team holds some of them. To ask "who is in both?" or "who is in neither?" we need operations that build new sets from old ones. Each operation is defined by a membership test, so every law below can be checked by asking whether a given object passes the test.
 
+The lesson moves from those four operations to the laws they obey, then to the counting rule that stops an overlap being counted twice.
+
 Throughout this lesson, $A$, $B$ and $C$ are subsets of a stated universal set $U$.
 
 ## 1. The four basic operations
@@ -80,7 +82,7 @@ The same logic extends to complements: $n(A')=n(U)-n(A)$, so the two parts $A$ a
 
 ## 4. Worked example
 
-In a year group of $60$ students, $35$ study mathematics, $25$ study physics, and $10$ study both.
+A typical survey problem shows the rule at work. In a year group of $60$ students, $35$ study mathematics, $25$ study physics, and $10$ study both.
 
 - At least one subject: $n(M\cup P)=35+25-10=50$.
 - Neither subject: $60-50=10$.

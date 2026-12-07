@@ -55,7 +55,7 @@ The first subtracts the extra contributions of the double and triple regions; th
 
 ## 3. Worked example
 
-A survey of $100$ students records drinks liked: $50$ like tea ($T$), $40$ like coffee ($C$), $30$ like juice ($J$); $20$ like tea and coffee, $15$ like coffee and juice, $10$ like tea and juice; $5$ like all three.
+Here is the full method on a survey. A survey of $100$ students records drinks liked: $50$ like tea ($T$), $40$ like coffee ($C$), $30$ like juice ($J$); $20$ like tea and coffee, $15$ like coffee and juice, $10$ like tea and juice; $5$ like all three.
 
 Using inclusion–exclusion:
 

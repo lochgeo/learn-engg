@@ -17,6 +17,8 @@ The optional **JEE Main timed practice** module is a $50$-minute mixed paper. Sa
 
 ## First choose the tool
 
+Most marks are lost before any calculation starts, by reaching for the wrong tool. The table below matches the wording of a question to the method it wants.
+
 | Clue in the question | Reach for |
 | --- | --- |
 | "Write in roster / set-builder form" | Membership test: list members or state the rule. |

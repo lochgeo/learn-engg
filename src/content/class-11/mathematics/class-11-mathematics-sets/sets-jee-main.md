@@ -286,6 +286,8 @@ $A\cap B=\{3\}$, so the sets are not disjoint. $A\cup B=\{1,2,3,4,5\}$ has five 
 
 ## Review by error, not by score
 
+Use the score only as a signal. Find each missed question in the left column and follow the row to your next step.
+
 | If you missed… | Revisit | Then retry |
 | --- | --- | --- |
 | 1, 2, 17 | Sets, notation and types of sets | Say whether each symbol compares elements or sets. |

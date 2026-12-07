@@ -2,6 +2,8 @@
 
 Ask someone to list "the good books in the library" and you will get an argument; ask for "the books with exactly 200 pages" and you will get a definite list. A **set** is a well-defined collection of distinct objects: for any candidate, the membership question has a clear yes-or-no answer. That one requirement turns a loose grouping into an object we can count, compare and combine.
 
+This lesson builds the language for doing exactly that: how to write a set down, how to test membership, and how to count its subsets.
+
 Sets are named with capital letters and their members with small letters. If $x$ belongs to $A$ we write $x \in A$; if not, $x \notin A$. The collection with no members is the **empty set**, written $\emptyset$ or $\{\}$. A set with one member, such as $\{5\}$, is a **singleton**.
 
 ## 1. Two ways to describe a set
@@ -28,7 +30,9 @@ $$
 
 Two sets are **equal**, $A=B$, exactly when $A\subseteq B$ and $B\subseteq A$; that is, they contain the same elements. If $A\subseteq B$ but $A\ne B$, we call $A$ a **proper subset** and write $A\subset B$.
 
-Two useful facts follow straight from the definition. The empty set is a subset of every set, $\emptyset\subseteq A$ for all $A$, because there is no element of $\emptyset$ that could fail the test. Every set is a subset of itself, $A\subseteq A$. Sets with the same number of elements are called **equivalent**; equal sets are always equivalent, but equivalent sets need not be equal, since $\{1,2\}$ and $\{3,4\}$ have the same size and different members.
+Two useful facts follow straight from the definition. The empty set is a subset of every set, $\emptyset\subseteq A$ for all $A$, because there is no element of $\emptyset$ that could fail the test. Every set is a subset of itself, $A\subseteq A$.
+
+Sets with the same number of elements are called **equivalent**; equal sets are always equivalent, but equivalent sets need not be equal, since $\{1,2\}$ and $\{3,4\}$ have the same size and different members.
 
 When every set under discussion is drawn from one fixed collection, that collection is the **universal set** $U$. It changes from problem to problem and must be stated before a complement is taken.
 
