@@ -65,7 +65,7 @@ $$
 \tan 2A=\frac{2\tan A}{1-\tan^2A}.
 $$
 
-The three equivalent forms of $\cos2A$ are all worth knowing: choose the one that matches the other functions in the problem. If sine appears, use $1-2\sin^2A$; if cosine appears, use $2\cos^2A-1$; if you need symmetry, use $\cos^2A-\sin^2A$.
+The three equivalent forms of $\cos2A$ are all worth knowing: choose the one that matches the other functions in the problem. If sine appears, use $1-2\sin^2A$; if cosine appears, use $2\cos^2A-1$; if you need the symmetric form, use $\cos^2A-\sin^2A$.
 
 Replacing $2A$ by $x$ gives the **half-angle formulae**:
 
@@ -82,7 +82,9 @@ $$
 
 ## 4. Product-to-sum and sum-to-product
 
-Writing the addition formulae for $\sin(X+Y)$ and $\sin(X-Y)$ and adding them cancels the $\cos X\sin Y$ terms, leaving $2\sin X\cos Y$. Now put $C=X+Y$ and $D=X-Y$, so $X=\frac{C+D}{2}$ and $Y=\frac{C-D}{2}$. This gives the **sum-to-product** identities:
+Writing the addition formulae for $\sin(X+Y)$ and $\sin(X-Y)$ and adding them cancels the $\cos X\sin Y$ terms, leaving $2\sin X\cos Y$.
+
+Now put $C=X+Y$ and $D=X-Y$, so $X=\frac{C+D}{2}$ and $Y=\frac{C-D}{2}$. This gives the **sum-to-product** identities:
 
 $$
 \sin C+\sin D=2\sin\frac{C+D}{2}\cos\frac{C-D}{2},

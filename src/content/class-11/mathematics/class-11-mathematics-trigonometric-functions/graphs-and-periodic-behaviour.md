@@ -35,7 +35,7 @@ For $y=\cos x$ the same interval gives:
 | --- | --- | --- | --- | --- | --- |
 | $\cos x$ | $1$ | $0$ | $-1$ | $0$ | $1$ |
 
-Cosine begins at its maximum. Its graph is exactly the sine graph shifted left by $\pi/2$, because $\cos x=\sin\!\left(x+\frac\pi2\right)$. It has the same domain, range $[-1,1]$, amplitude $1$ and period $2\pi$, but it is symmetric about the $y$-axis: cosine is even, $\cos(-x)=\cos x$. The maximum–minimum gap is still $2$, so its amplitude is also $1$.
+Cosine, by contrast, begins at its maximum. Its graph is exactly the sine graph shifted left by $\pi/2$, because $\cos x=\sin\!\left(x+\frac\pi2\right)$. It has the same domain, range $[-1,1]$, amplitude $1$ and period $2\pi$, but it is symmetric about the $y$-axis: cosine is even, $\cos(-x)=\cos x$. The maximum–minimum gap is still $2$, so its amplitude is also $1$.
 
 ## 4. The tangent graph
 
@@ -66,7 +66,7 @@ and each constant has a specific geometric job:
 | $-\dfrac{c}{b}$ | phase shift | positive means a shift to the right |
 | $d$ | vertical shift | the midline is $y=d$ |
 
-To read the phase shift, factor out $b$: $bx+c=b\!\left(x+\frac cb\right)=b\!\left(x-\left(-\frac cb\right)\right)$. The horizontal shift is therefore $-\frac cb$, not $-\frac{c}{b}$ multiplied by $b$ again. The range becomes $[d-|a|,\ d+|a|]$. A cosine form $y=a\cos(bx+c)+d$ obeys exactly the same rules.
+To read the phase shift, factor out $b$: $bx+c=b\!\left(x+\frac cb\right)=b\!\left(x-\left(-\frac cb\right)\right)$. The horizontal shift is therefore $-\frac cb$; do not multiply by $b$ a second time. The range becomes $[d-|a|,\ d+|a|]$. A cosine form $y=a\cos(bx+c)+d$ obeys exactly the same rules.
 
 ## 6. Worked example: reading a transformed wave
 
@@ -90,6 +90,8 @@ A very common error is to say the period of $\sin(2x)$ is $2\pi\cdot2=4\pi$. Str
 </learning-block>
 
 ## 7. Reading a graph back to a formula
+
+So far we have gone from formula to graph. The reverse direction uses the same four constants.
 
 Given a sinusoidal graph, work in this order: read the midline $d$ as the average of the maximum and minimum; read $a$ as half their difference; measure the horizontal length of one complete wave to get $\dfrac{2\pi}{|b|}$ and hence $|b|$; then locate a convenient crossing or peak to fix the phase shift and the sign of $a$. The same information can be written with sine or cosine — both are correct if they generate the same curve.
 

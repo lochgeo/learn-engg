@@ -4,7 +4,9 @@ Solve $\sin x=\frac12$ and you might write $x=30^\circ$. But the unit circle has
 
 ## 1. Principal and general solutions
 
-A **principal solution** is one convenient solution, usually chosen in a standard interval: $\sin^{-1}a$ lies in $\left[-\frac\pi2,\frac\pi2\right]$, $\cos^{-1}a$ in $[0,\pi]$ and $\tan^{-1}a$ in $\left(-\frac\pi2,\frac\pi2\right)$. The notation here simply names that principal angle; its full theory comes later. A **general solution** lists every real $x$ satisfying the equation, using an integer parameter $n$.
+A **principal solution** is one convenient solution, usually chosen in a standard interval: $\sin^{-1}a$ lies in $\left[-\frac\pi2,\frac\pi2\right]$, $\cos^{-1}a$ in $[0,\pi]$ and $\tan^{-1}a$ in $\left(-\frac\pi2,\frac\pi2\right)$. The notation here simply names that principal angle; its full theory comes later.
+
+A **general solution** lists every real $x$ satisfying the equation, using an integer parameter $n$.
 
 If $\sin x=a$ and $\alpha$ is the principal angle with $\sin\alpha=a$, then $\sin x=\sin\alpha$. The two terminal points with height $a$ are $x=\alpha$ and $x=\pi-\alpha$ (modulo $2\pi$). Adding whole turns gives
 
@@ -46,7 +48,9 @@ If $|a|>1$, the equations $\sin x=a$ and $\cos x=a$ have **no real solution**, b
 
 ## 3. Equations for $\sin kx$, $\cos kx$ and $\tan kx$
 
-When the argument is a multiple of $x$, first solve for the whole argument, then divide by $k$. If $\sin 2x=a$, then $2x=n\pi+(-1)^n\alpha$, so $x=\frac{n\pi}{2}+\frac{(-1)^n\alpha}{2}$. The same principle applies to $3x$, $\frac x2$, or any linear argument $kx+c$: isolate $kx+c$, write its general solution, then solve for $x$. Do not divide the final formula by $k$ twice.
+When the argument is a multiple of $x$, first solve for the whole argument, then divide by $k$. If $\sin 2x=a$, then $2x=n\pi+(-1)^n\alpha$, so $x=\frac{n\pi}{2}+\frac{(-1)^n\alpha}{2}$.
+
+The same principle applies to $3x$, $\frac x2$, or any linear argument $kx+c$: isolate $kx+c$, write its general solution, then solve for $x$. Do not divide the final formula by $k$ twice.
 
 ## 4. Worked example: a restricted interval
 

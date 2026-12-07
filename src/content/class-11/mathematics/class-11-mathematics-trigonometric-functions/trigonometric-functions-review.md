@@ -11,7 +11,7 @@ This chapter is a set of connected tools, not one formula to memorise. A focused
 
 After each lesson, close the explanation and try its questions from a blank page. Mark it complete only when you can explain why the method applies, not merely because you recognised the answer. Take a five-minute break before the mastery check.
 
-Once you can solve these tools one at a time, use the optional **JEE Main timed practice** module for a $50$-minute mixed paper. Its value lies in choosing the right tool under pressure.
+Once you can solve these tools one at a time, use the optional **JEE Main timed practice** module for a $50$-minute mixed paper. Its value lies in choosing the right tool under pressure, when no one tells you which one to use.
 
 ## First choose the tool
 
@@ -32,7 +32,7 @@ Once you can solve these tools one at a time, use the optional **JEE Main timed 
 
 ## Mastery check
 
-Try each question without looking at the answer. Take angles in radians unless a degree symbol is shown.
+The ten questions below each target a different tool, so work through them in order. Try each one without looking at the answer. Take angles in radians unless a degree symbol is shown.
 
 ### 1. Convert and evaluate
 

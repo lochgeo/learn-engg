@@ -302,7 +302,7 @@ Choose the combination of correct statements.
 
 <details><summary>Answer</summary>
 
-**B.** Statement (i) is false: sine is not additive. Testing $A=B=30^\circ$ gives $\sin60^\circ\approx0.866$ on the left but $\sin30^\circ+\sin30^\circ=1$ on the right. Statements (ii), (iii) and (iv) are standard double-angle, tangent-difference and sum-to-product identities respectively, so B is the correct combination.
+**B.** Statement 1 is false: sine is not additive. Testing $A=B=30^\circ$ gives $\sin60^\circ\approx0.866$ on the left but $\sin30^\circ+\sin30^\circ=1$ on the right. Statements 2, 3 and 4 are standard double-angle, tangent-difference and sum-to-product identities respectively, so B is the correct combination.
 
 </details>
 

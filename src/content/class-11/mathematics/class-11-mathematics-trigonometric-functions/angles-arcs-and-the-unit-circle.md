@@ -1,6 +1,6 @@
 ## Angles measured by distance travelled
 
-Why do mathematicians prefer radians to degrees? Because the formula connecting an angle to the arc it cuts off becomes clean. Imagine a circle of radius $r$. Walk a distance $s$ along its rim (the arc). The angle $\theta$ you have swept out at the centre is defined by
+This lesson builds the vocabulary for the whole chapter: how we measure angles, and how sine and cosine are read straight off a circle. Why do mathematicians prefer radians to degrees? Because the formula connecting an angle to the arc it cuts off becomes clean. Imagine a circle of radius $r$. Walk a distance $s$ along its rim (the arc). The angle $\theta$ you have swept out at the centre is defined by
 
 $$
 \theta=\frac{s}{r}\quad\Longleftrightarrow\quad s=r\theta.
@@ -63,7 +63,9 @@ The coordinate definition makes the signs automatic. In the first quadrant both 
 
 The order "All–Sine–Tangent–Cosine" is often written **ASTC**. To evaluate, say, $\sin(150^\circ)$: $150^\circ=180^\circ-30^\circ$ lies in quadrant II where sine is positive, and its reference angle is $30^\circ$, so $\sin150^\circ=\sin30^\circ=1/2$.
 
-Two angles are **coterminal** if they differ by a multiple of $2\pi$ (a whole turn), because their terminal points coincide. Thus $\theta$ and $\theta+2k\pi$ have identical sine, cosine and tangent values. For large or negative angles, first add or subtract $2\pi$ until the angle lies in $[0,2\pi)$, then use the reference angle and ASTC. For example $-60^\circ$ is coterminal with $300^\circ$, so $\sin(-60^\circ)=-\sin60^\circ=-\sqrt3/2$, agreeing with the oddness of sine noted earlier.
+Two angles are **coterminal** if they differ by a multiple of $2\pi$ (a whole turn), because their terminal points coincide. Thus $\theta$ and $\theta+2k\pi$ have identical sine, cosine and tangent values.
+
+For large or negative angles, first add or subtract $2\pi$ until the angle lies in $[0,2\pi)$, then use the reference angle and ASTC. For example $-60^\circ$ is coterminal with $300^\circ$, so $\sin(-60^\circ)=-\sin60^\circ=-\sqrt3/2$, agreeing with the oddness of sine noted earlier.
 
 ## 4. A worked example: arc length
 

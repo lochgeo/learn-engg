@@ -31,6 +31,8 @@ $$
 \tan\theta\cdot\cot\theta=1\qquad(\sin\theta\cos\theta\ne0).
 $$
 
+It also tells you that tangent and cotangent are reciprocals wherever both are defined.
+
 ## 3. Two more Pythagorean identities
 
 Divide $\cos^2\theta+\sin^2\theta=1$ through by $\cos^2\theta$ (valid when $\cos\theta\ne0$):
@@ -59,7 +61,7 @@ $$
 \tan\!\left(\frac\pi2-\theta\right)=\cot\theta.
 $$
 
-These explain why $\sin30^\circ=\cos60^\circ$ and why tables of standard angles only need to list half the entries. They also convert between the sine and cosine forms of a equation — for instance $\sin(2x)=\cos x$ becomes $\cos(\frac\pi2-2x)=\cos x$, a form the general solution rules of a later module can handle.
+These explain why $\sin30^\circ=\cos60^\circ$ and why tables of standard angles only need to list half the entries. They also convert between the sine and cosine forms of an equation. For instance, $\sin(2x)=\cos x$ becomes $\cos(\frac\pi2-2x)=\cos x$, a form the general solution rules of a later module can handle.
 
 ## 5. Worked example: recovering the missing ratio
 
