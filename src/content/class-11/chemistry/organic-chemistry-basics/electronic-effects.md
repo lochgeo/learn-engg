@@ -22,6 +22,8 @@ This produces **carbocations** and **carbanions** and is favoured in polar solve
 
 ## 2. The three key intermediates
 
+These two cleavage routes produce three intermediates worth knowing by name: the carbocation, the carbanion and the free radical.
+
 **Carbocation** — carbon with three bonds and a positive charge. It is $sp^2$, planar, and has an empty p orbital, so it is electron-poor (a Lewis acid). Here $1^\circ$, $2^\circ$ and $3^\circ$ mean the charged carbon is bonded to one, two or three other carbons. Stability:
 
 $$

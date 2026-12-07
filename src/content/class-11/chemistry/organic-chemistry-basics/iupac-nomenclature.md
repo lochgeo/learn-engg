@@ -19,7 +19,7 @@ Example: **3-methylbutan-2-ol** = a four-carbon chain (but), all single bonds (a
 
 Apply these steps in order. Each one narrows the choices left by the one before.
 
-1. **Find the parent chain.** It must contain the principal functional group and the maximum number of multiple bonds, and it should be the longest such chain. The chain may bend; it need not be drawn horizontally.
+1. **Find the parent chain.** It must be the longest chain that contains the principal functional group and the maximum number of multiple bonds. The chain may bend; it need not be drawn horizontally.
 2. **Number the parent chain.** Give the principal functional group the lowest possible locant. If there is no principal group, give the multiple bonds the lowest set of locants. Then give the substituents the lowest set.
 3. **Name substituents as prefixes** and list them **alphabetically**. The multiplying prefixes di-, tri- and tetra- are **not** counted when alphabetising, but the substituent name itself is.
 4. **Attach locants.** Separate numbers by commas and numbers from words by hyphens: 2,3-dimethylbutane.
@@ -51,6 +51,8 @@ When several groups are present, only the highest-priority one becomes the suffi
 The carbon of –COOH, –CHO, –COOR, –CONH₂ and –C≡N is always counted as part of the parent chain and is always C1 for that group.
 
 ## 3. Multiple bonds
+
+Multiple bonds change the primary suffix, and the rules for combining them are short.
 
 - One double bond: -ene; two: -diene; three: -triene.
 - One triple bond: -yne; two: -diyne.

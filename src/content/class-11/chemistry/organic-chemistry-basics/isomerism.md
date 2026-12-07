@@ -105,7 +105,7 @@ For $n$ stereocentres with no internal symmetry, the maximum number of stereoiso
 
 ## 4. Counting isomers without missing any
 
-Work in a fixed order:
+Most marks are lost by missing a case rather than by miscalculating one. Work in a fixed order so nothing is skipped:
 
 1. **Skeletons** — straight chain, then one branch, then two branches.
 2. **Positions** — move the functional group or multiple bond along each skeleton.

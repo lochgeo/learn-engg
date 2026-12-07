@@ -19,6 +19,8 @@ A carbon skeleton supplies the shape; functional groups supply the chemistry. Mo
 
 ## 1. Tetravalency, hybridisation and shape
 
+The shapes of organic molecules are set by the directions in which carbon's four bonds point.
+
 A carbon atom has the ground-state configuration $1s^2\,2s^2\,2p^2$. Promotion of one $2s$ electron gives four half-filled orbitals, so carbon can form four covalent bonds. The observed shapes come from mixing (hybridising) the orbitals:
 
 | Hybridisation | Shape | Bond angle | Example | Bonds made |
@@ -40,7 +42,7 @@ A **σ bond** is formed by end-on overlap and allows rotation. A **π bond** is 
   <figcaption>Methane, CH₄. The four hydrogens sit at the corners of a tetrahedron around carbon, not at the corners of a flat cross. The wedge and dash bonds in the drawing are doing the same job as this model: they show that one hydrogen points towards you and another away. <em>Model: Carlos Francisco Cruz Fierro, Wikimedia Commons (CC0).</em></figcaption>
 </figure>
 
-Do not assume that a triple bond is three times as strong as a single bond. The σ framework stays much the same; the extra π bonds are individually weaker, which is why alkenes and alkynes are more reactive than alkanes.
+One caution about the length table: do not assume that a triple bond is three times as strong as a single bond. The σ framework stays much the same; the extra π bonds are individually weaker, which is why alkenes and alkynes are more reactive than alkanes.
 
 ## 2. Three ways to write the same molecule
 
@@ -70,7 +72,7 @@ Name it: the longest chain containing the –OH is five carbons long, so the par
 
 ## 3. Classification and functional groups
 
-Begin with the skeleton, then add the bonding label.
+Classification runs in two steps: begin with the skeleton, then add the bonding label.
 
 Organic compounds are first divided by skeleton:
 

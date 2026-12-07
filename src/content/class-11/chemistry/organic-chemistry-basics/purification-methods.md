@@ -15,6 +15,8 @@ A reaction rarely gives a clean product. Unreacted starting material, solvents, 
 | solute distributed between two immiscible solvents | differential extraction | the solute concentrates in the better solvent |
 | mixture of coloured or UV-visible compounds | chromatography | components move at different rates on a stationary phase |
 
+The sections below take each method in turn and explain the physical difference it exploits.
+
 ## 2. Crystallisation
 
 Crystallisation is the standard choice when the product is a solid and the impurity is not.
