@@ -30,7 +30,7 @@ Compare this with the $2^{n(A)n(B)}$ relations of the previous lesson: functions
 - **Onto (surjective):** every element of $B$ is an image; the range equals the codomain.
 - **Bijective:** both one-one and onto; such a function can be reversed uniquely.
 
-For finite sets, a one-one function needs $n(A)\le n(B)$, and an onto function needs $n(A)\ge n(B)$. When $n(A)=n(B)$, either property forces the other.
+For finite sets, a one-one function needs $n(A)\le n(B)$, and an onto function needs $n(A)\ge n(B)$. When $n(A)=n(B)$, either property forces the other. These inequalities are a fast screen before any counting begins.
 
 ## 3. Reading a graph
 
@@ -39,7 +39,9 @@ The **graph** of $f$ is the set of points $\{(x,f(x)):x$ in the domain$\}$ in th
 - **Vertical line test.** A curve is the graph of a function precisely when no vertical line meets it more than once for an $x$ in the claimed domain. The circle fails; the parabola $y=x^2$ passes.
 - **Horizontal line test.** A function is one-one precisely when no horizontal line meets its graph more than once. The parabola fails this test, which is why $x^2$ on $\mathbb{R}$ is not injective.
 
-Common shapes are worth recognising. The **identity function** $f(x)=x$ has a straight line through the origin. A **constant function** $f(x)=c$ has a horizontal line, one-to-many in inputs but one output overall. The modulus function $|x|$ is a V with its point at the origin; $x^2$ is a parabola with its lowest point at the origin. These shapes return in the lesson on special functions.
+Common shapes are worth recognising. The **identity function** $f(x)=x$ has a straight line through the origin. A **constant function** $f(x)=c$ has a horizontal line, one-to-many in inputs but one output overall.
+
+The modulus function $|x|$ is a V with its point at the origin; $x^2$ is a parabola with its lowest point at the origin. These shapes return in the lesson on special functions.
 
 ### The inverse relation
 

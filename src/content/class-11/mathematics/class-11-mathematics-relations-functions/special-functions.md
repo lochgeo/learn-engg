@@ -31,7 +31,9 @@ $$
 [x]=n\quad\Longleftrightarrow\quad n\le x<n+1,\qquad n\in\mathbb{Z}.
 $$
 
-Its domain is $\mathbb{R}$ and its range is $\mathbb{Z}$. The graph is a staircase: on each interval $[n,n+1)$ the value is the constant $n$, and it jumps at every integer. For instance $[2.7]=2$, $[2]=2$, but $[-2.3]=-3$, because $-2$ is *greater* than $-2.3$ and therefore cannot be the greatest integer below it.
+Its domain is $\mathbb{R}$ and its range is $\mathbb{Z}$. The graph is a staircase: on each interval $[n,n+1)$ the value is the constant $n$, and it jumps at every integer.
+
+For instance $[2.7]=2$, $[2]=2$, but $[-2.3]=-3$, because $-2$ is *greater* than $-2.3$ and therefore cannot be the greatest integer below it.
 
 The related **fractional part** is
 
@@ -78,7 +80,9 @@ $$
 |a|+|b|\ge|a-b|=|(x-1)-(x+2)|=3.
 $$
 
-Equality holds when $a$ and $b$ have opposite signs or one is zero, which happens for $-2\le x\le1$. The least value is therefore $3$, and since $F(x)$ grows without bound as $x\to\pm\infty$ and never dips below $3$, its range is $[3,\infty)$.
+Equality holds when $a$ and $b$ have opposite signs or one is zero, which happens for $-2\le x\le1$.
+
+The least value is therefore $3$, and since $F(x)$ grows without bound as $x\to\pm\infty$ and never dips below $3$, its range is $[3,\infty)$.
 
 **Sanity check.** At $x=0$ we get $|{-1}|+|2|=3$; at $x=1$ we get $0+3=3$; at $x=4$ we get $3+6=9$. Nothing contradicts the minimum.
 

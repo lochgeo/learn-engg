@@ -17,7 +17,9 @@ Apply the conditions simultaneously and intersect the resulting sets. For $h(x)=
 
 ## 2. Finding the range
 
-The **range** is the set of attainable values $y=f(x)$. A reliable algebraic method is to set $y=f(x)$, rearrange into an equation in $x$, and ask for which real $y$ that equation has a real solution with $x$ in the domain. Geometry helps too: the graph's lowest and highest points, or the existence of horizontal asymptotes, often reveal the range immediately.
+The **range** is the set of attainable values $y=f(x)$. A reliable algebraic method is to set $y=f(x)$, rearrange into an equation in $x$, and ask for which real $y$ that equation has a real solution with $x$ in the domain.
+
+Geometry helps too: the graph's lowest and highest points, or the existence of horizontal asymptotes, often reveal the range immediately.
 
 ### Example: a square root of a circle
 
@@ -37,7 +39,9 @@ $$
 (-2)^2-4(y)(y)=4-4y^2\ge0\quad\Longrightarrow\quad y^2\le1.
 $$
 
-Thus $-1\le y\le1$. The endpoints are attained at $x=1$ and $x=-1$, and $y=0$ at $x=0$, so the range is exactly $[-1,1]$. When $y=0$ the equation is linear rather than quadratic, but $x=0$ still solves it; the discriminant test has not lost that case.
+Thus $-1\le y\le1$. The endpoints are attained at $x=1$ and $x=-1$, and $y=0$ at $x=0$, so the range is exactly $[-1,1]$.
+
+When $y=0$ the equation is linear rather than quadratic, but $x=0$ still solves it; the discriminant test has not lost that case.
 
 ## 3. Algebra of functions
 
@@ -81,7 +85,7 @@ For $f\circ g$ we need $x^2-1\ge0$, so its domain is $(-\infty,-1]\cup[1,\infty)
 
 **Sanity check.** At $x=2$, $(f\circ g)(2)=\sqrt3$ while $(g\circ f)(2)=1$; the two functions differ. The simplification $g(f(x))=x-1$ must not be used to enlarge the domain beyond $[0,\infty)$.
 
-A second domain check: with $f(x)=\dfrac1{x-2}$ and $g(x)=\sqrt{x+1}$, the sum has domain $[-1,2)\cup(2,\infty)$, while $f/g$ additionally needs $g(x)\ne0$, excluding $x=-1$: its domain is $(-1,2)\cup(2,\infty)$.
+A second example combines these rules: with $f(x)=\dfrac1{x-2}$ and $g(x)=\sqrt{x+1}$, the sum has domain $[-1,2)\cup(2,\infty)$, while $f/g$ additionally needs $g(x)\ne0$, excluding $x=-1$: its domain is $(-1,2)\cup(2,\infty)$.
 
 <learning-block type="mistake" title="The domain of a composite is not the domain of the simplified formula">
 

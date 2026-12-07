@@ -33,7 +33,7 @@ The optional **JEE Main timed practice** module is a $50$-minute paper. Save it 
 
 ## Mastery check
 
-Try each question before opening its answer. Work on a separate sheet and write the domain wherever a formula appears.
+Try each question before opening its answer. The ten questions follow the lesson order, so a wrong answer points straight to the module worth revisiting. Work on a separate sheet and write the domain wherever a formula appears.
 
 ### 1. Counting pairs and relations
 

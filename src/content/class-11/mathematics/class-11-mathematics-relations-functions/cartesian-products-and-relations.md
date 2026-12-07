@@ -59,7 +59,7 @@ $$
 
 ### Relations defined by a rule
 
-The relation $R=\{(x,y)\in\mathbb{R}^2:y=x^2\}$ has domain $\mathbb{R}$, because every real $x$ produces a pair, and range $[0,\infty)$, because a square is never negative. The rule picks out one curve from the whole plane. A different rule, $x^2+y^2=4$, picks out a circle; its domain and range are both $[-2,2]$.
+Most relations in practice are given by a rule rather than by listing pairs. The relation $R=\{(x,y)\in\mathbb{R}^2:y=x^2\}$ has domain $\mathbb{R}$, because every real $x$ produces a pair, and range $[0,\infty)$, because a square is never negative. The rule picks out one curve from the whole plane. A different rule, $x^2+y^2=4$, picks out a circle; its domain and range are both $[-2,2]$.
 
 ## 4. Reflexive, symmetric and transitive
 
@@ -69,7 +69,9 @@ For a relation $R$ on a set $A$:
 - **symmetric** means $(a,b)\in R\Rightarrow(b,a)\in R$;
 - **transitive** means $(a,b)\in R$ and $(b,c)\in R\Rightarrow(a,c)\in R$.
 
-A relation with all three is an **equivalence relation**, and it splits $A$ into disjoint equivalence classes. On $\mathbb{Z}$, define $mRn$ when $m-n$ is even. It is reflexive since $m-m=0$, symmetric because negating an even number keeps it even, and transitive because the sum of two even numbers is even. There are exactly two classes: the even integers and the odd integers.
+A relation with all three properties is an **equivalence relation**, and it splits $A$ into disjoint equivalence classes.
+
+On $\mathbb{Z}$, define $mRn$ when $m-n$ is even. This relation is reflexive since $m-m=0$, symmetric because negating an even number keeps it even, and transitive because the sum of two even numbers is even. There are exactly two classes: the even integers and the odd integers.
 
 For a contrast, $\le$ on $\mathbb{R}$ is reflexive and transitive but not symmetric: $2\le3$ does not give $3\le2$. A relation can hold one property and fail another, so each must be tested separately.
 

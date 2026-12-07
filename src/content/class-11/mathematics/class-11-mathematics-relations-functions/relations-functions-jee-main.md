@@ -2,7 +2,9 @@
 
 This is a **50-minute, no-notes** paper for after you finish the chapter lessons. Spend roughly 15 minutes on Section A, 15 on Section B, 10 on Section C and 10 on Section D. Mark any question that passes 90 seconds and return to it; one stubborn range problem should not cost the rest of the paper.
 
-Before writing, name the tool: an ordered-pair count, a relation test, a function test, a domain restriction, a range calculation, or the definition of a special function. This is a pure mathematics set, so no physical constants are needed. Give the domain whenever you write a formula, and check endpoints against the original condition rather than against a simplified expression.
+Before writing, name the tool: an ordered-pair count, a relation test, a function test, a domain restriction, a range calculation, or the definition of a special function.
+
+This is a pure mathematics set, so no physical constants are needed. Give the domain whenever you write a formula, and check endpoints against the original condition rather than against a simplified expression.
 
 ## Conditions and formula sheet
 
