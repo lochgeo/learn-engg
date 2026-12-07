@@ -1,6 +1,6 @@
 ## Your study plan for this chapter
 
-Hydrocarbons are best learned as four connected reaction families rather than four separate chapters. A focused pass takes about **1 hour 45 minutes**:
+Hydrocarbons are best learned as four connected reaction families rather than four separate chapters. The plan below follows the lesson order, so the skills build. A focused pass takes about **1 hour 45 minutes**:
 
 1. **Alkanes** — 25 min
 2. **Alkenes** — 30 min

@@ -20,6 +20,8 @@ Benzene is drawn with alternating double bonds for bookkeeping, but those drawin
 
 A cyclic, planar, fully conjugated system is **aromatic** when it contains $4n+2$ π electrons, where $n=0,1,2,\dots$
 
+Hückel's rule turns that idea into a quick test:
+
 | System | π electrons | Aromatic? |
 | --- | --- | --- |
 | benzene | 6 | yes |

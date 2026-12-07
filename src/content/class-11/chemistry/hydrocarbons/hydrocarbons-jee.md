@@ -4,6 +4,8 @@ This is a **50-minute, no-notes** practice set for after you finish the Hydrocar
 
 ## Conditions sheet
 
+Keep this sheet beside you: every question below uses one row of it.
+
 | Reagent | Typical transformation |
 | --- | --- |
 | Cl₂ or Br₂, $h\nu$ | free-radical substitution at an alkane or side chain |

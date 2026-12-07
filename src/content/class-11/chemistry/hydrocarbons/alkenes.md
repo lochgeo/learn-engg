@@ -6,6 +6,8 @@ General formula: $C_nH_{2n}$ for one double bond in an open chain.
 
 ## 1. Structure and stability
 
+The table below links each structural feature of the double bond to its chemical consequence:
+
 | Feature | Consequence |
 | --- | --- |
 | planar $sp^2$ carbons | cis/trans isomerism |
@@ -29,7 +31,7 @@ $$
 \mathrm{CH_3CH_2OH \xrightarrow[443\ \mathrm{K}]{\text{conc. }H_2SO_4} CH_2{=}CH_2 + H_2O}
 $$
 
-Tertiary alcohols dehydrate most easily, primary least.
+Tertiary alcohols dehydrate most easily, primary alcohols least.
 
 **Dehydrohalogenation** — alcoholic KOH removes HX from an alkyl halide:
 
@@ -116,6 +118,8 @@ $$
 Ethene gives polythene; propene gives polypropene; styrene gives polystyrene; vinyl chloride gives PVC. The double bond opens and becomes a single bond in the backbone, with no small molecule lost.
 
 ## 6. Worked examples
+
+These examples each test one decision: which regiochemistry applies, how hydration and dehydration resolve, and what cleavage reveals.
 
 ### Example 1: Markovnikov versus peroxide
 

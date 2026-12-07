@@ -10,7 +10,7 @@ The high s-character of the $sp$ orbital holds the bonding electrons closer to c
 - Geometry: linear at both alkyne carbons.
 - Terminal alkyne: $-\mathrm{C \equiv CH}$; internal alkyne: $-\mathrm{C \equiv C}-$.
 
-A terminal alkyne reacts with strong bases to form an acetylide:
+A terminal alkyne reacts with strong bases to form an **acetylide** — the conjugate base left after the terminal proton is removed:
 
 $$
 \mathrm{R{-}C{\equiv}CH + NaNH_2 \rightarrow R{-}C{\equiv}C^{-}Na^{+} + NH_3}

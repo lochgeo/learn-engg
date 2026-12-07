@@ -11,7 +11,7 @@ Alkanes are **saturated** open-chain hydrocarbons — *saturated* because every 
 
 ## 1. Structure and conformations
 
-Methane is tetrahedral. Ethane can rotate about its C–C bond, giving **conformations** that differ in energy:
+Methane is tetrahedral: its four C–H bonds point towards the corners of a tetrahedron. Ethane can rotate about its C–C bond, giving **conformations** that differ in energy:
 
 - **staggered** — the C–H bonds on adjacent carbons are as far apart as possible; this is the lower-energy form.
 - **eclipsed** — the bonds line up, giving maximum repulsion; this is about 12 kJ mol⁻¹ higher in energy for ethane.
@@ -66,7 +66,7 @@ $$
 \mathrm{RCOONa + NaOH \xrightarrow{CaO,\ \Delta} R{-}H + Na_2CO_3}
 $$
 
-**Sabatier–Senderens reaction**
+**Sabatier–Senderens reaction** — carbon monoxide hydrogenated over nickel:
 
 $$
 \mathrm{CO + 3H_2 \xrightarrow{Ni,\ \Delta} CH_4 + H_2O}
@@ -78,7 +78,7 @@ With no π bond and no lone pair, an alkane offers nothing for a reagent to atta
 
 ### Halogenation
 
-Alkanes react with halogens under ultraviolet light or at high temperature. The mechanism is **free-radical substitution**:
+Alkanes react with halogens under ultraviolet light or at high temperature. The mechanism is **free-radical substitution**, which runs in three stages:
 
 1. **Initiation:** $\mathrm{Cl_2 \xrightarrow{h\nu} 2Cl^{\bullet}}$
 2. **Propagation:** $\mathrm{Cl^{\bullet} + CH_4 \rightarrow CH_3^{\bullet} + HCl}$, then $\mathrm{CH_3^{\bullet} + Cl_2 \rightarrow CH_3Cl + Cl^{\bullet}}$
