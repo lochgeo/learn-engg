@@ -1,6 +1,6 @@
 ## Why analysis labs live on this constant
 
-Mix silver nitrate and table salt, and a white cloud appears; every ion pair that meets in solution and sticks leaves a recipe for "how concentrated can we get before the cloud forms". Qualitative analysis, toothpaste fluoride dosing, kidney-stone chemistry and fertiliser design all rest on the same number: the **solubility product**, $K_{sp}$.
+Mix silver nitrate and table salt, and a white cloud appears. The rule for how concentrated the ions can get before that cloud forms is one number, and it is the same rule everywhere. Qualitative analysis, toothpaste fluoride dosing, kidney-stone chemistry and fertiliser design all rest on that number: the **solubility product**, $K_{sp}$.
 
 ## Dissolution as an equilibrium
 
@@ -74,7 +74,7 @@ Define the ionic product $Q_{sp}$ exactly as $K_{sp}$ but with whatever concentr
 
 Here is the catch in dilutions: when two solutions are mixed, each ion's **concentration is diluted**; compute both post-mixing concentrations before comparing.
 
-Also note that beyond the tiny solubility, the reaction between any excess ions stops at the moment $Q_{sp} = K_{sp}$; arriving ions are "wasted" in pushing toward saturation, and the leftover precipitates or stays dissolved depending on the exact amounts.
+Also note that the reaction between excess ions stops the moment $Q_{sp} = K_{sp}$: arriving ions are "used up" in pushing the solution toward saturation, so the final split between solid and dissolved depends on the exact amounts mixed.
 
 ## Worked example: will a precipitate form?
 

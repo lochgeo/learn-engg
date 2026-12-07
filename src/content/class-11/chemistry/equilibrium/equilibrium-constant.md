@@ -64,7 +64,7 @@ $$
 K_p = \frac{(p_\mathrm{C})^c (p_\mathrm{D})^d}{(p_\mathrm{A})^a (p_\mathrm{B})^b}
 $$
 
-with each $p$ the partial pressure of that gas. Since an ideal gas obeys $pV = nRT$, we have $p = \dfrac{n}{V}RT = c\,RT$, so each partial pressure is just a concentration multiplied by the same factor $RT$. Doing this substitution term by term:
+with each $p$ the partial pressure of that gas. Since an ideal gas obeys $pV = nRT$, we have $p = \dfrac{n}{V}RT = c\,RT$. Each partial pressure is therefore just a concentration multiplied by the same factor $RT$. Substituting term by term:
 
 $$
 \boxed{K_p = K_c (RT)^{\Delta n}}

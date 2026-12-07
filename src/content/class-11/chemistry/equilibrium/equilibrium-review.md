@@ -201,7 +201,7 @@ You are ready for the timed set when you can:
 - write $K_c$, $K_p$ or $K_{sp}$ for any balanced reaction, with pure solids excluded;
 - convert between $K_p$ and $K_c$ using the signed $\Delta n$ in $RT$;
 - decide the direction of change from $Q$, from pressure, and from temperature — and say which of the three changes $K$ itself;
-- produce the pH of strong, weak, and hydrolysing-salt aqueous concentrations without notes;
+- produce the pH of strong acids, weak acids and hydrolysing salts without notes;
 - run a Henderson–Hasselbalch attack on a buffer and report the shift;
 - compare $Q_{sp}$ with $K_{sp}$ *after mixing dilution* and end a selective-precipitation sequence;
 - check every answer: positive concentrations, plausible pH (0–14), plausible solubilities.

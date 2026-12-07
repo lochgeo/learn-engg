@@ -30,6 +30,8 @@ This is why equilibrium is called **dynamic**. The evidence is direct: inject a 
 
 ## Characteristics of the equilibrium state
 
+These are the properties every equilibrium mixture shares — the checklist to test each new system against:
+
 1. **Constant composition.** Every observable macroscopic property stops changing with time.
 2. **Equal opposing rates.** Rate of the forward change $=$ rate of the reverse change; both are non-zero.
 3. **A closed system.** Matter must not be able to escape. Boiling water in an open beaker never equilibrates; in a sealed flask (water $\rightleftharpoons$ vapour) it does.
@@ -57,7 +59,7 @@ Equilibrium is not owned by chemistry — it governs every balance between two o
 | solid $\rightleftharpoons$ solution | undissolved salt in a saturated solution | solubility (dissolved amount) | temperature |
 | gas $\rightleftharpoons$ solution | carbonated water in a sealed bottle | dissolved gas at a given pressure | pressure, temperature |
 
-The liquid–vapour case rewards attention. In a closed flask, evaporation builds up vapour until molecules return to the liquid as fast as they leave it; the pressure then reads a fixed value, the **vapour pressure**, which depends only on temperature. Raise the temperature and the balance shifts toward vapour.
+The liquid–vapour case is worth a closer look. In a closed flask, evaporation builds up vapour until molecules return to the liquid as fast as they leave it; the pressure then reads a fixed value, the **vapour pressure**, which depends only on temperature. Raise the temperature and the balance shifts toward vapour.
 
 This is Le Chatelier's principle in its clearest form — the quantitative version arrives in module 4.
 
@@ -72,7 +74,7 @@ At a fixed temperature, two sealed $10.0\ \text{L}$ flasks are filled:
 | A | $2.0\ \text{mol}$ of $\mathrm{H_2}$ and $2.0\ \text{mol}$ of $\mathrm{I_2}$ | $3.0\ \text{mol}$ of $\mathrm{HI}$, $0.5\ \text{mol}$ each of $\mathrm{H_2}$ and $\mathrm{I_2}$ |
 | B | $4.0\ \text{mol}$ of pure $\mathrm{HI}$ | the same mixture: $3.0\ \text{mol}$ of $\mathrm{HI}$, $0.5\ \text{mol}$ each of $\mathrm{H_2}$ and $\mathrm{I_2}$ |
 
-Experiment A starts with no product; experiment B starts with no reactant. Both settle into **identical** compositions. The check: the concentration sets are the same, since moles are compared inside equal volumes.
+Experiment A starts with no product; experiment B starts with no reactant. Both settle into **identical** compositions. The check is fair because the flasks have equal volumes: the same mole counts give the same concentrations.
 
 This is the strongest single piece of evidence that the final state is an equilibrium — a fixed, reproducible mixture — rather than exhaustion of any reagent.
 

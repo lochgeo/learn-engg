@@ -92,7 +92,7 @@ K_a = \frac{x^2}{C-x} \approx \frac{x^2}{C}
 x = \sqrt{K_a C}
 $$
 
-The approximation ($x \ll C$) holds when $x$ is under about $5\%$ of $C$ — for most weak-acid problems at tenth-molar level it is safe; check against the answer and go back to the quadratic if it is not close.
+The approximation ($x \ll C$) holds when $x$ is under about $5\%$ of $C$ — for most weak-acid problems at tenth-molar level it is safe. Check the answer afterwards, and go back to the quadratic if it is not close.
 
 ### Worked example: acetic acid
 

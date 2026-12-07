@@ -17,7 +17,7 @@ The pair works like two sponges, one on each side of the balance:
 - **Added strong acid** ($\mathrm{H^+}$): the acetate soaks it up, $\mathrm{CH_3COO^- + H^+ \rightarrow CH_3COOH}$. The $\mathrm{H^+}$ added is converted into a molecule of the *weak* acid, whose small $K_a$ keeps the free proton concentration low.
 - **Added strong base** ($\mathrm{OH^-}$): the reserve of undissociated weak acid consumes it, $\mathrm{CH_3COOH + OH^- \rightarrow CH_3COO^- + H_2O}$ — no free proton is ever released.
 
-The balance holds as long as both reservoirs are non-trivial. Exhaust one (say, all the acetate) and the defence collapses.
+The balance holds as long as both reservoirs are well stocked. Exhaust one (say, all the acetate) and the defence collapses.
 
 ## Henderson–Hasselbalch: the working equation
 

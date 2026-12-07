@@ -1,6 +1,6 @@
 ## JEE Main sprint: how to use this set
 
-This is a **50-minute, no-notes** paper covering chemical and ionic equilibrium. Budget roughly: 15 minutes for Section A, 15 for Section B, 8 for Section C, 12 for Section D, keeping the last few minutes to fill in value answers. Mark and move on after $90$ seconds of silence.
+This is a **50-minute, no-notes** paper covering chemical and ionic equilibrium. Budget roughly: 15 minutes for Section A, 15 for Section B, 8 for Section C, 12 for Section D, keeping the last few minutes to fill in value answers. Mark and move on after $90$ seconds with no progress.
 
 ## Conditions and formula sheet
 

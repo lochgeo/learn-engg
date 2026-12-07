@@ -1,6 +1,6 @@
 ## What if the mixture is not at equilibrium yet?
 
-The equilibrium constant describes one special composition. But in the laboratory you constantly meet mixtures that are *not* there yet: freshly mixed reactants, a disturbed old mixture, a gas whose partial pressures you have just measured. The valuable question is not "what is the equilibrium constant?" but "**which way will this mixture move?**"
+The equilibrium constant describes one special composition. But in the laboratory you constantly meet mixtures that are *not* there yet: freshly mixed reactants, a disturbed old mixture, a gas mixture whose partial pressures you have just measured. The valuable question is not "what is the equilibrium constant?" but "**which way will this mixture move?**"
 
 ## The reaction quotient $Q$
 

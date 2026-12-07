@@ -4,7 +4,7 @@ Follow the ICE tables of the last module and you can compute the new position af
 
 > When a change is imposed on a system at equilibrium, the system shifts in the direction that **opposes** the change.
 
-This is **Le Chatelier's principle**. It does not tell you *how far* the system shifts — that still needs an ICE calculation — but it tells you which way to look, and it fails only when applied carelessly. Let's see it apply, disturbance by disturbance.
+This is **Le Chatelier's principle**. It does not tell you *how far* the system shifts — that still needs an ICE calculation — but it tells you which way to look, and it fails only when applied carelessly. Let's watch it work, disturbance by disturbance.
 
 ## Change the concentration of one participant
 
@@ -40,7 +40,7 @@ Every other disturbance leaves $K$ alone; temperature is the one thing that chan
 - **Exothermic** (forward direction releases heat, $\Delta H < 0$): heating shifts the balance back towards reactants, so $K$ falls.
 - **Endothermic** ($\Delta H > 0$): heating shifts the balance forward, so $K$ rises.
 
-Read it as "treat heat as a reagent on the right side of an exothermic equation": $\mathrm{N_2 + 3H_2 \rightleftharpoons 2NH_3 + heat}$, so adding heat drives the ammonia-splitting (reverse) side. This is consistent with what you computed in Chapter 5: $\Delta G^\circ = -RT\ln K$, so a bigger temperature makes a positive $\Delta H^\circ$ reaction (unfavourable by enthalpy) more competitive and drags $K$ up.
+Read it as "treat heat as a reagent on the right side of an exothermic equation": $\mathrm{N_2 + 3H_2 \rightleftharpoons 2NH_3 + heat}$, so adding heat drives the ammonia-splitting (reverse) side. This is consistent with what you computed in Chapter 5: $\Delta G^\circ = -RT\ln K$, so raising the temperature lifts $K$ for a reaction with positive $\Delta H^\circ$ (one that is unfavourable by enthalpy).
 
 ## Catalyst: no shift at all
 
@@ -88,7 +88,7 @@ High pressure favours the product ($3 \to 2$ moles), but the pressure effect is 
 $\mathrm{PCl_5(g) \rightleftharpoons PCl_3(g) + Cl_2(g)}$ is at equilibrium at some temperature. Predict the shift (and reason) for each change:
 
 1. Add $\mathrm{Cl_2}$ — $Q$ rises above $K$ (extra product), so the reverse reaction consumes the added chlorine.
-2. Increase the volume at constant temperature — each concentration falls, $Q = \dfrac{[\mathrm{PCl_3}][\mathrm{Cl_2}]}{[\mathrm{PCl_5}]}$ also falls (numerator drops faster), so the forward dissociation runs and more gaseous moles avoid the squeeze.
+2. Increase the volume at constant temperature — each concentration falls, $Q = \dfrac{[\mathrm{PCl_3}][\mathrm{Cl_2}]}{[\mathrm{PCl_5}]}$ also falls (numerator drops faster), so the forward dissociation runs, producing the larger number of gaseous moles that offsets the pressure drop.
 3. Add a little argon at constant volume — no change: $Q$ untouched.
 4. Raise the temperature — dissociation of $\mathrm{PCl_5}$ is endothermic, so $K$ itself rises and more dissociation becomes possible: forward shift.
 
