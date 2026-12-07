@@ -22,7 +22,7 @@ $$
 
 Three practical notes:
 
-- The permanganate solution must stand, be filtered and be standardised before use, because dust and chloride reduce Mn(VII) slowly on the shelf.
+- The permanganate solution must be allowed to stand, then filtered and standardised before use, because dust and chloride reduce Mn(VII) slowly on the shelf.
 - Oxalate titrations need warming (about $60^\circ$C, not boiling) and start slowly; $\mathrm{Mn^{2+}}$ produced acts as a catalyst, so the reaction accelerates — the classic **autocatalysis** observation.
 - Chloride interferes: in concentrated HCl permanganate oxidises chloride to chlorine instead of performing the titration, which is why dilute $\mathrm{H_2SO_4}$ supplies the acidity.
 
@@ -52,7 +52,7 @@ $$
 \mathrm{Cr_2O_7^{2-} + 6e^- + 14H^+ \rightarrow 2Cr^{3+} + 7H_2O}
 $$
 
-Six electrons per ion — a stable, shelf-keeping oxidant that leaves chloride alone:
+Six electrons per ion; unlike permanganate, dichromate is stable on the shelf and leaves chloride alone:
 
 $$
 \mathrm{Cr_2O_7^{2-} + 6Fe^{2+} + 14H^+ \rightarrow 2Cr^{3+} + 6Fe^{3+} + 7H_2O} \qquad (1:6)
@@ -104,11 +104,13 @@ The **$n$-factor** is the number of electrons exchanged per formula unit:
 | $\mathrm{C_2O_4^{2-} \rightarrow 2CO_2}$ | 2 | loses 2 e per ion |
 | $\mathrm{I_2 \rightarrow 2I^-}$ | 2 | gains 2 e |
 
-At the equivalence point **electronic equivalents from both sides add up**, which gives the working rule $n_{\text{oxidant}} \times V_{\text{oxidant}} \times M_{\text{oxidant}} = n_{\text{reductant}} \times V_{\text{reductant}} \times M_{\text{reductant}}$ when volumes and molarities are directly compared. Keep the same medium on both sides of the multiplication — an $n$-factor of 5 for permanganate only holds in acid (the medium column of the table above makes this point very visibly).
+At the equivalence point **electronic equivalents from both sides add up**, which gives the working rule $n_{\text{oxidant}} \times V_{\text{oxidant}} \times M_{\text{oxidant}} = n_{\text{reductant}} \times V_{\text{reductant}} \times M_{\text{reductant}}$ when volumes and molarities are directly compared. Keep the same medium on both sides of the multiplication — an $n$-factor of 5 for permanganate only holds in acid, as the medium column of the table above shows.
 
 ## 5. From titration bench to galvanic cell
 
-The permanganate–iron(II) titration sums two half-reactions. In a titration they share one beaker: electrons pass through collisions in solution. A **galvanic cell** separates them physically: the oxidation in one compartment, the reduction in another, joined through a wire (through which electrons flow as measurable current) and a salt bridge (which preserves electrical neutrality by ion migration). In the Daniell cell, $\mathrm{Zn/Zn^{2+}}$ oxidation releases electrons at the **anode** (negative in a galvanic cell), and $\mathrm{Cu^{2+}}$ reduction collects them at the **cathode** (positive). Every titration in this module is cell chemistry at zero separation; the direction and position of each couple — which one pushes electrons out — is what the concept of electrode potential quantifies, a subject that draws directly on the redox couples of the first module.
+The permanganate–iron(II) titration sums two half-reactions. In a titration they share one beaker: electrons pass through collisions in solution.
+
+A **galvanic cell** separates them physically: the oxidation in one compartment, the reduction in another, joined through a wire (through which electrons flow as measurable current) and a salt bridge (which preserves electrical neutrality by ion migration). In the Daniell cell, $\mathrm{Zn/Zn^{2+}}$ oxidation releases electrons at the **anode** (negative in a galvanic cell), and $\mathrm{Cu^{2+}}$ reduction collects them at the **cathode** (positive). Every titration in this module is cell chemistry at zero separation; the direction and position of each couple — which one pushes electrons out — is what the concept of electrode potential quantifies, a subject that draws directly on the redox couples of the first module.
 
 <learning-block type="mistake" title="Titration tripwires">
 

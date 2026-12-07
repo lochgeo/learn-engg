@@ -28,7 +28,7 @@ Chlorine drops from $+5$ to $-1$; oxygen rises from $-2$ to $0$. Two elements in
 
 ## 3. Displacement
 
-One element pushes another out of its compound, and the pusher is always the more electron-hungry (or electron-giving) of the two.
+One element pushes another out of its compound; the pusher is always the more electron-hungry (or more electron-giving) partner of the two.
 
 **Metal displacement** follows the activity series: a more reactive metal reduces the ions of a less reactive one.
 
@@ -46,7 +46,7 @@ Displacement by hydrogen follows the same logic: metals above hydrogen in the ac
 
 ## 4. Disproportionation
 
-One single species renders both couples needed: the *same element* in one starting oxidation state appears in a lower state (reduction) and a higher state (oxidation) simultaneously. Chlorine in hot alkaline solution:
+One single species supplies both couples needed: the *same element* in one starting oxidation state appears in a lower state (reduction) and a higher state (oxidation) simultaneously. Chlorine in hot alkaline solution:
 
 $$
 \mathrm{Cl_2 + 2OH^- \rightarrow Cl^- + ClO^- + H_2O}
@@ -78,7 +78,9 @@ $$
 \mathrm{2KMnO_4 \rightarrow K_2MnO_4 + MnO_2 + O_2}
 $$
 
-Assign numbers: $\mathrm{K}$ stays $+1$ and $\mathrm{O}$ rises from $-2$ to 0 (gas). Manganese enters at $+7$ and leaves as $+6$ (in $\mathrm{MnO_4^{2-}}$, manganate) and as $+4$ (in $\mathrm{MnO_2}$). One reactant, one starting compound, two destinations — this is disproportionation of manganese inside the same species, with the oxygen heading for 0 as a by-product. Sanity check: one Mn atom gains one electron ($+7 \rightarrow +6$) and the other gains three ($+7 \rightarrow +4$), while exactly two oxygen atoms each release two electrons ($-2 \rightarrow 0$) to form one $\mathrm{O_2}$ molecule. Four electrons captured match four released.
+Assign numbers: $\mathrm{K}$ stays $+1$ and $\mathrm{O}$ rises from $-2$ to 0 (gas). Manganese enters at $+7$ and leaves as $+6$ (in $\mathrm{MnO_4^{2-}}$, manganate) and as $+4$ (in $\mathrm{MnO_2}$). One reactant, one starting compound, two destinations — this is disproportionation of manganese inside the same species, with the oxygen heading for 0 as a by-product.
+
+Sanity check: one Mn atom gains one electron ($+7 \rightarrow +6$) and the other gains three ($+7 \rightarrow +4$), while exactly two oxygen atoms each release two electrons ($-2 \rightarrow 0$) to form one $\mathrm{O_2}$ molecule. Four electrons captured match four released.
 
 </learning-block>
 

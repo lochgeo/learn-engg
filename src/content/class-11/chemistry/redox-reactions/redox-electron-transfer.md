@@ -16,7 +16,7 @@ $$
 \mathrm{Cu^{2+} + 2e^- \rightarrow Cu} \qquad \text{(reduction: electrons taken up)}
 $$
 
-Electrons never appear in the final mixture; they are transfers only. An oxidation half-reaction always has electrons on the right (products), a reduction half-reaction always has them on the left (reactants). Free electrons do not accumulate in a beaker, so every oxidation must pair with a reduction and the total electrons released must equal the total captured:
+Electrons never appear in the final mixture — they are only transferred. An oxidation half-reaction always has electrons on the right (products), a reduction half-reaction always has them on the left (reactants). Free electrons do not accumulate in a beaker, so every oxidation must pair with a reduction and the total electrons released must equal the total captured:
 
 $$
 \mathrm{Zn + Cu^{2+} \rightarrow Zn^{2+} + Cu}
@@ -55,7 +55,7 @@ Reading a redox equation is a skill in itself. Work through it in three moves:
 
 1. Split the equation into ions including charges.
 2. Locate the electron transfer: count how many electrons move from the couple that is oxidised to the couple that is reduced.
-3. Name the oxidant, the reductant and the spectator (the species whose atoms change not at all).
+3. Name the oxidant, the reductant and the spectator (the species whose atoms do not change at all).
 
 <learning-block type="example" title="Worked example: zinc and silver nitrate">
 

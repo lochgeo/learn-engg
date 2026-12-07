@@ -61,13 +61,13 @@ Answers: N is $-3$ (H is $+1$, sum $=+1$); the four sulphurs average $+2.5$ (tot
 
 ## 3. Fractional and average oxidation states
 
-Rule 6 delivers an *average* per atom of that element. Averages need not be whole numbers:
+So far every number has come out whole, but that is a property of the examples, not of the rule. Rule 6 delivers an *average* per atom of that element, and averages need not be whole numbers:
 
 - In magnetite $\mathrm{Fe_3O_4}$: the total iron charge over three atoms is $+8$, so the average is $+\tfrac83$. The compound is really $\mathrm{FeO \cdot Fe_2O_3}$ — one $\mathrm{Fe^{2+}}$ and two $\mathrm{Fe^{3+}}$ — and the fractional number is the mean of the two genuine states $+2$ and $+3$.
 - In sodium thiosulphate $\mathrm{Na_2S_2O_3}$: two sodiums and three oxygens fix $+6$ on the pair of sulphurs, so the average is $+2$. The actual atoms are inequivalent: the central sulphur (bonded only to sulphur and oxygen) is $+5$ and the terminal one is $-1$.
 - In the tetrathionate ion $\mathrm{S_4O_6^{2-}}$ the average is $+2.5$, though in reality two inner sulphurs are 0 and two outer ones are $+5$.
 
-The average cannot be negative when the element sits between more electronegative atoms overall, and it must lie between that element's lowest and highest plausible states; use that to catch arithmetic slips.
+When the element sits between more electronegative atoms overall, the average cannot be negative. It must also lie between that element's lowest and highest plausible states — use that to catch arithmetic slips.
 
 ## 4. Oxidation numbers as a probe for electron transfer
 

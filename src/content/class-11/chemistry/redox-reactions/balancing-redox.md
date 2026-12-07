@@ -30,7 +30,7 @@ Sanity check: atoms — Mn 1 : 1; Cl 4 : 2 + 2 = 4; O 2 : 2; H 4 : 4. Charge is 
 
 ## 2. The half-reaction method in acidic medium
 
-As with the zinc–copper and permanganate–iron equations of the earlier modules, split the skeleton into the two couples introduced there. The systematic procedure:
+As with the zinc–copper and permanganate–iron equations of the earlier modules, split the skeleton into the two couples you met there. The systematic procedure:
 
 1. Split the skeleton into the two couples (oxidation state parts).
 2. Balance all atoms except O and H in each half-reaction.
@@ -67,7 +67,7 @@ Check atoms: Mn 1 : 1, Fe 5 : 5, O 4 : 4, H 8 : 8. Check charge: left $(-1) + 10
 
 ## 3. The half-reaction method in basic medium
 
-Add water, then $\mathrm{OH^-}$, maintaining charge balance with electrons. The easiest drill is to balance in acidic medium first and neutralise the $\mathrm{H^+}$ at the end by adding equal $\mathrm{OH^-}$ to each side — the pairs $\mathrm{H^+} + \mathrm{OH^-} \rightarrow \mathrm{H_2O}$ collapse, and water is struck from both sides wherever it cancels.
+The bookkeeping is identical to the acidic case; only the source of oxygen and hydrogen changes. Add water, then $\mathrm{OH^-}$, maintaining charge balance with electrons. The easiest drill is to balance in acidic medium first and neutralise the $\mathrm{H^+}$ at the end by adding equal $\mathrm{OH^-}$ to each side — the pairs $\mathrm{H^+} + \mathrm{OH^-} \rightarrow \mathrm{H_2O}$ collapse, and water is struck from both sides wherever it cancels.
 
 **Worked example: permanganate and sulphite in basic medium.** Skeleton: $\mathrm{MnO_4^- + SO_3^{2-} \rightarrow MnO_2 + SO_4^{2-}}$.
 

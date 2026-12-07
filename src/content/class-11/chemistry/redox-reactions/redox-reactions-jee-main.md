@@ -323,6 +323,8 @@ Which of the following is correct?
 
 ## Review by error, not by score
 
+Use the table below to turn each miss into a specific revision action:
+
 | If you missed… | Revisit | Then retry |
 | --- | --- | --- |
 | 1, 2, 7, 11, 12, 19 | Oxidation number | Rebuild the rules ladder and re-derive each number before checking |

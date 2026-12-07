@@ -13,6 +13,8 @@ After each lesson, close the lesson and rebuild its worked example from the bare
 
 ## Which tool do I reach for?
 
+Most exam questions announce which tool they need. Decode the clue first, then start the method:
+
 | Clue in the question | Start with |
 | --- | --- |
 | "Which species is oxidised/reduced?" | Assign oxidation numbers, compare start and finish |
