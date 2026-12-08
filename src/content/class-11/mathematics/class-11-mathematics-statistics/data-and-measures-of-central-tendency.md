@@ -1,6 +1,8 @@
 ## One number to speak for a whole set
 
-Two sections of a class write the same test. In one section the marks cluster near 70; in the other they run from 20 to 95. Comparing mark by mark tells you very little — you need one value that stands for each set, and then a way to say how tightly the marks gather around it. The first job belongs to a **measure of central tendency**; the second, taken up in later lessons, belongs to a measure of dispersion.
+Two sections of a class write the same test. In one section the marks cluster near 70; in the other they run from 20 to 95. Comparing mark by mark tells you very little.
+
+You need one value that stands for each set, and then a way to say how tightly the marks gather around it. The first job belongs to a **measure of central tendency**; the second, taken up in later lessons, belongs to a measure of dispersion.
 
 Statistics works with a collection of observations $x_1,x_2,\ldots,x_n$, where $n$ is the number of observations. A raw list is awkward to reason about, so we summarise it. Three summaries answer three different questions: "what is the average?" (mean), "what is the middle value?" (median), and "what value occurs most often?" (mode).
 
@@ -53,7 +55,7 @@ It is an approximation, not an identity. It helps estimate one measure when the 
 
 ## 4. A worked example
 
-Eight students recorded their revision times, in hours, over a weekend:
+Let us put all three measures to work on one small data set. Eight students recorded their revision times, in hours, over a weekend:
 
 $$
 2,\ 4,\ 4,\ 5,\ 7,\ 7,\ 7,\ 10.

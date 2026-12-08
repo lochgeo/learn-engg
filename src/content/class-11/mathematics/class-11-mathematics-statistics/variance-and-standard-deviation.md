@@ -1,6 +1,8 @@
 ## Why square the deviations?
 
-Absolute deviations measure spread well but are awkward to handle: $|x|$ has a corner at zero and does not combine neatly with sums. Squaring removes the sign just as effectively and gives a smooth function whose algebra we can rearrange. The price is that large deviations are penalised more heavily — which is often exactly what we want, since an outlier should matter more than a small wobble. The result of averaging the squared deviations is the **variance**; its square root, which returns to the original units, is the **standard deviation**.
+Absolute deviations measure spread well but are awkward to handle: $|x|$ has a corner at zero and does not combine neatly with sums. Squaring removes the sign just as effectively and gives a smooth function whose algebra we can rearrange. The price is that large deviations are penalised more heavily — which is often exactly what we want, since an outlier should matter more than a small wobble.
+
+The result of averaging the squared deviations is the **variance**; its square root, which returns to the original units, is the **standard deviation**.
 
 ## 1. Definitions
 
@@ -58,7 +60,7 @@ Thus if $y_i=kx_i+c$ with $k>0$, then $\bar{y}=k\bar{x}+c$ and $\sigma_y=k\sigma
 
 ## 4. A worked example
 
-Find the variance and standard deviation of $3,5,7,9,11$ (measurements in metres).
+Let us compute both measures for a small, evenly spaced set. Find the variance and standard deviation of $3,5,7,9,11$ (measurements in metres).
 
 **Step 1 — the mean.** $\bar{x}=\dfrac{3+5+7+9+11}{5}=\dfrac{35}{5}=7\ \text{m}$.
 

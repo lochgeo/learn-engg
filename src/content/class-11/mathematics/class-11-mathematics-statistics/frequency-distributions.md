@@ -1,6 +1,8 @@
 ## From a long list to a table
 
-A survey of 500 households produces 500 numbers. Writing them all down helps nobody; we group them into **class intervals** and count how many fall in each. The resulting frequency table hides the exact observations, so every formula in this lesson works with a representative value — the **class mark** — and relies on the assumption that observations are spread roughly evenly inside each class. Grouping makes large data sets manageable, and it introduces a few new formulae for the same three ideas: mean, median and mode.
+A survey of 500 households produces 500 numbers. Writing them all down helps nobody; we group them into **class intervals** and count how many fall in each. The resulting frequency table hides the exact observations, so every formula in this lesson works with a representative value — the **class mark** — and relies on the assumption that observations are spread roughly evenly inside each class.
+
+Grouping makes large data sets manageable, and it introduces a few new formulae for the same three ideas: mean, median and mode.
 
 ## 1. The vocabulary of a grouped table
 
@@ -60,7 +62,7 @@ where $f_1$ is the modal-class frequency, $f_0$ that of the preceding class and 
 
 ## 5. A worked example
 
-The marks scored by $40$ students are grouped as follows. All measures below are therefore in **marks**.
+Now we apply all three formulae to one table. The marks scored by $40$ students are grouped as follows. All measures below are therefore in **marks**.
 
 | Class | $f_i$ | Cumulative | $x_i$ | $d_i=x_i-25$ | $u_i=d_i/10$ | $f_i x_i$ | $f_i u_i$ |
 | --- | --- | --- | --- | --- | --- | --- | --- |

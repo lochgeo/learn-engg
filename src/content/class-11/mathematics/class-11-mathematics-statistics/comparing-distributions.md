@@ -1,6 +1,8 @@
 ## Which series is more consistent?
 
-Two cricketers average 50 runs. One scores 48, 49, 50, 51, 52 every time; the other scores 5, 20, 50, 80, 95. Their means are identical, yet nobody would call them equally reliable. The mean tells you where a distribution is centred; the standard deviation tells you how scattered it is. To compare two distributions fairly — especially when their centres differ — we need a measure of spread that is adjusted for the size of the mean.
+Two cricketers average 50 runs. One scores 48, 49, 50, 51, 52 every time; the other scores 5, 20, 50, 80, 95. Their means are identical, yet nobody would call them equally reliable.
+
+The mean tells you where a distribution is centred; the standard deviation tells you how scattered it is. To compare two distributions fairly — especially when their centres differ — we need a measure of spread that is adjusted for the size of the mean.
 
 ## 1. Two cases to distinguish
 
@@ -31,7 +33,7 @@ Multiplying all values by a common factor leaves consistency unchanged. Adding a
 
 ## 4. A worked example
 
-Five innings are recorded for two players, with scores in runs:
+Here is the comparison in action. Five innings are recorded for two players, with scores in runs:
 
 $$
 \text{A: }30,\ 35,\ 40,\ 45,\ 50,\qquad \text{B: }62,\ 71,\ 80,\ 89,\ 98.

@@ -15,6 +15,8 @@ The **JEE Main timed practice** module follows this one. Save it for when the te
 
 ## First choose the tool
 
+Before solving, match the wording of the question to the method it points to. Use this table as a lookup when the right tool is not obvious:
+
 | Clue in the question | Start with |
 | --- | --- |
 | "average", or a total shared among observations | $\bar{x}=\dfrac{\sum x_i}{n}$, or $\dfrac{\sum f_i x_i}{N}$ for a frequency table |

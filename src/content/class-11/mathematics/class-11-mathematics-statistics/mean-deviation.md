@@ -25,7 +25,9 @@ Both choices are used in practice, and it helps to know how they behave.
 - **About the mean:** distances are measured from the balance point, so extreme values influence the answer through both $\bar{x}$ and their own large distances.
 - **About the median:** the median has a special property — among all possible choices of $a$, the sum $\sum|x_i-a|$ is **smallest when $a$ is the median**.
 
-Here is the reasoning behind that property. Suppose the ordered observations are $x_{(1)}\le\cdots\le x_{(n)}$. Move $a$ a small distance $t$ to the right. Every observation to the right of $a$ gets $t$ closer, reducing its distance by $t$; every observation to the left gets $t$ further away, increasing its distance by $t$. The net change is $t\big(\#\text{left}-\#\text{right}\big)$. This is negative while more observations lie to the right than to the left, zero at the median, and positive afterwards. So the total absolute deviation falls until $a$ reaches the median and rises after it. Consequently
+Here is the reasoning behind that property. Suppose the ordered observations are $x_{(1)}\le\cdots\le x_{(n)}$. Move $a$ a small distance $t$ to the right. Every observation to the right of $a$ gets $t$ closer, reducing its distance by $t$; every observation to the left gets $t$ further away, increasing its distance by $t$.
+
+The net change is $t\big(\#\text{left}-\#\text{right}\big)$. This is negative while more observations lie to the right than to the left, zero at the median, and positive afterwards. So the total absolute deviation falls until $a$ reaches the median and rises after it. Consequently
 
 $$
 \text{M.D. about the median}\ \le\ \text{M.D. about the mean}.
@@ -35,7 +37,7 @@ Equality can occur for symmetric data; the inequality is strict when the data ar
 
 ## 3. A worked example
 
-Six reaction times, in seconds, were recorded:
+Here is the idea in numbers. Six reaction times, in seconds, were recorded:
 
 $$
 2,\ 4,\ 6,\ 8,\ 10,\ 24.
