@@ -13,7 +13,9 @@ Building agents is 5.3% of the CCDV-F blueprint — the largest sub-skill in the
 
 ## The big idea
 
-The **Claude Agent SDK** is a *harness*, not a model wrapper. It supplies the agentic loop, built-in tools, a permission system, hooks, MCP connectivity, subagents and session management. You supply a prompt and an options object; the harness turns "the model asked to read a file" into a real file read with an audit trail — a great deal of behaviour for free, living in a runtime you did not write.
+The **Claude Agent SDK** is a *harness*, not a model wrapper. It supplies the agentic loop, built-in tools, a permission system, hooks, MCP connectivity, subagents and session management.
+
+You supply a prompt and an options object. In return, the harness turns "the model asked to read a file" into a real file read with an audit trail — a great deal of behaviour for free, living in a runtime you did not write.
 
 ## The loop you are configuring
 
@@ -110,7 +112,9 @@ The schema is prompt engineering: it is the model's only description of what the
 
 ## When to hand-roll the loop instead
 
-Hand-roll `while` plus `messages.create` when your deployment cannot carry the SDK's runtime dependency, you need non-Claude providers, you must control context compaction precisely, the task is a **workflow** where the loop adds unwanted freedom, or each step must sit inside an existing scheduler. Do not hand-roll merely to "own the loop" in production: you would rebuild permissions, hooks, retries and tool plumbing, and the exam treats that as a design error.
+Hand-roll `while` plus `messages.create` when your deployment cannot carry the SDK's runtime dependency, you need non-Claude providers, you must control context compaction precisely, the task is a **workflow** where the loop adds unwanted freedom, or each step must sit inside an existing scheduler.
+
+Do not hand-roll merely to "own the loop" in production: you would rebuild permissions, hooks, retries and tool plumbing, and the exam treats that as a design error.
 
 ## On the exam
 

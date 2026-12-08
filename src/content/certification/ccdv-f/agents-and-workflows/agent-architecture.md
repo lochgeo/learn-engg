@@ -15,6 +15,8 @@ Both call the same Messages API. The difference is who holds the wheel between s
 
 ## Start here
 
+Here are the three shapes side by side, on the axes that decide the exam answer:
+
 | | Fixed workflow | Single agent | Supervisor + subagents |
 | --- | --- | --- | --- |
 | Picks the next step | your code | the model, step by step | supervisor plans, workers execute |
@@ -22,7 +24,7 @@ Both call the same Messages API. The difference is who holds the wheel between s
 | Failure mode | one bad step, fixed once | loops and drift | vague delegation, lost detail |
 | Fits | known, auditable work | one open-ended thread | many independent subtasks |
 
-Ask in order: **can you draw the flowchart?** Then build a workflow — that is the simplest structure that meets the requirement. If not, **is one thread of reasoning enough?** Then build a single agent. Only when the work splits into independent investigations do you add subagents.
+Ask three questions in order. **Can you draw the flowchart?** If so, build a workflow — the simplest structure that meets the requirement. If not, **is one thread of reasoning enough?** Then build a single agent. Only when the work splits into independent investigations do you add subagents.
 
 ### Why the dull option wins
 
@@ -38,7 +40,7 @@ prompt + tool definitions
   → repeat until stop_reason is not "tool_use", or a turn cap fires
 ```
 
-Three properties follow.
+Three properties follow from that loop.
 
 - **The model chooses the tool; your code only executes it.** That is what makes the system agentic; if a router chose the tool, you would have a workflow instead.
 - **Context accumulates**, so a ten-turn run pays for turn one ten times.

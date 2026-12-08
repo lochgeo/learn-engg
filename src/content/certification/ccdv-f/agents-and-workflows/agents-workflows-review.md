@@ -31,6 +31,8 @@ Write your answer before opening each reveal. A question you get right by readin
 
 ## Mastery check
 
+Eight scenario questions follow, in roughly the same order as the study plan.
+
 ### 1. Choosing a shape
 
 A nightly job pulls yesterday's orders, validates each against a schema, sends the two failures to a human queue, and emails a summary. Which architecture?

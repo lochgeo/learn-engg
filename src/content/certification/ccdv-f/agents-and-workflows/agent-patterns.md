@@ -99,9 +99,13 @@ Match the framework to the pattern, not to a leaderboard:
 
 ## Lock-in, honestly
 
-Three kinds, expiring at different speeds. **Model lock-in** — prompts tuned to one family — is portable with an evaluation set and a provider abstraction, though never free. **Orchestration lock-in** — graph definitions, checkpoint formats, state schemas — is stickiest, because operational tooling grows around it. **Capability lock-in** is the sneaky one: once you depend on built-in sandboxing, hooks or session resumption, replacing the framework means rebuilding safety, not swapping an import.
+Three kinds, expiring at different speeds.
 
-What survives a reorg: prompts, tool schemas and rubrics kept as plain data rather than framework objects; the framework behind a thin internal interface; and an evaluation suite that is framework-independent, so a migration is measured rather than argued about. Choose for the next year, not the next demo — can you resume a crashed run, inspect state mid-flight, cap spend, and require approval before a destructive step?
+**Model lock-in** — prompts tuned to one family — is portable with an evaluation set and a provider abstraction, though never free. **Orchestration lock-in** — graph definitions, checkpoint formats, state schemas — is stickiest, because operational tooling grows around it. **Capability lock-in** is the sneaky one: once you depend on built-in sandboxing, hooks or session resumption, replacing the framework means rebuilding safety, not swapping an import.
+
+What survives a reorg: prompts, tool schemas and rubrics kept as plain data rather than framework objects; the framework behind a thin internal interface; and an evaluation suite that is framework-independent, so a migration is measured rather than argued about.
+
+Choose for the next year, not the next demo — can you resume a crashed run, inspect state mid-flight, cap spend, and require approval before a destructive step?
 
 ## On the exam
 
