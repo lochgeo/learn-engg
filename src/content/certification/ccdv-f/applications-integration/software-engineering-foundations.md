@@ -65,6 +65,8 @@ Exponential growth keeps total wait bounded; **jitter** stops a fleet of workers
 
 ### Idempotency
 
+Timeouts and retries keep a call alive; they do not make a repeated write safe. That is the job of idempotency.
+
 Retrying a *read* is safe. Retrying a *write* is not: a duplicated "issue refund" or "send email" is a customer-visible defect. The Messages API does not provide an idempotency-key header, so idempotency is your design problem.
 
 The standard shape is an intent record with a deterministic key: write `refund:{ticket_id}` to your database with a unique constraint *before* calling any external system, record the outcome, and let replays check that row first. Where a downstream payment or mail provider supports its own idempotency key, pass the same key through. Retries then become safe by construction rather than by luck.

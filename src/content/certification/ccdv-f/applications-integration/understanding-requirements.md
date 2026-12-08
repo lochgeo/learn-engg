@@ -80,7 +80,7 @@ Expect questions that hand you a requirement and ask what kind it is, or which p
 
 ## Ambiguity and scope
 
-Ambiguity shows up in three costumes, and each has a different fix:
+Even a requirement that looks clear can hide ambiguity. It shows up in three costumes, and each has a different fix:
 
 - **Lexical** — "summarise the ticket" (how long? for whom?). Resolve by specifying audience and a length range.
 - **Boundary** — "handle refund requests" (which ones? partial? disputed?). Resolve by listing in-scope and explicitly out-of-scope cases.

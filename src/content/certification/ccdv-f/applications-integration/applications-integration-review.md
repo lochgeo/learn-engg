@@ -11,6 +11,8 @@ Mark a lesson complete only when you can explain *why* a design choice applies, 
 
 ## First choose the tool
 
+Most exam questions reduce to a single decision. Use this table as a fast lookup before you attempt the mastery check.
+
 | Clue in the question | Reach for |
 | --- | --- |
 | Outputs vary between runs, quality must be judged | Acceptance thresholds over an evaluation set |

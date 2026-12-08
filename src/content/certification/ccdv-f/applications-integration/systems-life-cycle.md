@@ -6,11 +6,13 @@ This is 2.8% of CCDV-F: a small slice, but it supplies the frame that the bigger
 
 ## The big idea
 
-Think of five phases and, crucially, three loops *backwards*. Discovery feeds design; design feeds build; build feeds operate; operate feeds retirement. But operations also feeds discovery (new failure modes), build (prompt fixes), and design (a component proved unnecessary). A healthy team treats those return arrows as planned work, not as interruptions.
+Picture five phases — and, crucially, three loops that run *backwards*. Discovery feeds design; design feeds build; build feeds operate; operate feeds retirement. But operations also feed discovery (new failure modes), build (prompt fixes) and design (a component proved unnecessary). A healthy team treats those return arrows as planned work, not as interruptions.
 
 The unifying principle: **every artifact that can change behaviour is versioned and evaluated together**. Code alone is not enough. A prompt edit with no code change can move accuracy by ten points.
 
 ## Start here
+
+The table below is the whole life cycle at a glance; the subsections that follow take each row in turn.
 
 | Phase | Question it answers | Main outputs | Exit gate |
 | --- | --- | --- | --- |

@@ -50,7 +50,7 @@ Human-in-the-loop is a design decision about reversibility. Drafts that a human 
 
 ### Graceful degradation
 
-Define a ladder and make each rung observable:
+When the model is slow, wrong or unavailable, the system still has to answer. Define a ladder and make each rung observable:
 
 1. Primary model, full context.
 2. Smaller/faster tier with a shortened context (quality drop, still useful).

@@ -1,6 +1,8 @@
 ## One endpoint, six ways to stop
 
-Strip away the SDKs and the frameworks and every Claude application is the same conversation: you POST a list of messages to `/v1/messages`, you get back a list of content blocks and a reason the model stopped. Learn that shape properly and most "why is my app behaving oddly?" questions answer themselves. This lesson follows a single request from body to response, then shows what each field obliges your code to do. API mechanics is 6.8% of CCDV-F, the third-largest of this domain's six sub-skills, and it rewards precision: the exam will happily ask what `stop_reason: "tool_use"` obliges *you* to do next.
+Strip away the SDKs and the frameworks and every Claude application is the same conversation: you POST a list of messages to `/v1/messages`, you get back a list of content blocks and a reason the model stopped. Learn that shape properly and most "why is my app behaving oddly?" questions answer themselves.
+
+This lesson follows a single request from body to response, then shows what each field obliges your code to do. API mechanics is 6.8% of CCDV-F, the third-largest of this domain's six sub-skills, and it rewards precision: the exam will happily ask what `stop_reason: "tool_use"` obliges *you* to do next.
 
 ## The big idea
 
@@ -11,6 +13,8 @@ Two consequences follow. Context is your responsibility: trim, summarise or cach
 ## Start here
 
 ### The request
+
+Every call starts with the request body. These are the fields you will actually set:
 
 | Field | Required | Meaning |
 | --- | --- | --- |

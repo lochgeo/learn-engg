@@ -32,7 +32,7 @@ Separate credentials per environment. One key shared across dev and prod means a
 
 ### Validate at startup
 
-Configuration that is read as loose strings fails late and obscurely. Parse it into a typed object once, at boot, and refuse to start if it is wrong.
+Once each value lives in the right home, the next job is to reject bad ones early. Configuration that is read as loose strings fails late and obscurely. Parse it into a typed object once, at boot, and refuse to start if it is wrong.
 
 ```python
 from typing import Literal
