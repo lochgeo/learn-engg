@@ -1,6 +1,6 @@
 ## One equation, several shapes
 
-The four curves already met do not announce themselves in exam questions. Instead you receive something like $Ax^2+2Hxy+By^2+2Gx+2Fy+C=0$ and must decide what it represents. There is a small invariant that answers this without plotting a single point: combine the coefficients of the squared and cross terms and compare the result with zero. The rest of the work — finding a centre, a vertex or an asymptote — follows after the type is known.
+The four curves from earlier lessons do not announce themselves in exam questions. Instead you receive something like $Ax^2+2Hxy+By^2+2Gx+2Fy+C=0$ and must decide what it represents. There is a small invariant that answers this without plotting a single point: combine the coefficients of the squared and cross terms and compare the result with zero. The rest of the work — finding a centre, a vertex or an asymptote — follows after the type is known.
 
 ## 1. The general second-degree equation
 
@@ -63,7 +63,7 @@ These are the stationary conditions for the quadratic part: shifting the origin 
 
 ## 5. A fully worked example
 
-Classify and reduce
+Classify and reduce the conic
 
 $$
 2x^2+3y^2-8x+12y+8=0.

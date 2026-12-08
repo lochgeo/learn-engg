@@ -64,7 +64,7 @@ $$
 S_1=CP^2-r^2.
 $$
 
-Thus $S_1<0$ means $P$ is inside, $S_1=0$ means it is on the circle, and $S_1>0$ means it is outside. If $P$ is outside and $T$ is a point of contact of a tangent from $P$, the radius $CT$ is perpendicular to the tangent. Pythagoras in triangle $CTP$ gives
+Thus $S_1=CP^2-r^2$ is called the **power of the point** $P$. It has a simple sign rule: $S_1<0$ means $P$ is inside, $S_1=0$ means it is on the circle, and $S_1>0$ means it is outside. If $P$ is outside and $T$ is a point of contact of a tangent from $P$, the radius $CT$ is perpendicular to the tangent. Pythagoras in triangle $CTP$ gives
 
 $$
 PT=\sqrt{CP^2-r^2}=\sqrt{S_1}.
@@ -74,7 +74,7 @@ Both tangents from the same outside point have this length, a fact that often sa
 
 ## 5. A parametric description
 
-For the circle $(x-h)^2+(y-k)^2=r^2$,
+A single angle can also trace the whole circle. For the circle $(x-h)^2+(y-k)^2=r^2$,
 
 $$
 x=h+r\cos\theta,\qquad y=k+r\sin\theta,

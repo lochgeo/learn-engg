@@ -50,7 +50,7 @@ $$
 Y^2=2a\left(X-\frac a2\right).
 $$
 
-The locus is another parabola, with vertex $(a/2,0)$ and latus rectum $a$. Notice the factor: $Y^2=2a(X-a/2)$ does *not* have coefficient $4a$, so its own parameter is $a/2$, not $a$.
+The locus is another parabola, with vertex $(a/2,0)$ and latus rectum $a$. Notice the factor: $Y^2=2a(X-a/2)$ does *not* have coefficient $4a$, so its focal parameter is $a/2$, not $a$.
 
 ## 5. Fully worked example
 
@@ -64,7 +64,7 @@ $$
 
 **Check by slope.** Rewriting gives $y=\frac12x+4$, so $m=\frac12$ and $c=4$. The slope condition gives $c=\frac{a}{m}=\frac{2}{1/2}=4$, agreeing exactly.
 
-**Check by substitution.** Put $y=2x+8$? No — use the line as $y=\frac12x+4$ in $y^2=8x$: $\left(\frac12x+4\right)^2=8x$ gives $\frac14x^2+4x+16=8x$, hence $\frac14x^2-4x+16=0$, or $(x-8)^2=0$. The double root at $x=8$ confirms tangency at $(8,8)$.
+**Check by substitution.** Write the line as $y=\frac12x+4$ and substitute it into $y^2=8x$: $\left(\frac12x+4\right)^2=8x$ gives $\frac14x^2+4x+16=8x$, hence $\frac14x^2-4x+16=0$, or $(x-8)^2=0$. The double root at $x=8$ confirms tangency at $(8,8)$.
 
 <learning-block type="mistake" title="Applying a discriminant to a straight line">
 

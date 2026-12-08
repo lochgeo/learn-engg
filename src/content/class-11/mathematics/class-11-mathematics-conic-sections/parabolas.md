@@ -1,6 +1,6 @@
 ## One focus, one line, one equal-distance rule
 
-A satellite dish collects parallel rays because every point on its curved surface is the same distance from a fixed point as from a fixed straight line. That single rule — distance to a point equals distance to a line — produces the parabola. It is the path of an unpowered projectile, the shape of a suspension cable under uniform load, and the first conic whose eccentricity is exactly one.
+A satellite dish focuses parallel rays onto a single point, a consequence of the rule that every point on its curved surface is the same distance from a fixed point as from a fixed straight line. That single rule — distance to a point equals distance to a line — produces the parabola. It is the path of an unpowered projectile, the shape of a suspension cable under uniform load, and the first conic whose eccentricity is exactly one.
 
 ## 1. Focus, directrix and the standard equation
 
