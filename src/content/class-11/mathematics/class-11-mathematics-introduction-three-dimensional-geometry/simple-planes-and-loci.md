@@ -35,9 +35,11 @@ The $x^2$, $y^2$ and $z^2$ terms cancel on both sides, leaving a **linear** equa
 
 ## 3. Intersections and quick checks
 
-Two planes that are not parallel meet in a line. For instance, $x = 0$ and $y = 0$ together force $x = y = 0$ while $z$ is free, so their intersection is the $z$-axis. A plane and a sphere can meet in a circle; if the distance from the sphere's centre to the plane exceeds the radius they do not meet at all.
+Two planes that are not parallel meet in a line. For instance, $x = 0$ and $y = 0$ together force $x = y = 0$ while $z$ is free, so their intersection is the $z$-axis.
 
-A useful habit is to test obvious points. If a plane passes through the origin, substituting $(0,0,0)$ must give equality. For a sphere, substituting its centre $(h,k,l)$ into the completed form $(x-h)^2+(y-k)^2+(z-l)^2$ must give $0$; substituting the same point into the expanded general form gives $-r^2$, since the centre is $r$ units away from every point on the sphere.
+A plane and a sphere can meet in a circle. If the distance from the sphere's centre to the plane exceeds the radius, they do not meet at all.
+
+A useful habit is to test obvious points. If a plane passes through the origin, substituting $(0,0,0)$ must give equality. For a sphere, substituting its centre $(h,k,l)$ into the completed form $(x-h)^2+(y-k)^2+(z-l)^2$ must give $0$. Substituting the same point into the expanded general form gives $-r^2$, since the centre is $r$ units away from every point on the sphere.
 
 ## 4. Worked examples
 
@@ -49,7 +51,7 @@ Expanding and cancelling $x^2$, $y^2$, $z^2$ and the constants gives $-2x = -2y$
 
 $$x = y.$$
 
-Sanity check: the midpoint of $AB$ is $(1/2, 1/2, 0)$, which satisfies $x = y$; and the plane's normal $(1, -1, 0)$ is parallel to the direction of $AB$, namely $(-1, 1, 0)$. Both checks confirm a perpendicular bisector plane.
+Sanity check: the midpoint of $AB$ is $(1/2, 1/2, 0)$, which satisfies $x = y$. Also, the plane's normal $(1, -1, 0)$ is parallel to the direction of $AB$, namely $(-1, 1, 0)$. Both checks confirm a perpendicular bisector plane.
 
 **Example 2 — intercepts of a plane.** For $2x + 3y - z = 6$:
 
@@ -61,7 +63,9 @@ Substituting each point back verifies the equation: $2(3) = 6$, $3(2) = 6$ and $
 
 <learning-block type="mistake" title="Thinking x = k is a line">
 
-In two dimensions $x = k$ draws a vertical line. In three dimensions $z$ is also free, so $x = k$ draws a plane parallel to the $YZ$ plane. Whenever a single linear equation in space seems to describe a line, ask which coordinate has been forgotten: a line needs two simultaneous linear equations, not one.
+In two dimensions $x = k$ draws a vertical line. In three dimensions $z$ is also free, so $x = k$ draws a plane parallel to the $YZ$ plane.
+
+Whenever a single linear equation in space seems to describe a line, ask which coordinate has been forgotten. A line needs two simultaneous linear equations, not one.
 
 </learning-block>
 

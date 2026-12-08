@@ -10,7 +10,9 @@ This chapter is four small tools that keep reappearing in combination. A focused
 | 4 | Simple planes and loci | 20 | The four simple planes and the sphere equation |
 | 5 | This mastery check | 25 | Blank paper; reveals only after an attempt |
 
-After each module, close the explanation and redo its "Try it yourself" questions from a blank page. Mark a module done only when you can state its formula *and* say when it stops applying. Take a short break before the mastery check. Once this feels comfortable, attempt the 50-minute JEE Main timed set.
+After each module, close the explanation and redo its "Try it yourself" questions from a blank page. Mark a module done only when you can state its formula *and* say when it stops applying.
+
+Take a short break before the mastery check. Once this feels comfortable, attempt the 50-minute JEE Main timed set.
 
 ## Choose the tool from the clue
 

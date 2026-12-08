@@ -2,7 +2,7 @@
 
 This is a **50-minute, no-notes** paper to attempt after the chapter lessons. Spend roughly 15 minutes on Section A, 15 on Section B, 10 on Section C and 10 on Section D. Mark anything that passes 90 seconds and return to it; one calculation should not consume the paper.
 
-Before writing, name the tool: a sign pattern, a distance formula, a section formula, normalised direction ratios, a product sum, or a locus equation. This is a pure geometry paper, so no physical constant such as $g$ is needed.
+Before writing, name the tool: a sign pattern, a distance formula, a section formula, normalised direction ratios, a product sum, or a locus equation. This is a pure geometry paper, so no physical constant such as $g$ is needed. Every question maps to one of the four chapter tools, so a wrong answer points straight back to the lesson to revisit.
 
 ## Conditions and formula sheet
 
@@ -179,6 +179,8 @@ The point dividing $(0,0,0)$ and $(6,9,12)$ internally in the ratio $1:2$ is:
 
 ## Section B — 5 numerical-value questions
 
+Work each answer down to a single number, then check it against the reveal.
+
 ### 11. Separation of two points
 
 Find the distance between $(1,2,3)$ and $(3,5,9)$.
@@ -225,7 +227,9 @@ The equation $x^2+y^2+z^2-2x+4y-4z+8=0$ represents a sphere. Find its radius.
 
 <details><summary>Answer</summary>
 
-Completing squares: $(x-1)^2 - 1 + (y+2)^2 - 4 + (z-2)^2 - 4 + 8 = 0$, hence $(x-1)^2+(y+2)^2+(z-2)^2 = 1$ and the radius is $1$ unit. Check: the centre is $(1,-2,2)$; in the completed form its left side is $0$, while substituting $(1,-2,2)$ into the original general form gives $1+4+4-2-8-8+8 = -1 = -r^2$, exactly as it should.
+Completing squares: $(x-1)^2 - 1 + (y+2)^2 - 4 + (z-2)^2 - 4 + 8 = 0$, hence $(x-1)^2+(y+2)^2+(z-2)^2 = 1$ and the radius is $1$ unit.
+
+Check: the centre is $(1,-2,2)$; in the completed form its left side is $0$, while substituting $(1,-2,2)$ into the original general form gives $1+4+4-2-8-8+8 = -1 = -r^2$, exactly as it should.
 
 </details>
 

@@ -28,7 +28,9 @@ is a set of **direction ratios** for the line. Unlike cosines, ratios are not un
 
 $$l = \frac{a}{\sqrt{a^2+b^2+c^2}},\quad m = \frac{b}{\sqrt{a^2+b^2+c^2}},\quad n = \frac{c}{\sqrt{a^2+b^2+c^2}}.$$
 
-The sign of the square root selects one of the two directions; reversing all three signs gives the other. For the line joining $(x_1,y_1,z_1)$ and $(x_2,y_2,z_2)$, a convenient set of ratios is simply the coordinate differences
+The sign of the square root selects one of the two directions; reversing all three signs gives the other.
+
+For the line joining $(x_1,y_1,z_1)$ and $(x_2,y_2,z_2)$, a convenient set of ratios is simply the coordinate differences
 
 $$(x_2 - x_1,\ y_2 - y_1,\ z_2 - z_1).$$
 
@@ -49,7 +51,7 @@ Two useful consequences follow:
 - **Perpendicular lines:** $a_1 a_2 + b_1 b_2 + c_1 c_2 = 0$.
 - **Parallel lines:** $\dfrac{a_1}{a_2} = \dfrac{b_1}{b_2} = \dfrac{c_1}{c_2}$.
 
-Because a line has no preferred direction in most geometry questions, the angle between two lines is taken as the acute or right angle. If the formula returns a negative cosine, report the angle using $|\cos\theta|$; the negative value only says the chosen directions happen to be opposed.
+Because a line has no preferred direction in most geometry questions, the angle between two lines is taken as the acute or right angle. If the formula returns a negative cosine, report the angle using $|\cos\theta|$. The negative value only says the chosen directions happen to be opposed.
 
 ## 4. Worked example
 
@@ -61,7 +63,7 @@ The length of this ratio vector is $\sqrt{9 + 16 + 0} = 5$, so the direction cos
 
 $$l = \frac{3}{5},\quad m = \frac{4}{5},\quad n = 0.$$
 
-Sanity checks: $l^2 + m^2 + n^2 = 9/25 + 16/25 + 0 = 1$. Because $n = 0$, the line is perpendicular to the $z$-axis, which agrees with $P$ and $Q$ having equal $z$-coordinates — the line is parallel to the $XY$ plane. The angle with the $x$-axis satisfies $\cos\alpha = 3/5$, so $\alpha \approx 53.1^\circ$.
+Sanity checks: $l^2 + m^2 + n^2 = 9/25 + 16/25 + 0 = 1$. Because $n = 0$, the line is perpendicular to the $z$-axis, which agrees with $P$ and $Q$ having equal $z$-coordinates — the line is parallel to the $XY$ plane. Finally, the angle with the $x$-axis satisfies $\cos\alpha = 3/5$, so $\alpha \approx 53.1^\circ$.
 
 <learning-block type="example" title="Testing perpendicularity without an angle">
 
@@ -71,7 +73,7 @@ For lines with ratios $(1, 2, 3)$ and $(-2, 1, 0)$ the product sum is $-2 + 2 + 
 
 <learning-block type="mistake" title="Forcing direction ratios to have unit length">
 
-Direction ratios need not satisfy $a^2 + b^2 + c^2 = 1$; only direction cosines do. Multiplying every ratio by the same number leaves the line unchanged, so infinitely many ratio triples describe one direction. If you find yourself solving $a^2+b^2+c^2=1$ for given ratios, you have mixed up the two ideas — divide by the square root instead.
+Direction ratios need not satisfy $a^2 + b^2 + c^2 = 1$; only direction cosines do. Multiplying every ratio by the same number leaves the line unchanged, so infinitely many ratio triples describe one direction. If you find yourself solving $a^2+b^2+c^2=1$ for given ratios, you have mixed up the two ideas. Divide by the square root instead.
 
 </learning-block>
 

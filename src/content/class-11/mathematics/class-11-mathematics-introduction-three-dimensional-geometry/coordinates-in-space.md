@@ -1,6 +1,8 @@
 ## Why a third coordinate is needed
 
-On a flat sheet two numbers pin down a point. A room, a city or a molecule is not flat: to say where something is you must also say how far above or below a chosen floor it sits. A corner of the room can serve as an origin, and the three edges meeting there give three mutually perpendicular directions. Once those directions are fixed and labelled, every point in space receives exactly three numbers.
+On a flat sheet two numbers pin down a point. A room, a city or a molecule is not flat: to say where something is you must also say how far above or below a chosen floor it sits.
+
+A corner of the room can serve as an origin, and the three edges meeting there give three mutually perpendicular directions. Once those directions are fixed and labelled, every point in space receives exactly three numbers. This module builds that address system, then shows how to read positions and distances from it.
 
 Picture the corner where two walls and the floor meet. Call it $O$. Along the three edges mark the $x$-, $y$- and $z$-axes, using the right-hand convention: curl the fingers of your right hand from the positive $x$-axis toward the positive $y$-axis and your thumb points along the positive $z$-axis. The axes are mutually perpendicular, and this rectangular system is what makes all the distance formulae in the chapter work.
 
@@ -63,11 +65,11 @@ Take $P(2, -3, 6)$.
 - Distances from the planes: $|x| = 2$ from $YZ$, $|y| = 3$ from $ZX$, $|z| = 6$ from $XY$.
 - Distance from the origin: $OP = \sqrt{2^2 + (-3)^2 + 6^2} = \sqrt{4 + 9 + 36} = \sqrt{49} = 7$.
 
-Sanity check: each coordinate is smaller than $7$, as a rectangular diagonal must be longer than any one of its components, and $49$ is a perfect square, so the answer is exact.
+Sanity check: each coordinate is smaller than $7$, as a rectangular diagonal must be longer than any one of its components. Also, $49$ is a perfect square, so the answer is exact.
 
 <learning-block type="example" title="Reading a point off the axes">
 
-For $Q(0, -5, 0)$: two coordinates vanish, so $Q$ lies on the $y$-axis, five units on the negative side. Its distance from the $ZX$ plane is $0$ and from the $XY$ plane is $0$, because it lies in both; its distance from the $YZ$ plane is $5$. From the origin it is $5$ units away.
+For $Q(0, -5, 0)$: two coordinates vanish, so $Q$ lies on the $y$-axis, five units on the negative side. Its distance from the $ZX$ plane is $0$ and from the $XY$ plane is $0$, because it lies in both. Its distance from the $YZ$ plane is $5$, and from the origin it is $5$ units away.
 
 </learning-block>
 

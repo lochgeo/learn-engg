@@ -20,6 +20,8 @@ $$AB = \sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2 + (z_2 - z_1)^2}.$$
 
 Geometrically $AB$ is the long diagonal of a rectangular box whose edges are the three coordinate differences. The expression is symmetric in $A$ and $B$, and it reduces to the earlier $OP$ formula when $A$ is the origin. It assumes rectangular axes.
 
+So far the formula is just Pythagoras applied twice, once in the horizontal plane and once vertically. The same projection trick now answers the division question.
+
 ## 2. Section formula for internal division
 
 Suppose $R(x, y, z)$ divides $AB$ **internally** in the ratio $m : n$, meaning $AR : RB = m : n$. Project everything onto the $x$-axis. Projection preserves ratios along a line, so
@@ -64,7 +66,7 @@ Let $A(1, 2, 3)$ and $B(3, 5, 9)$.
 
 $$R = \left(\frac{2\cdot 3 + 1\cdot 1}{3},\ \frac{2\cdot 5 + 1\cdot 2}{3},\ \frac{2\cdot 9 + 1\cdot 3}{3}\right) = \left(\frac{7}{3},\ 4,\ 7\right).$$
 
-Sanity check: $7/3 \approx 2.33$ lies between $1$ and $3$, $4$ lies between $2$ and $5$, and $7$ lies between $3$ and $9$. More precisely, $AR = \sqrt{(4/3)^2 + 2^2 + 4^2} = \sqrt{196/9} = 14/3$ while $RB = \sqrt{(2/3)^2 + 1^2 + 2^2} = \sqrt{49/9} = 7/3$, so $AR : RB = 2 : 1$ exactly.
+Sanity check: $7/3 \approx 2.33$ lies between $1$ and $3$, $4$ lies between $2$ and $5$, and $7$ lies between $3$ and $9$. More precisely, $AR = \sqrt{(4/3)^2 + 2^2 + 4^2} = \sqrt{196/9} = 14/3$, while $RB = \sqrt{(2/3)^2 + 1^2 + 2^2} = \sqrt{49/9} = 7/3$. Their ratio is $2 : 1$ exactly.
 
 <learning-block type="mistake" title="Reversing the ratio in the section formula">
 
