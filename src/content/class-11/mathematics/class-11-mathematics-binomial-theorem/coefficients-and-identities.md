@@ -14,7 +14,7 @@ $$
 P(1)=\sum_{r=0}^{n}\binom{n}{r}=2^n.
 $$
 
-The same principle works for any expression: **the sum of the coefficients of $P(x)$ is $P(1)$**. For $(1+2x)^n$ we get $(1+2)^n=3^n$, not $2^n$. For a two-variable expression $(a+b)^n$, set both variables to $1$ and obtain $2^n$ again.
+The same principle works for any expression: **the sum of the coefficients of $P(x)$ is $P(1)$**. One substitution replaces the whole expansion. For $(1+2x)^n$ we get $(1+2)^n=3^n$, not $2^n$. For a two-variable expression $(a+b)^n$, set both variables to $1$ and obtain $2^n$ again.
 
 ## 3. Even and odd coefficients
 
@@ -44,6 +44,8 @@ These follow from the factorial definition or from simple substitutions in $(1+x
 | $\displaystyle\sum_{r=0}^{n}r\binom{n}{r}=n2^{n-1}$ | differentiate $(1+x)^n$, then put $x=1$ |
 | $\displaystyle\sum_{r=0}^{n}r(r-1)\binom{n}{r}=n(n-1)2^{n-2}$ | differentiate twice, then put $x=1$ |
 
+The symmetry row also tells us where the coefficients peak. The **greatest binomial coefficient** is $\binom{n}{n/2}$ when $n$ is even, and the equal pair $\binom{n}{(n-1)/2}=\binom{n}{(n+1)/2}$ when $n$ is odd — the coefficients rise to the middle and then fall by symmetry.
+
 To justify the fourth row, differentiate the expansion:
 
 $$
@@ -52,8 +54,6 @@ $$
 
 Putting $x=1$ gives $n2^{n-1}$ on the left and the required sum on the right. The term $r=0$ contributes nothing, so including it changes nothing.
 
-The **greatest binomial coefficient** is $\binom{n}{n/2}$ when $n$ is even, and the equal pair $\binom{n}{(n-1)/2}=\binom{n}{(n+1)/2}$ when $n$ is odd — the coefficients rise to the middle and then fall by symmetry.
-
 ## 5. Worked example: identities in action
 
 For $n=5$, find the sum of coefficients, the even and odd sums, and $\sum r\binom{5}{r}$. Verify each directly.
@@ -61,7 +61,10 @@ For $n=5$, find the sum of coefficients, the even and odd sums, and $\sum r\bino
 **Sum:** $2^5=32$.
 
 **Even indices** ($r=0,2,4$): $\binom{5}{0}+\binom{5}{2}+\binom{5}{4}=1+10+5=16$.
-**Odd indices** ($r=1,3,5$): $\binom{5}{1}+\binom{5}{3}+\binom{5}{5}=5+10+1=16$. Each equals $2^{4}=16$, as predicted.
+
+**Odd indices** ($r=1,3,5$): $\binom{5}{1}+\binom{5}{3}+\binom{5}{5}=5+10+1=16$.
+
+Each equals $2^{4}=16$, as predicted.
 
 **Weighted sum:** the identity gives $5\cdot2^{4}=80$. Directly,
 

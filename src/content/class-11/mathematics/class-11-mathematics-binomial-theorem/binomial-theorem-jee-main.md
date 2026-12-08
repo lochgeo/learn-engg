@@ -1,6 +1,6 @@
 ## JEE Main sprint: how to use this set
 
-This is a **50-minute, no-notes** paper for after you finish the chapter lessons. This is a mathematics paper, so no physical constants are needed. Spend roughly 15 minutes on Section A, 20 on Section B, 10 on Section C, and 5 on Section D. Mark a question for review after 90 seconds; do not let one coefficient drag the whole paper down.
+This is a **50-minute, no-notes** paper for after you finish the chapter lessons. No physical constants are needed: every question is pure mathematics. Spend roughly 15 minutes on Section A, 20 on Section B, 10 on Section C, and 5 on Section D. Mark a question for review after 90 seconds; do not let one coefficient drag the whole paper down.
 
 The goal is not only an answer. Before writing anything, choose the tool: full expansion, general term, coefficient substitution, or a coefficient identity.
 

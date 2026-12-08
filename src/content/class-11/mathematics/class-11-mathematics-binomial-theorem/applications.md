@@ -4,7 +4,7 @@ The same general term that gave us middle terms also answers questions that look
 
 ## 1. The term independent of $x$
 
-In a binomial whose terms contain powers of $x$, the general term has the shape (coefficient)$\times x^{\text{some expression in }r}$. A term is **independent of $x$** — a constant term — when that exponent is zero. Set the exponent equal to zero, solve for $r$, and then evaluate the whole coefficient.
+In a binomial whose terms contain powers of $x$, the general term has the shape (a coefficient depending on $r$)$\times x^{\text{some expression in }r}$. A term is **independent of $x$** — a constant term — when that exponent is zero. Set the exponent equal to zero, solve for $r$, and then evaluate the whole coefficient.
 
 This is a two-part calculation. Finding $r$ uses only the powers; evaluating the term uses the binomial coefficient, every numeric factor inside the brackets, and the sign. Dropping one of those factors is the usual cause of a wrong answer.
 
@@ -65,6 +65,8 @@ $$
 The bracket is an integer, so $6^n-5n-1$ is divisible by $25$. Checks: $n=1$ gives $0$, $n=2$ gives $25$, $n=3$ gives $200$ — all multiples of $25$.
 
 ## 5. Selecting tools for a question
+
+Most exam questions announce which tool they need. Read the wording first, then match it to the table.
 
 | Clue in the question | Tool |
 | --- | --- |

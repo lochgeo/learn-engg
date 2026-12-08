@@ -1,6 +1,6 @@
 ## Why expand a power at all?
 
-Multiplying out $(a+b)^2$ or $(a+b)^3$ is easy enough. But $(1.02)^8$ to three decimal places, or the coefficient of a particular term in $(2x-3)^{12}$, cannot be found by patient multiplication. The **binomial theorem** replaces the whole repeated multiplication with one formula and tells us the exact multiplier of every term. A *binomial* is an expression with two terms; the theorem describes what happens when we raise such an expression to a power.
+Multiplying out $(a+b)^2$ or $(a+b)^3$ is easy enough. But $(1.02)^8$ to three decimal places, or the coefficient of a particular term in $(2x-3)^{12}$, would take far too much patient multiplication. The **binomial theorem** replaces the whole repeated multiplication with one formula and tells us the exact multiplier of every term. A *binomial* is an expression with two terms; the theorem describes what happens when we raise such an expression to a power.
 
 We state it first for a **positive integer** exponent $n$. That restriction matters: the finite sum below exists because $n$ counts how many factors we multiply together.
 
@@ -19,7 +19,7 @@ $$
 \binom{n}{r}=\frac{n!}{r!(n-r)!},\qquad 0\le r\le n.
 $$
 
-Each bracket $\binom{n}{r}$ is an ordinary integer; $\binom{n}{0}=\binom{n}{n}=1$. The expansion contains exactly $n+1$ terms, because $r$ takes the values $0,1,2,\ldots,n$. The power of $a$ falls from $n$ to $0$ while the power of $b$ rises from $0$ to $n$, so in every term the two powers add to $n$.
+Each binomial coefficient $\binom{n}{r}$ is an ordinary integer; $\binom{n}{0}=\binom{n}{n}=1$. The expansion contains exactly $n+1$ terms, because $r$ takes the values $0,1,2,\ldots,n$. The power of $a$ falls from $n$ to $0$ while the power of $b$ rises from $0$ to $n$, so in every term the two powers add to $n$.
 
 ## 2. Where the coefficients come from
 
@@ -35,7 +35,7 @@ This argument also explains two features at once: why the coefficient of $a^{n-r
 
 ## 3. When the second term is negative
 
-Since $-b$ is just another expression, replace $b$ by $-b$ in the theorem:
+Most expansions in practice carry a minus sign, so it is worth isolating that case. Since $-b$ is just another expression, replace $b$ by $-b$ in the theorem:
 
 $$
 (a-b)^n=\sum_{r=0}^{n}\binom{n}{r}a^{n-r}(-b)^r
@@ -46,7 +46,7 @@ The signs now alternate: positive, negative, positive, and so on, because $(-1)^
 
 ## 4. A fully worked expansion
 
-Expand $(2a-b)^4$ and check the result.
+Let us run the full recipe on $(2a-b)^4$ and check the result.
 
 **Step 1 — write the template.** Here the first term is $2a$, the second is $-b$, and $n=4$:
 

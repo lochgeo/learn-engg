@@ -1,6 +1,6 @@
 ## Your study plan for today
 
-This chapter is four connected tools, not four formulas to memorise. A focused first pass takes about **1½ hours**, plus a short break:
+This chapter is four connected tools, not four formulas to memorise. A focused first pass takes about **1¾ hours**, plus a short break:
 
 | Stage | Time |
 | --- | --- |
@@ -10,7 +10,9 @@ This chapter is four connected tools, not four formulas to memorise. A focused f
 | Applications: constants, approximations, divisibility | 20 min |
 | This mastery check | 25 min |
 
-After each lesson, close the explanation and try its questions from a blank page. Mark a lesson complete only when you can say *why* the method applies, not just what answer it produced. Take a short break after the second stage.
+After each lesson, close the explanation and try its questions from a blank page. Mark a lesson complete only when you can say *why* the method applies, not just what answer it produced.
+
+Take a short break after the second stage; the later lessons build on both halves of the toolkit.
 
 Once you can solve these one at a time, use the **JEE Main timed practice** module for a $50$-minute mixed paper. Its value is in choosing a tool quickly under pressure.
 

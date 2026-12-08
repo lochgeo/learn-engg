@@ -10,9 +10,11 @@ $$
 T_{r+1}=\binom{n}{r}a^{n-r}b^r,\qquad r=0,1,2,\ldots,n.
 $$
 
-It is called the **general term** because one formula generates every term: put $r=0$ for the first, $r=1$ for the second, and so on. The index $r$ counts how many times the second term $b$ has been chosen; $T_{r+1}$ is that term's position in the expansion. Notice the deliberate offset — the $(r+1)$th term uses $\binom{n}{r}$, not $\binom{n}{r+1}$.
+It is called the **general term** because one formula generates every term: put $r=0$ for the first, $r=1$ for the second, and so on.
 
-To find a requested term, follow two steps: write $T_{r+1}$ for the particular binomial, then use the power of the variable to solve for $r$ before evaluating the coefficient.
+The index $r$ counts how many times the second term $b$ has been chosen; $T_{r+1}$ is that term's position in the expansion. Notice the deliberate offset — the $(r+1)$th term uses $\binom{n}{r}$, not $\binom{n}{r+1}$.
+
+To find a requested term, follow two steps: write $T_{r+1}$ for the binomial in the question, then use the power of the variable to solve for $r$ before evaluating the coefficient.
 
 ## 2. Locating the middle of an expansion
 
@@ -50,7 +52,9 @@ $$
 
 So the middle terms are $\dfrac{4032}{x^3}$ and $-\dfrac{2016}{x^6}$.
 
-**Sanity check.** The exponent $9-3r$ falls by $3$ each time $r$ increases by $1$, so moving from $r=4$ to $r=5$ should take $x^{-3}$ to $x^{-6}$ — it does. The signs alternate $(-1)^r$, giving positive then negative, as expected for a binomial with a minus sign. The two coefficients are not equal here because the numeric factors $2^{9-r}$ differ; only the bare binomial coefficients $\binom{9}{4}$ and $\binom{9}{5}$ are equal.
+**Sanity check.** The exponent $9-3r$ falls by $3$ each time $r$ increases by $1$, so moving from $r=4$ to $r=5$ should take $x^{-3}$ to $x^{-6}$ — it does. The signs alternate $(-1)^r$, giving positive then negative, as expected for a binomial with a minus sign.
+
+The two coefficients are not equal here because the numeric factors $2^{9-r}$ differ; only the bare binomial coefficients $\binom{9}{4}$ and $\binom{9}{5}$ are equal.
 
 <learning-block type="mistake" title="Off by one in the term number">
 
