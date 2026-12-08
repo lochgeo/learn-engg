@@ -24,11 +24,13 @@ $$
 \boxed{\;d=\frac{|Ax_1+By_1+C|}{\sqrt{A^2+B^2}}\;}.
 $$
 
-The absolute value is essential: distance is non-negative, while $Ax_1+By_1+C$ can have either sign (its sign tells which side of the line the point lies on). If $d=0$, the point is on the line. Setting $x_1=y_1=0$ recovers the distance $\frac{|C|}{\sqrt{A^2+B^2}}$ from the origin found earlier.
+The absolute value is essential: distance is non-negative, while $Ax_1+By_1+C$ can have either sign (its sign tells which side of the line the point lies on). If $d=0$, the point is on the line.
+
+Setting $x_1=y_1=0$ recovers the distance $\frac{|C|}{\sqrt{A^2+B^2}}$ from the origin found earlier.
 
 ## 2. Distance between parallel lines
 
-Write two parallel lines with **the same** $A$ and $B$: $Ax+By+C_1=0$ and $Ax+By+C_2=0$. Any point on the first satisfies $Ax+By=-C_1$, so applying the formula above gives
+The same formula answers a second question: how far apart are two parallel lines? Write them with **the same** $A$ and $B$: $Ax+By+C_1=0$ and $Ax+By+C_2=0$. Any point on the first satisfies $Ax+By=-C_1$, so applying the formula above gives
 
 $$
 \boxed{\;d=\frac{|C_1-C_2|}{\sqrt{A^2+B^2}}\;}.

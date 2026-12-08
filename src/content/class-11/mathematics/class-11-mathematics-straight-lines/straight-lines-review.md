@@ -16,6 +16,8 @@ Work each stage with the answers hidden, then check. Mark a stage complete only 
 
 ## Choose the tool first
 
+Before any algebra, match the wording of the question to the method it points to.
+
 | Clue in the question | Start with |
 | --- | --- |
 | "distance between two points", "midpoint", "ratio $m:n$" | Distance formula or section formula (weights cross over). |

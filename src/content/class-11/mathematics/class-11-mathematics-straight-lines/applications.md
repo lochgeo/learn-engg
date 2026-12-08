@@ -24,13 +24,15 @@ Useful checks: $P'$ has the same perpendicular distance from $L$ as $P$, and the
 
 ## 3. Angle bisectors
 
-A point on either bisector of two lines is equidistant from them. Using the distance formula,
+The distance formula can also split an angle evenly. A point on either bisector of two lines is equidistant from them. Using the distance formula,
 
 $$
 \frac{A_1x+B_1y+C_1}{\sqrt{A_1^2+B_1^2}}=\pm\frac{A_2x+B_2y+C_2}{\sqrt{A_2^2+B_2^2}}
 $$
 
-gives the two bisectors, one for each sign. To decide which is the internal bisector of a particular angle, evaluate the two normalised expressions at a point known to lie inside that angle; the correct sign is the one making the two sides agree in sign there. For the coordinate axes $y=0$ and $x=0$ the equation is $|y|=|x|$, so the bisectors are $y=x$ and $y=-x$.
+gives the two bisectors, one for each sign. To decide which is the internal bisector of a particular angle, evaluate the two normalised expressions at a point known to lie inside that angle; the correct sign is the one making the two sides agree in sign there.
+
+For the coordinate axes $y=0$ and $x=0$ the equation is $|y|=|x|$, so the bisectors are $y=x$ and $y=-x$.
 
 ## 4. Area and concurrency
 

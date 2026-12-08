@@ -32,6 +32,8 @@ Conversely, choosing $\lambda$ picks out one member, so an extra condition — p
 
 ## 3. Worked example
 
+Here is how the family idea handles a typical exam question.
+
 Find the line through the intersection of $2x+3y-5=0$ and $x-y-5=0$ that is parallel to $3x-2y=0$.
 
 **Step 1: the hinge.** From $x=y+5$, substitute into the first equation: $2(y+5)+3y-5=0$, so $5y+5=0$, giving $y=-1$ and $x=4$. The intersection is $P(4,-1)$.

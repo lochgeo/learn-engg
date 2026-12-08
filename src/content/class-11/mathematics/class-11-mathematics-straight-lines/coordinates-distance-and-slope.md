@@ -16,7 +16,7 @@ The differences are squared, so the order of the points is irrelevant and the re
 
 ## 2. Dividing a segment
 
-Suppose $P(x,y)$ divides the segment from $A(x_1,y_1)$ to $B(x_2,y_2)$ internally in the ratio $m:n$, meaning $AP:PB=m:n$. Similar triangles on the two coordinate differences give
+Knowing the length of a segment, we often also want a particular point *along* it. Suppose $P(x,y)$ divides the segment from $A(x_1,y_1)$ to $B(x_2,y_2)$ internally in the ratio $m:n$, meaning $AP:PB=m:n$. Similar triangles on the two coordinate differences give
 
 $$
 \boxed{\;P=\left(\frac{mx_2+nx_1}{m+n},\ \frac{my_2+ny_1}{m+n}\right)\;}.
@@ -68,7 +68,9 @@ $$
 
 <learning-block type="mistake" title="Mixing up the two coordinate differences">
 
-The most common error is writing the slope upside down as $\dfrac{x_2-x_1}{y_2-y_1}$, or subtracting the coordinates of the two points in opposite orders in numerator and denominator. Whatever order you choose, use it in **both**: $\frac{y_2-y_1}{x_2-x_1}=\frac{y_1-y_2}{x_1-x_2}$, but $\frac{y_2-y_1}{x_1-x_2}$ is the negative of the slope. A second trap is assigning slope $0$ to a vertical line; vertical means *undefined*, horizontal means $0$. Check a line's direction on a quick sketch before trusting the sign.
+The most common error is writing the slope upside down as $\dfrac{x_2-x_1}{y_2-y_1}$, or subtracting the coordinates of the two points in opposite orders in numerator and denominator. Whatever order you choose, use it in **both**: $\frac{y_2-y_1}{x_2-x_1}=\frac{y_1-y_2}{x_1-x_2}$, but $\frac{y_2-y_1}{x_1-x_2}$ is the negative of the slope.
+
+A second trap is assigning slope $0$ to a vertical line; vertical means *undefined*, horizontal means $0$. Check a line's direction on a quick sketch before trusting the sign.
 
 </learning-block>
 

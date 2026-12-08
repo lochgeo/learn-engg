@@ -27,7 +27,7 @@ A point fixed in the plane acquires different numbers, but distances, angles and
 
 ## 3. Removing first-degree terms
 
-For a central conic written as
+A common use of the shift is to simplify a central conic. For one written as
 
 $$
 ax^2+2hxy+by^2+2gx+2fy+c=0
@@ -44,7 +44,9 @@ $$
 aX^2+2hXY+bY^2+\underbrace{(g\alpha+f\beta+c)}_{\text{new constant}}=0.
 $$
 
-The constant simplifies because $a\alpha^2+2h\alpha\beta+b\beta^2+2g\alpha+2f\beta+c$ can be regrouped as $\alpha(a\alpha+h\beta+g)+\beta(h\alpha+b\beta+f)+(g\alpha+f\beta+c)$, and the first two brackets vanish. This is why the centre of a central conic is exactly the point that kills the linear terms.
+The constant simplifies because $a\alpha^2+2h\alpha\beta+b\beta^2+2g\alpha+2f\beta+c$ can be regrouped as $\alpha(a\alpha+h\beta+g)+\beta(h\alpha+b\beta+f)+(g\alpha+f\beta+c)$, and the first two brackets vanish.
+
+This is why the centre of a central conic is exactly the point that kills the linear terms.
 
 ## 4. Fully worked examples
 

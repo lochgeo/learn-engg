@@ -1,6 +1,8 @@
 ## From a slope to a whole line
 
-A slope tells you a line's direction, and a point tells you where it sits. Together they fix the line completely. The useful question is how to write that fix as one equation that every point on the line satisfies — and, equally, how to recognise the line's intercepts and its perpendicular distance from the origin directly from that equation. Different exam clues make different forms convenient, so this lesson collects them and shows how to move between them.
+A slope tells you a line's direction, and a point tells you where it sits. Together they fix the line completely. The useful question is how to write that fix as one equation that every point on the line satisfies — and, equally, how to recognise the line's intercepts and its perpendicular distance from the origin directly from that equation.
+
+Different exam clues make different forms convenient, so this lesson collects them and shows how to move between them.
 
 Throughout, $(x,y)$ denotes a *general* point on the line and $(x_1,y_1)$ a known point on it.
 
@@ -58,7 +60,7 @@ The sanity check is $\cos^2\alpha+\sin^2\alpha=1$: substituting the foot $(p\cos
 
 ## 4. General form and conversions
 
-Every line, vertical ones included, can be written as
+The forms so far each start from a slope, two points or the intercepts. One more covers every case, including vertical lines:
 
 $$
 \boxed{\;Ax+By+C=0\;}\qquad (A,B\ \text{not both zero}).
