@@ -27,6 +27,8 @@ $$P(E)=\frac{|E|}{n}=\frac{\text{number of favourable outcomes}}{\text{total num
 
 ## 3. Results derived from the axioms
 
+Everything else we need follows from those three rules. We derive the most useful consequences here.
+
 **The impossible event.** Since $\varnothing\cup S=S$ and the two are disjoint, axiom 3 gives $P(\varnothing)+P(S)=P(S)$, hence
 
 $$P(\varnothing)=0.$$

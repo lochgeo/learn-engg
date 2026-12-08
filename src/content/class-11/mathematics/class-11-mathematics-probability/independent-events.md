@@ -1,6 +1,6 @@
 ## When information does not help
 
-Toss a coin and roll a die. Knowing that the coin landed heads tells you nothing about the die: the chance of a six is still $\frac16$. Such events are **independent**. This is a precise mathematical condition, not a vague claim that the events "look unrelated", and this lesson states it exactly, separates it from mutual exclusivity, and develops the formulas that follow.
+Toss a coin and roll a die. Knowing that the coin landed heads tells you nothing about the die: the chance of a six is still $\frac16$. Such events are **independent**. This is a precise mathematical condition, not a vague claim that the events "look unrelated". This lesson states the condition exactly, separates it from mutual exclusivity, and develops the formulas that follow.
 
 ## 1. Definition
 
@@ -28,6 +28,8 @@ These two ideas are frequently confused because both concern events occurring to
 The conditions are almost opposites. If $P(A)>0$ and $P(B)>0$, mutually exclusive events **cannot** be independent, because $0\ne P(A)P(B)$. Conversely, independent events with positive probabilities **cannot** be mutually exclusive, because their intersection has positive probability. "Rolling an even number" and "rolling an odd number" are mutually exclusive but strongly dependent: knowing one occurred rules out the other completely.
 
 ## 3. Consequences you can use
+
+A few short results follow directly from the definition and save work in problems.
 
 **Complements preserve independence.** If $A$ and $B$ are independent, then so are $A'$ and $B$:
 

@@ -10,7 +10,7 @@ Before writing any formula, work through these steps.
 2. **Translate the wording.** "Or" suggests a union; "and" suggests an intersection; "not" suggests a complement; "given that" signals conditioning.
 3. **Check relationships.** Are the events mutually exclusive? Are they stated to be independent? The answer selects the formula.
 4. **Choose and compute.** Use counting for equally likely spaces, the addition rule for unions, the multiplication rule for intersections, and independence only where justified.
-5. **Sanity-check.** A probability lies in $[0,1]$; a posterior lies between 0 and 1; disjoint pieces of the whole must sum to 1.
+5. **Sanity-check.** Every probability lies in $[0,1]$, and disjoint pieces of the whole must sum to 1.
 
 ## 2. The law of total probability
 
@@ -40,7 +40,7 @@ This is **Bayes' theorem**. The term $P(A_i)$ is the **prior** belief in case $i
 
 ## 4. Repeated independent trials
 
-Many problems involve the same experiment repeated $n$ times with a constant success probability $p$ and independent trials. If $X$ is the number of successes, then
+The same rules also cover a trial repeated many times. Suppose the experiment runs for $n$ independent trials, each with the same success probability $p$, and let $X$ be the number of successes. Then
 
 $$P(X=r)=\binom{n}{r}p^{\,r}(1-p)^{\,n-r},\qquad r=0,1,\ldots,n.$$
 

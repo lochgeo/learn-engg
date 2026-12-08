@@ -49,6 +49,8 @@ These are **De Morgan's laws**: "not ($A$ or $B$)" means "not $A$ **and** not $B
 
 ## 4. Special relationships between events
 
+Two events can stand in a few relationships that recur throughout the chapter.
+
 **Mutually exclusive (disjoint) events.** $A$ and $B$ are mutually exclusive if they cannot occur together: $A\cap B=\varnothing$. Rolling a 2 and rolling a 5 on one die are mutually exclusive.
 
 **Exhaustive events.** A collection $A_1,\ldots,A_k$ is exhaustive if together they cover the whole sample space: $A_1\cup\cdots\cup A_k=S$. "Even" and "odd" on a die are both mutually exclusive *and* exhaustive.
@@ -76,7 +78,9 @@ Two fair dice are rolled; record the ordered pair $(i,j)$. Let
 - $A$ = "the sum is at least 10",
 - $B$ = "both dice show the same number" (a doublet).
 
-List the outcomes. $A=\{(4,6),(5,5),(6,4),(5,6),(6,5),(6,6)\}$, so $|A|=6$. $B=\{(1,1),(2,2),(3,3),(4,4),(5,5),(6,6)\}$, so $|B|=6$. The overlap is $A\cap B=\{(5,5),(6,6)\}$, so $|A\cap B|=2$. Therefore
+First, list the outcomes of each event. $A=\{(4,6),(5,5),(6,4),(5,6),(6,5),(6,6)\}$, so $|A|=6$, and $B=\{(1,1),(2,2),(3,3),(4,4),(5,5),(6,6)\}$, so $|B|=6$.
+
+The overlap is $A\cap B=\{(5,5),(6,6)\}$, so $|A\cap B|=2$. Therefore
 
 $$|A\cup B|=6+6-2=10.$$
 

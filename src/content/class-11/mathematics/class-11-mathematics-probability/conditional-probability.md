@@ -10,7 +10,7 @@ For equally likely outcomes this gives the intuitive ratio
 
 $$P(A\mid B)=\frac{|A\cap B|}{|B|},\qquad |B|>0.$$
 
-To obtain a formula that also works when outcomes are not equally likely, divide numerator and denominator by $n(S)$ in the equally likely case:
+The counting form works only for equally likely outcomes. To reach a formula that holds in general, divide numerator and denominator of that ratio by $n(S)$:
 
 $$\frac{|A\cap B|}{n(S)}\Big/\frac{|B|}{n(S)}=\frac{P(A\cap B)}{P(B)}.$$
 
@@ -46,7 +46,7 @@ So every rule already derived — complement, addition and so on — can be used
 
 ## 4. A worked example with two dice
 
-Two fair dice are rolled. Let $B$ be "the sum is 8" and $A$ be "at least one die shows a 5". Find $P(A\mid B)$ and $P(B\mid A)$.
+Let us see the definition at work. Two fair dice are rolled. Let $B$ be "the sum is 8" and $A$ be "at least one die shows a 5". Find $P(A\mid B)$ and $P(B\mid A)$.
 
 **Step 1 — the conditioning event.** $B=\{(2,6),(3,5),(4,4),(5,3),(6,2)\}$, so $P(B)=\dfrac{5}{36}$.
 
