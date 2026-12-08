@@ -26,7 +26,7 @@ Again the exponent is $n-1$, not $n$: the first term has had no multiplications.
 
 ## 2. Sum of the first $n$ terms
 
-Let $S_n=a+ar+ar^2+\cdots+ar^{n-1}$. Multiply the whole sum by $r$:
+To add the terms without listing them, use a subtraction trick. Let $S_n=a+ar+ar^2+\cdots+ar^{n-1}$. Multiply the whole sum by $r$:
 
 $$
 rS_n=ar+ar^2+\cdots+ar^{n-1}+ar^{n}.
@@ -48,7 +48,9 @@ $$
 \boxed{\,S_\infty=\frac{a}{1-r}\quad\text{only when }|r|<1\,}.
 $$
 
-If $|r|\ge1$ the terms do not shrink to zero and the infinite sum **does not converge**; for $r=1$ the partial sums grow in magnitude without settling, and for $r=-1$ they oscillate. This condition is not a technicality — it is the most tested point in the topic. For example, $1,2,4,8,\ldots$ has $r=2$ and no finite sum to infinity, whereas $1,\tfrac12,\tfrac14,\ldots$ has sum $2$.
+If $|r|\ge1$ the terms do not shrink to zero and the infinite sum **does not converge**; for $r=1$ the partial sums grow in magnitude without settling, and for $r=-1$ they oscillate.
+
+This condition is not a technicality — it is the most tested point in the topic. For example, $1,2,4,8,\ldots$ has $r=2$ and no finite sum to infinity, whereas $1,\tfrac12,\tfrac14,\ldots$ has sum $2$.
 
 ## 4. Geometric mean
 
@@ -58,7 +60,9 @@ $$
 b^2=ac\quad\Longrightarrow\quad b=\sqrt{ac}.
 $$
 
-We call $b$ the **geometric mean** of $a$ and $c$. For positive numbers it is the counterpart of the arithmetic mean $\tfrac12(a+c)$, and the two means will be compared in a later lesson. Inserting $m$ geometric means between positive $a$ and $c$ requires $r=\left(\dfrac ca\right)^{1/(m+1)}$, again because there are $m+1$ equal steps.
+We call $b$ the **geometric mean** of $a$ and $c$. For positive numbers it is the counterpart of the arithmetic mean $\tfrac12(a+c)$, and the two means will be compared in a later lesson.
+
+Inserting $m$ geometric means between positive $a$ and $c$ requires $r=\left(\dfrac ca\right)^{1/(m+1)}$, again because there are $m+1$ equal steps.
 
 ## 5. A fully worked example
 
@@ -78,7 +82,9 @@ $$
 
 **(iii) Decide whether the infinite sum exists.** Since $|r|=3>1$, it does not; the terms grow and no finite total is approached.
 
-**Sanity check.** Listing the six terms gives $2+6+18+54+162+486=728$, matching the formula. The last term $486$ is more than half of the total $728$, which is exactly what we expect when the ratio is greater than $1$ — early terms are negligible compared with late ones. For contrast, the GP $1,\tfrac12,\tfrac14,\ldots$ has $S_\infty=\dfrac{1}{1-1/2}=2$, and its partial sums $1,\ 1.5,\ 1.75,\ 1.875,\ldots$ visibly approach $2$.
+**Sanity check.** Listing the six terms gives $2+6+18+54+162+486=728$, matching the formula. The last term $486$ is more than half of the total $728$, which is exactly what we expect when the ratio is greater than $1$ — early terms are negligible compared with late ones.
+
+For contrast, the GP $1,\tfrac12,\tfrac14,\ldots$ has $S_\infty=\dfrac{1}{1-1/2}=2$, and its partial sums $1,\ 1.5,\ 1.75,\ 1.875,\ldots$ visibly approach $2$.
 
 <learning-block type="mistake" title="Using the infinite-sum formula without checking the ratio">
 

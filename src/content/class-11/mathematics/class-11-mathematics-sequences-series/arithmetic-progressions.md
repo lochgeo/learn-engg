@@ -36,7 +36,7 @@ A useful companion form is $a_n=dn+(a-d)$, which shows that an AP's general term
 
 ## 3. The sum of the first $n$ terms
 
-Let $l=a_n=a+(n-1)d$ be the last term we want to include. Write the sum forwards and backwards:
+Let $l=a_n=a+(n-1)d$ be the last term we want to include. To add the terms without listing them all, we use a pairing trick: write the sum forwards and backwards:
 
 $$
 S_n=a+(a+d)+(a+2d)+\cdots+(l-d)+l,
@@ -85,7 +85,9 @@ $$
 3+(n-1)4=99\ \Rightarrow\ 4(n-1)=96\ \Rightarrow\ n=25.
 $$
 
-**Sanity check.** The general term simplifies to $a_n=4n-1$. It gives $a_1=3$, $a_4=15$ and $a_{20}=79$, matching the list. The average of the first and last of the twenty terms is $(3+79)/2=41$, and $20\times41=820$, confirming the sum. Finally $a_{25}=4(25)-1=99$, so part (iii) is consistent.
+**Sanity check.** The general term simplifies to $a_n=4n-1$. It gives $a_1=3$, $a_4=15$ and $a_{20}=79$, matching the list.
+
+The average of the first and last of the twenty terms is $(3+79)/2=41$, and $20\times41=820$, confirming the sum. Finally $a_{25}=4(25)-1=99$, so part (iii) is consistent.
 
 <learning-block type="mistake" title="One step too many in the nth term">
 
@@ -95,7 +97,9 @@ The most common error is writing $a_n=a+nd$ instead of $a+(n-1)d$. The first ter
 
 ## 6. Recognising an AP in disguise
 
-Because $a_n$ is linear in $n$, a sequence defined by $a_n=pn+q$ is an AP with common difference $p$. This is often faster than computing differences term by term. Conversely, if the partial sums are quadratic with no constant term, say $S_n=\alpha n^2+\beta n$, then $a_n=S_n-S_{n-1}=2\alpha n+(\beta-\alpha)$, an AP with difference $2\alpha$. These two tests appear frequently in examination questions and link back to the relation from **Sequences and series**.
+Because $a_n$ is linear in $n$, a sequence defined by $a_n=pn+q$ is an AP with common difference $p$. This is often faster than computing differences term by term.
+
+Conversely, if the partial sums are quadratic with no constant term, say $S_n=\alpha n^2+\beta n$, then $a_n=S_n-S_{n-1}=2\alpha n+(\beta-\alpha)$, an AP with difference $2\alpha$. These two tests appear frequently in examination questions and link back to the relation from **Sequences and series**.
 
 A related but different pattern is a geometric progression, where the ratio, not the difference, is constant. We turn to it next.
 

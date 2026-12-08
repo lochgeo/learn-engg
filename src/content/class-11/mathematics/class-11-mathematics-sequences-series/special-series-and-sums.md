@@ -6,7 +6,7 @@ Throughout this lesson $n$ is a positive integer.
 
 ## 1. Sum of the first $n$ natural numbers
 
-Use the difference of consecutive squares:
+A telescoping identity does the work. Start from the difference of consecutive squares:
 
 $$
 (k+1)^2-k^2=2k+1.
@@ -75,7 +75,9 @@ $$
 \boxed{\sum_{k=1}^{n}k^3=\left[\frac{n(n+1)}{2}\right]^2}.
 $$
 
-The sum of the first $n$ cubes is the **square** of the sum of the first $n$ numbers — a striking identity worth checking on small cases. One more useful result follows from the first formula:
+The sum of the first $n$ cubes is the **square** of the sum of the first $n$ numbers — a striking identity worth checking on small cases.
+
+One more useful result follows from the first formula:
 
 $$
 \sum_{k=1}^{n}(2k-1)=2\cdot\frac{n(n+1)}{2}-n=n^2,
@@ -85,7 +87,9 @@ the sum of the first $n$ odd numbers.
 
 ## 4. The method: write the general term first
 
-For an unfamiliar series, do not guess a formula for the total. Write the $k$th term $a_k$, simplify it, express it using $k$, $k^2$ or $k^3$, and then apply the three standard sums. Linearity lets us add and subtract those sums term by term:
+For an unfamiliar series, do not guess a formula for the total. Write the $k$th term $a_k$, simplify it, express it using $k$, $k^2$ or $k^3$, and then apply the three standard sums.
+
+Linearity lets us add and subtract those sums term by term:
 
 $$
 \sum_{k=1}^{n}(\alpha k^2+\beta k+\gamma)=\alpha\sum k^2+\beta\sum k+\gamma n.
@@ -119,7 +123,9 @@ $$
 S_{20}=\frac{20\cdot21\cdot22}{3}=\frac{9240}{3}=3080.
 $$
 
-**Sanity check.** At $n=1$ the formula gives $\tfrac{1\cdot2\cdot3}{3}=2$, the first term. At $n=2$ it gives $\tfrac{2\cdot3\cdot4}{3}=8$, and indeed $1\cdot2+2\cdot3=2+6=8$. Independently, $\sum_{1}^{20}k^2=\tfrac{20\cdot21\cdot41}{6}=2870$ and $\sum_{1}^{20}k=210$, totalling $3080$. The checks agree.
+**Sanity check.** At $n=1$ the formula gives $\tfrac{1\cdot2\cdot3}{3}=2$, the first term. At $n=2$ it gives $\tfrac{2\cdot3\cdot4}{3}=8$, and indeed $1\cdot2+2\cdot3=2+6=8$.
+
+Independently, $\sum_{1}^{20}k^2=\tfrac{20\cdot21\cdot41}{6}=2870$ and $\sum_{1}^{20}k=210$, totalling $3080$. The checks agree.
 
 <learning-block type="mistake" title="Squaring a sum is not summing the squares">
 

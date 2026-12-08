@@ -22,7 +22,7 @@ The same sequence can have several rules; we usually choose the simplest one tha
 
 ## 2. What a series is, and sigma notation
 
-Adding the terms of a sequence produces a **series**:
+With the terms in hand, the natural next question is how to add them. Adding the terms of a sequence produces a **series**:
 
 $$
 a_1+a_2+a_3+\cdots+a_n+\cdots
@@ -46,7 +46,7 @@ for a constant $c$. A series is **finite** if it has finitely many terms; an inf
 
 ## 3. The key relation between a term and a partial sum
 
-Suppose we know the partial sum $S_n$ but not the individual terms. Write the sums for $n$ and for $n-1$:
+A short subtraction links these two ideas. Suppose we know the partial sum $S_n$ but not the individual terms. Write the sums for $n$ and for $n-1$:
 
 $$
 S_n=a_1+a_2+\cdots+a_{n-1}+a_n,\qquad
@@ -83,7 +83,9 @@ $$
 
 <learning-block type="mistake" title="Mixing up a term with a sum">
 
-The commonest error is treating $S_n$ as the $n$th term. If $S_n=n^2+2n$, writing $a_n=n^2+2n$ would give $a_1=3$ but $a_2=8$, while the true second term is $S_2-S_1=8-3=5$. Always subtract consecutive partial sums. A second slip is to apply $a_n=S_n-S_{n-1}$ at $n=1$ without defining $S_0$: set $S_0=0$, or handle $a_1$ separately.
+The commonest error is treating $S_n$ as the $n$th term. If $S_n=n^2+2n$, writing $a_n=n^2+2n$ would give $a_1=3$ but $a_2=8$, while the true second term is $S_2-S_1=8-3=5$. Always subtract consecutive partial sums.
+
+A second slip is to apply $a_n=S_n-S_{n-1}$ at $n=1$ without defining $S_0$: set $S_0=0$, or handle $a_1$ separately.
 
 </learning-block>
 

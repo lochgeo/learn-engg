@@ -16,7 +16,9 @@ $$
 (\sqrt a-\sqrt b)^2\ge0\ \Rightarrow\ a+b-2\sqrt{ab}\ge0\ \Rightarrow\ \frac{a+b}{2}\ge\sqrt{ab}.
 $$
 
-Equality holds **only** when $\sqrt a=\sqrt b$, that is when $a=b$. The left side $\tfrac12(a+b)$ is the arithmetic mean (the middle term of the AP $a,\tfrac{a+b}{2},b$); the right side $\sqrt{ab}$ is the geometric mean (the middle term of the GP $a,\sqrt{ab},b$). The inequality therefore says that, for the same two positive endpoints, the AP's middle term is at least the GP's middle term.
+Equality holds **only** when $\sqrt a=\sqrt b$, that is when $a=b$. The left side $\tfrac12(a+b)$ is the arithmetic mean (the middle term of the AP $a,\tfrac{a+b}{2},b$); the right side $\sqrt{ab}$ is the geometric mean (the middle term of the GP $a,\sqrt{ab},b$).
+
+The inequality therefore says that, for the same two positive endpoints, the AP's middle term is at least the GP's middle term.
 
 For $n$ positive numbers the same statement is
 
@@ -38,7 +40,9 @@ with equality when $x=k/x$, i.e. $x=\sqrt k$. So the expression has a least valu
 
 **Worked example.** Minimise $x+\dfrac9x$ for $x>0$.
 
-AM–GM gives $x+\dfrac9x\ge2\sqrt9=6$, with equality when $x=\dfrac9x$, so $x^2=9$ and $x=3$ (the positive root). At $x=3$ the expression is $3+3=6$. As a check, the derivative $1-9/x^2$ vanishes at $x=3$ and the expression grows both as $x\to0^+$ and as $x\to\infty$, so $6$ really is the minimum.
+AM–GM gives $x+\dfrac9x\ge2\sqrt9=6$, with equality when $x=\dfrac9x$, so $x^2=9$ and $x=3$ (the positive root). At $x=3$ the expression is $3+3=6$.
+
+As a check, the derivative $1-9/x^2$ vanishes at $x=3$ and the expression grows both as $x\to0^+$ and as $x\to\infty$, so $6$ really is the minimum.
 
 <learning-block type="mistake" title="AM–GM needs positive numbers">
 

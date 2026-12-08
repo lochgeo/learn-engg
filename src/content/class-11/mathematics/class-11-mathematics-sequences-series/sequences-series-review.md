@@ -11,9 +11,13 @@ This chapter is a set of tools for turning a rule into a term and a term into a 
 | AM–GM and mixed sequences: bounds, telescoping, AGP | 20 min |
 | This mastery check | 25 min |
 
-Work each stage with the answers hidden, then check. Mark a stage complete only when you can say *why* the chosen formula applies. After the second stage take a short break. Once you can solve these questions one at a time, use the **JEE Main timed practice** module for a $50$-minute paper; its value lies in choosing the tool quickly.
+Work each stage with the answers hidden, then check. Mark a stage complete only when you can say *why* the chosen formula applies. After the second stage take a short break.
+
+Once you can solve these questions one at a time, use the **JEE Main timed practice** module for a $50$-minute paper; its value lies in choosing the tool quickly.
 
 ## Choose the tool first
+
+Before any calculation, match the wording of the question to a row below.
 
 | Clue in the question | Start with |
 | --- | --- |

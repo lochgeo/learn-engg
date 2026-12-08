@@ -6,6 +6,8 @@ Before writing, name the tool: AP, GP, standard power sums, $a_n=S_n-S_{n-1}$, A
 
 ## Conditions and formula sheet
 
+The table gathers every formula you need, and the third column lists the check that catches the usual slip.
+
 | Clue | Start with | Check before trusting it |
 | --- | --- | --- |
 | Constant difference | $a_n=a+(n-1)d$, $\;S_n=\frac n2(a+l)$ | $n-1$ steps; test at $n=1$. |
