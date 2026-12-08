@@ -24,7 +24,7 @@ We say $f$ is **left-continuous** at $a$ if $\displaystyle\lim_{x\to a^-}f(x)=f(
 
 ## 3. Which functions are continuous
 
-The algebra of limits transfers into algebra of continuity. If $f$ and $g$ are continuous at $a$, then so are $f\pm g$, $fg$, and $\dfrac{f}{g}$ provided $g(a)\ne0$. If $g$ is continuous at $a$ and $f$ is continuous at $g(a)$, then the composition $f\circ g$ is continuous at $a$.
+Just as limits combine, continuity can be built from simpler pieces: the algebra of limits transfers into an algebra of continuity. If $f$ and $g$ are continuous at $a$, then so are $f\pm g$, $fg$, and $\dfrac{f}{g}$ provided $g(a)\ne0$. If $g$ is continuous at $a$ and $f$ is continuous at $g(a)$, then the composition $f\circ g$ is continuous at $a$.
 
 From these rules and direct substitution:
 
@@ -34,7 +34,7 @@ From these rules and direct substitution:
 - $\ln x$ is continuous for $x>0$;
 - $|f|$ is continuous wherever $f$ is.
 
-For a rational function with $q(a)=0$ and $p(a)=0$, continuity at $a$ is *not* automatic — the limit may exist only after cancellation, and the value $f(a)$ must be assigned to match it.
+For a rational function with $q(a)=0$ and $p(a)=0$, continuity at $a$ is *not* automatic. The limit may exist only after cancellation, and the value $f(a)$ must be assigned to match it.
 
 ## 4. Removable and non-removable breaks
 

@@ -135,7 +135,9 @@ $$
 
 <learning-block type="mistake" title="Losing the inside derivative, or reversing the quotient">
 
-Two errors dominate. First, writing $\dfrac{d}{dx}\sin(x^2)=\cos(x^2)$ and $\dfrac{d}{dx}(2x+1)^5=5(2x+1)^4$: the derivative of the inner function is missing. Second, reversing the quotient numerator to $fg'-f'g$, which changes the sign of the whole answer. A quick guard: the derivative of $\dfrac1x$ must come out negative, and the quotient rule in the stated order gives $\dfrac{0\cdot x-1\cdot1}{x^2}=-\dfrac1{x^2}$, confirming the order.
+Two errors dominate. First, writing $\dfrac{d}{dx}\sin(x^2)=\cos(x^2)$ and $\dfrac{d}{dx}(2x+1)^5=5(2x+1)^4$: the derivative of the inner function is missing.
+
+Second, reversing the quotient numerator to $fg'-f'g$, which changes the sign of the whole answer. A quick guard: the derivative of $\dfrac1x$ must come out negative, and the quotient rule in the stated order gives $\dfrac{0\cdot x-1\cdot1}{x^2}=-\dfrac1{x^2}$, confirming the order.
 
 </learning-block>
 

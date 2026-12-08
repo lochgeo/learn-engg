@@ -16,7 +16,9 @@ $$
 x^n-a^n=(x-a)\left(x^{n-1}+a x^{n-2}+\cdots+a^{n-2}x+a^{n-1}\right).
 $$
 
-The bracket contains exactly $n$ terms. For $x\ne a$ we cancel the factor $x-a$, then let $x\to a$. Every term in the bracket tends to $a^{n-1}$, so the sum tends to $n\,a^{n-1}$. The result also holds for real $n$ when $a>0$, but the factorisation proof above is the board-exam version. When $a=0$ it reads $\lim_{x\to0}x^{n-1}=0$, consistent for $n\ge2$.
+The bracket contains exactly $n$ terms. For $x\ne a$ we cancel the factor $x-a$, then let $x\to a$. Every term in the bracket tends to $a^{n-1}$, so the sum tends to $n\,a^{n-1}$.
+
+The result also holds for real $n$ when $a>0$, but the factorisation proof above is the board-exam version. When $a=0$ it reads $\lim_{x\to0}x^{n-1}=0$, consistent for $n\ge2$.
 
 ## 2. The trigonometric limit
 
@@ -88,6 +90,8 @@ These are two views of the same statement after the substitution $x\mapsto 1/x$.
 
 ## 5. Worked examples
 
+Each example below applies one of the results above; the skill is spotting which.
+
 **Example 1.** Find $\displaystyle\lim_{x\to0}\frac{\sin 3x}{\sin 5x}$.
 
 Nothing can be cancelled directly. Scale each sine so it matches its own argument:
@@ -108,7 +112,9 @@ This is the power-difference form with $n=5$ and $a=2$, so the limit is $n\,a^{n
 
 <learning-block type="mistake" title="Using a standard limit outside its conditions">
 
-The classic slip is quoting $\dfrac{\sin x}{x}\to1$ when $x$ is in **degrees**; the geometric proof is radian-specific, and in degrees the limit is $\dfrac{\pi}{180}$. Another is using it at $x\to a\ne0$, where the answer is simply $\dfrac{\sin a}{a}$ by direct substitution. A third is applying $\dfrac{x^n-a^n}{x-a}\to n a^{n-1}$ to expressions like $\dfrac{x^5-32}{x-3}$, where the subtracting constants do not match; there is no common factor to cancel.
+The classic slip is quoting $\dfrac{\sin x}{x}\to1$ when $x$ is in **degrees**; the geometric proof is radian-specific, and in degrees the limit is $\dfrac{\pi}{180}$. Another is using it at $x\to a\ne0$, where the answer is simply $\dfrac{\sin a}{a}$ by direct substitution.
+
+A third is applying $\dfrac{x^n-a^n}{x-a}\to n a^{n-1}$ to expressions like $\dfrac{x^5-32}{x-3}$, where the subtracting constants do not match; there is no common factor to cancel.
 
 </learning-block>
 

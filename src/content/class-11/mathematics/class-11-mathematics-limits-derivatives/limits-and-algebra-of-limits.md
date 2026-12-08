@@ -36,11 +36,13 @@ Two families need no trickery:
 - If $p$ is a **polynomial**, then $\lim_{x\to a}p(x)=p(a)$: just substitute.
 - If $f(x)=\dfrac{p(x)}{q(x)}$ is **rational** and $q(a)\ne0$, then $\lim_{x\to a}f(x)=\dfrac{p(a)}{q(a)}$.
 
-If $q(a)=0$ but $p(a)\ne0$, the magnitude of $f$ grows without bound and the two-sided limit does not exist. If both $p(a)=0$ and $q(a)=0$, we meet the indeterminate form $\dfrac00$: the direct substitution fails, but a limit may still exist. That case calls for algebra, not for a new rule.
+If $q(a)=0$ but $p(a)\ne0$, the magnitude of $f$ grows without bound and the two-sided limit does not exist.
+
+If both $p(a)=0$ and $q(a)=0$, we meet the indeterminate form $\dfrac00$: the direct substitution fails, but a limit may still exist. That case calls for algebra, not for a new rule.
 
 ## 4. The algebra of limits
 
-Once individual limits are known, they can be combined. If $\lim_{x\to a}f(x)=L$ and $\lim_{x\to a}g(x)=M$ both exist as finite numbers, then
+So far we have evaluated limits one at a time. Once individual limits are known, they can be combined. If $\lim_{x\to a}f(x)=L$ and $\lim_{x\to a}g(x)=M$ both exist as finite numbers, then
 
 $$
 \lim_{x\to a}\big(f(x)\pm g(x)\big)=L\pm M,
@@ -59,6 +61,8 @@ and for an integer $n\ge1$, $\lim_{x\to a}[f(x)]^n=L^n$.
 These are tools, not universal laws. Each one requires the **component limits to exist**, and the quotient rule additionally requires the denominator's limit to be non-zero. When those conditions fail, the rules say nothing; they do not turn $\dfrac00$ into an answer. For $\dfrac00$, $\dfrac{\infty}{\infty}$, $\infty-\infty$ and similar **indeterminate forms**, simplify the expression first — factorise, rationalise or use a standard limit — and only then apply the rules.
 
 ## 5. A worked example
+
+Here is the full procedure — diagnose, simplify, then apply the rules — on one example.
 
 Find $\displaystyle\lim_{x\to2}\frac{x^3-8}{x-2}$.
 

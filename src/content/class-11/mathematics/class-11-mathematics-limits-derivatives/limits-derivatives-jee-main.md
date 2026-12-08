@@ -6,6 +6,8 @@ Before each calculation, name the tool: factorisation, a standard limit, a conti
 
 ## Formula and conditions sheet
 
+Keep this sheet beside you for the first attempt; by the second, the conditions should come to mind on their own.
+
 | Situation | Start with | Condition to check |
 | --- | --- | --- |
 | Rational expression gives $0/0$ | Factorise and cancel | Cancelling is valid because $x=a$ is excluded from the limit |

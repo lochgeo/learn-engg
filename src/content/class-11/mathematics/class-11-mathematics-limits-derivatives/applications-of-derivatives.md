@@ -77,7 +77,9 @@ $$
 y'=3x^2-3=3(x-1)(x+1)=0\quad\Longrightarrow\quad x=\pm1.
 $$
 
-The corresponding points are $(1,\,1-3+2)=(1,0)$ and $(-1,\,-1+3+2)=(-1,4)$. Since $y''=6x$, we have $y''(-1)=-6<0$ (local maximum) and $y''(1)=6>0$ (local minimum). The sign pattern of $y'$ agrees: positive for $x<-1$, negative between $-1$ and $1$, positive again beyond $1$.
+The corresponding points are $(1,\,1-3+2)=(1,0)$ and $(-1,\,-1+3+2)=(-1,4)$. Since $y''=6x$, we have $y''(-1)=-6<0$ (local maximum) and $y''(1)=6>0$ (local minimum).
+
+The sign pattern of $y'$ agrees: positive for $x<-1$, negative between $-1$ and $1$, positive again beyond $1$.
 
 **Example 3 — a rate.** A spherical balloon's radius grows at $2\ \text{cm/s}$. Find the rate of increase of volume when $r=3\ \text{cm}$.
 

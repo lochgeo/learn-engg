@@ -36,7 +36,7 @@ This is the **derivative of $f$**. Other notations are $\dfrac{dy}{dx}$ when $y=
 
 ## 3. Derivative of $x^n$ from first principles
 
-For a positive integer $n$, expand with the binomial theorem:
+The first function to differentiate from the definition is the power $x^n$. For a positive integer $n$, expand with the binomial theorem:
 
 $$
 (x+h)^n=x^n+n x^{n-1}h+\frac{n(n-1)}{2}x^{n-2}h^2+\cdots+h^n.
@@ -88,7 +88,7 @@ A horizontal tangent corresponds to $f'(a)=0$. This geometric reading will be us
 
 ## 6. Differentiability implies continuity
 
-If $f'(a)$ exists, then for $h\ne0$,
+The two ideas are not independent: differentiability is the stronger property. If $f'(a)$ exists, then for $h\ne0$,
 
 $$
 f(a+h)-f(a)=h\cdot\frac{f(a+h)-f(a)}{h}.

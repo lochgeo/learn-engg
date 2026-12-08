@@ -16,6 +16,8 @@ The **JEE Main timed practice** module comes after this one. Save it for when th
 
 ## First choose the tool
 
+Most mistakes in this chapter come from choosing the wrong tool, not from arithmetic. The table below maps each clue in a question to a method.
+
 | Clue in the question | Start with |
 | --- | --- |
 | Substitution gives $\dfrac00$ in a rational expression | Factorise, cancel the common factor, then use algebra of limits |
