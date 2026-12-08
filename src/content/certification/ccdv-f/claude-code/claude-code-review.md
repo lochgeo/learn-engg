@@ -152,7 +152,9 @@ A developer proposes running with `bypassPermissions` in the main repository so 
 
 <details><summary>Answer and reasoning</summary>
 
-`bypassPermissions` removes the approval boundary, and prompt-injected content or a misread instruction can then delete or exfiltrate without a checkpoint in the way. The safe arrangement is to keep `default` or `plan` for exploratory work, allow the specific commands the task needs, deny secrets and destructive patterns, and reserve bypass for a disposable container or VM with no credentials and no production network access. "Auto" mode is not a licence to skip this: a classifier reviewing actions reduces prompts, it does not make an untrusted repository safe.
+`bypassPermissions` removes the approval boundary, and prompt-injected content or a misread instruction can then delete or exfiltrate without a checkpoint in the way.
+
+The safe arrangement is to keep `default` or `plan` for exploratory work, allow the specific commands the task needs, deny secrets and destructive patterns, and reserve bypass for a disposable container or VM with no credentials and no production network access. "Auto" mode is not a licence to skip this: a classifier reviewing actions reduces prompts, it does not make an untrusted repository safe.
 </details>
 
 ## Exam-day checklist

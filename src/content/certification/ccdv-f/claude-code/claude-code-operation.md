@@ -20,6 +20,8 @@ A session is a workspace, not a chat log. Its conversation, file checkpoints and
 
 ### The components at a glance
 
+Keep this table nearby: the rest of the lesson unpacks each row, and most exam questions can be answered by locating the component first.
+
 | Component | Where it lives | Who pulls it in | Committed? |
 | --- | --- | --- | --- |
 | `CLAUDE.md` | repo root, subdirectories, `~/.claude/` | loaded automatically at session start | project file, yes |
@@ -32,7 +34,9 @@ A session is a workspace, not a chat log. Its conversation, file checkpoints and
 
 ### Memory has a pecking order
 
-`CLAUDE.md` loads from several places, broadest first: organisation-managed policy, then your user file (`~/.claude/CLAUDE.md`), then the project file, then `CLAUDE.local.md` for your private notes, then `CLAUDE.md` files in subdirectories, which load on demand when you work in those directories. More specific guidance sits closer to the work, so a package-level file can override a habit described at the root.
+`CLAUDE.md` loads from several places, broadest first: organisation-managed policy, then your user file (`~/.claude/CLAUDE.md`), then the project file, then `CLAUDE.local.md` for your private notes, then `CLAUDE.md` files in subdirectories, which load on demand when you work in those directories.
+
+More specific guidance sits closer to the work, so a package-level file can override a habit described at the root.
 
 Two habits make this hierarchy useful rather than noisy:
 
@@ -41,7 +45,9 @@ Two habits make this hierarchy useful rather than noisy:
 
 ### Settings and permissions
 
-`settings.json` precedence, highest first: **managed settings**, then command-line `--settings`, then `.claude/settings.local.json`, then `.claude/settings.json`, then `~/.claude/settings.json`. Scalars at a higher level win; arrays merge. Crucially, permission rules do **not** follow that simple "higher wins" story: they are evaluated **deny, then ask, then allow**, and a deny from any scope beats an allow from any other scope. There is no narrow exception carved out of a broad deny.
+`settings.json` precedence, highest first: **managed settings**, then command-line `--settings`, then `.claude/settings.local.json`, then `.claude/settings.json`, then `~/.claude/settings.json`. Scalars at a higher level win; arrays merge.
+
+Crucially, permission rules do **not** follow that simple "higher wins" story: they are evaluated **deny, then ask, then allow**, and a deny from any scope beats an allow from any other scope. There is no narrow exception carved out of a broad deny.
 
 Permission rules name a tool and often a pattern:
 
@@ -57,7 +63,7 @@ Permission rules name a tool and often a pattern:
 
 The permission **mode** sets the baseline: `default` asks before edits and commands, `acceptEdits` auto-accepts file edits, `plan` explores read-only and proposes a plan, `auto` lets a background classifier review risky actions, `dontAsk` denies anything not pre-approved, and `bypassPermissions` skips checks and belongs only in a sandbox or container.
 
-Start complex work in plan mode, review each diff before accepting it, then narrow permissions deliberately.
+In practice, start complex work in plan mode, review each diff before accepting it, then narrow permissions deliberately.
 
 ## Worked example
 
@@ -93,7 +99,7 @@ Report correctness bugs first, then missing tests. Do not edit files.
 
 Typing `/review caching` substitutes the argument. A skill does something similar but is discovered by the model from its `description`; it is the right home for a capability the agent should reach for on its own, while a command is a button a human presses.
 
-A subagent is a separate context window with its own prompt and tool list, which keeps a long review from flooding the main conversation; its definition lives in `.claude/agents/`, so changes to an agent are reviewed like code, while its memory comes from the same `CLAUDE.md` hierarchy.
+A subagent is a separate context window with its own prompt and tool list, which keeps a long review from flooding the main conversation. Its definition lives in `.claude/agents/`, so changes to an agent are reviewed like code, while its memory comes from the same `CLAUDE.md` hierarchy.
 
 Now the headless run, in CI:
 
