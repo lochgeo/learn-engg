@@ -41,7 +41,9 @@ $$
 \boxed{{}^nP_r = \frac{n!}{(n-r)!}},\qquad 0\le r\le n.
 $$
 
-**When it fails:** the formula assumes the $n$ objects are distinct and that no object may be used twice. If repetition is allowed, the answer is $n^r$ instead, because every position always has $n$ choices. If some objects are identical, we must divide out their internal orderings (see section 4). The formula also requires $r\le n$; for $r=0$ it gives ${}^nP_0 = n!/n! = 1$, the single empty arrangement.
+**When it fails:** the formula assumes the $n$ objects are distinct and that no object may be used twice. If repetition is allowed, the answer is $n^r$ instead, because every position always has $n$ choices.
+
+If some objects are identical, we must divide out their internal orderings (see section 4). The formula also requires $r\le n$; for $r=0$ it gives ${}^nP_0 = n!/n! = 1$, the single empty arrangement.
 
 ## 3. A worked example
 

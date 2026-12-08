@@ -38,6 +38,8 @@ $$
 
 ## 3. Case splits
 
+Sometimes no single complement is enough, so we break the problem into cases.
+
 When a condition demands several allowed compositions, list them explicitly. The cases must be **mutually exclusive** (no outcome appears twice) and **exhaustive** (every valid outcome appears once). Then add the counts, multiplying within each case.
 
 **Worked example.** From 6 men and 5 women, form a committee of 5 containing at least 3 men. Find the number of committees.
@@ -59,6 +61,8 @@ $$
 **Sanity check.** The unrestricted total is ${}^{11}C_5 = 462$. Our restricted count 281 is smaller, and the excluded cases (fewer than 3 men) should account for the remaining $462-281 = 181$: two men three women gives ${}^6C_2\times{}^5C_3 = 15\times10 = 150$, one man four women gives ${}^6C_1\times{}^5C_4 = 6\times5 = 30$, and zero men five women gives $1\times1 = 1$; $150+30+1 = 181$. The check closes exactly.
 
 ## 4. Distributing distinct objects
+
+A different kind of question asks where each object goes rather than which objects are chosen.
 
 If $n$ distinct objects are placed into $k$ distinct boxes with no restriction, each object independently chooses a box:
 

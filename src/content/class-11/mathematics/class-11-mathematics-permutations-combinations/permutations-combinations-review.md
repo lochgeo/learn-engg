@@ -1,6 +1,6 @@
 ## Your study plan for this chapter
 
-Counting is a toolkit, not one formula. A focused first pass takes about **2 hours**, followed by this mastery check:
+Counting is a toolkit, not one formula. This mastery check helps you practise choosing the right tool, so work through it with a blank page and a pencil. A focused first pass takes about **2 hours**, followed by this check:
 
 1. **The counting principle** — 20 min (multiply stages, add alternatives, factorials)
 2. **Permutations** — 20 min (order matters, ${}^nP_r$, repeated objects)

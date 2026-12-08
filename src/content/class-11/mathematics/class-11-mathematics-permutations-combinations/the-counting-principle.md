@@ -4,7 +4,7 @@ A café menu offers 4 starters, 5 main courses and 3 desserts. How many differen
 
 ## 1. The multiplication (counting) principle
 
-Suppose a task splits into two **successive** stages. If the first stage can be done in $m$ ways and, for each of those, the second can be done in $n$ ways, then the whole task can be done in
+Suppose a task splits into two **successive** stages — one after the other. If the first stage can be done in $m$ ways and, for each of those, the second can be done in $n$ ways, then the whole task can be done in
 
 $$
 m\times n \text{ ways.}
@@ -31,6 +31,8 @@ The second position has only 25 options because one letter has already been used
 
 ## 2. The addition principle
 
+The second rule covers alternatives rather than stages.
+
 If two tasks are **mutually exclusive** alternatives — you can do one or the other but not both — and the first can be done in $m$ ways and the second in $n$ ways, then there are
 
 $$
@@ -43,7 +45,7 @@ For example, a club with 12 senior members and 10 junior members can choose a si
 
 ## 3. Factorials
 
-Arranging $n$ distinct objects in a row means filling $n$ positions. The first position has $n$ choices, the second $n-1$, and so on down to 1, so the number of arrangements is
+A common special case is arranging $n$ distinct objects in a row, which means filling $n$ positions. The first position has $n$ choices, the second $n-1$, and so on down to 1, so the number of arrangements is
 
 $$
 n! = n(n-1)(n-2)\cdots 2\times 1.

@@ -32,9 +32,13 @@ $$
 \boxed{{}^nC_r = \frac{{}^nP_r}{r!} = \frac{n!}{r!\,(n-r)!}},\qquad 0\le r\le n.
 $$
 
-**When it fails:** the objects must be distinct and each may be chosen at most once. For repeated objects or selections with replacement, a different method is needed. The formula requires $r\le n$; at the boundary ${}^nC_0 = {}^nC_n = \frac{n!}{n!} = 1$, which makes sense: there is one way to choose nothing and one way to choose everything.
+**When it fails:** the objects must be distinct and each may be chosen at most once. For repeated objects or selections with replacement, a different method is needed.
+
+The formula requires $r\le n$; at the boundary ${}^nC_0 = {}^nC_n = \frac{n!}{n!} = 1$, which makes sense: there is one way to choose nothing and one way to choose everything.
 
 ## 3. Two useful identities
+
+Two shortcuts save work when the numbers get large.
 
 **Symmetry.** Choosing $r$ objects to keep is exactly the same as choosing the remaining $n-r$ objects to leave out. Hence
 

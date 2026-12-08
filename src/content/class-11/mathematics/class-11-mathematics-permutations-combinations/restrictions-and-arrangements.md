@@ -4,7 +4,7 @@ Seating eight guests at a round table is straightforward: there are $7!$ circula
 
 ## 1. Fixing positions
 
-If a particular object must occupy a particular position, put it there first and arrange the rest freely. With $n$ objects and one fixed position, the count is $(n-1)!$.
+The simplest restriction is a fixed position: if a particular object must occupy a particular place, put it there first and arrange the rest freely. With $n$ objects and one fixed position, the count is $(n-1)!$.
 
 **Example.** Arrange 6 books in a row with a dictionary fixed in the middle (position 3). The dictionary has 1 possible place and the other 5 books can be ordered in $5! = 120$ ways.
 
