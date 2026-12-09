@@ -102,11 +102,13 @@ Pattern held (2+ times): ______________________________
 Next block: domain __________, ___ min, artefact ____________
 ```
 
-Fill the cause column honestly, because each cause has a different cure. **Knowledge** misses need study. **Misread** misses need a reading drill: underline the instruction before the options. **Elimination** misses need constraint practice, not more content. **Time** misses need pace work — and a blank answer is always a pace miss, never a knowledge miss.
+Fill the cause column honestly, because each cause has a different cure. **Knowledge** misses need study. **Misread** misses need a reading drill: underline the instruction before the options.
+
+**Elimination** misses need constraint practice, not more content. **Time** misses need pace work — and a blank answer is always a pace miss, never a knowledge miss.
 
 ### A worked debrief
 
-A mock returns 8 misses. Sorting them: three are Security and Safety items where the correct answer restricted a tool's scope; two are Applications items where streaming was confused with batching; one is a misread "select three" answered with two; two are blanks at the end of the paper.
+Here is that template applied to a sample result. A mock returns 8 misses. Sorting them: three are Security and Safety items where the correct answer restricted a tool's scope; two are Applications items where streaming was confused with batching; one is a misread "select three" answered with two; two are blanks at the end of the paper.
 
 That is three causes, not eight failures. Give them three blocks: forty minutes on least privilege and tool scoping; thirty minutes on streaming versus batch request patterns; twenty minutes answering ten multiple-response stems with only the instruction and no options, counting selections out loud. The blanks are solved by the two-pass pace in this lesson, not by content revision.
 

@@ -1,6 +1,6 @@
 ## Fifty-three items, eight domains, one honest plan
 
-The CCDV-F paper is short enough to finish and wide enough to punish aimless reading. Fifty-three items in 120 minutes leaves roughly 2.2 minutes per question, and the eight domains are weighted so unevenly that a candidate who studies alphabetically can spend a fortnight on 5.7% of the paper.
+The CCDV-F paper is short enough to finish and wide enough to punish aimless reading. Fifty-three items in 120 minutes leaves roughly 2.2 minutes per item, and the eight domains are weighted so unevenly that a candidate who studies alphabetically can spend a fortnight on 5.7% of the paper.
 
 This is an **unofficial study guide**. It is built from the published exam facts and domain weights, and every number below should be checked against Anthropic's current official exam guide before you book. Policies, prices and item counts change; the shape of a good plan does not.
 
@@ -19,11 +19,13 @@ Memorise these eight facts; everything else in this lesson builds on them.
 | Delivery | Pearson VUE, online proctored or at a test centre |
 | Retakes | Wait 14 days after the first attempt, 30 after the second, 90 after the third; no more than four attempts in any rolling 12 months |
 
-Two consequences follow immediately. First, a 720 pass line on a 100–1000 scale means you cannot coast on a strong domain: the paper is small, so a handful of items carries real weight. Second, $125 and a 14-day minimum wait make a speculative attempt expensive — in money, and in the fortnight you lose before you may sit it again.
+Two consequences follow immediately.
+
+First, a 720 pass line on a 100–1000 scale means you cannot coast on a strong domain: the paper is small, so a handful of items carries real weight. Second, $125 and a 14-day minimum wait make a speculative attempt expensive — in money, and in the fortnight you lose before you may sit it again.
 
 ## The eight domains and what they weigh
 
-The published weights, turned into item counts so you can feel the size of each domain.
+The table below turns the published weights into item counts, so you can feel the size of each domain.
 
 | Domain | Weight | Share of 53 items (approx.) |
 | --- | --- | --- |
@@ -46,7 +48,7 @@ Weight is not the same as difficulty, though. A 2.6% domain can still contain th
 
 With the weights in hand, the order of study is almost forced.
 
-Four weeks at roughly eight hours each is about 32 hours. Front-loading means the two heaviest domains land while your energy is highest and while there is still time to revisit them.
+The plan below assumes four weeks at roughly eight hours each — about 32 hours. Front-loading means the two heaviest domains land while your energy is highest, and while there is still time to revisit them.
 
 | Week | Focus | Weight covered | Hours | Output you can point to |
 | --- | --- | --- | --- | --- |
@@ -72,6 +74,8 @@ The Tuesday artefact matters more than it looks. Recall fades; a script you debu
 
 ## Practice questions are diagnostics, not a scoreboard
 
+A practice set is a diagnostic tool: read the result as information about where to study next, not as a verdict on your readiness.
+
 Tag every item by domain before you answer. After marking, you want a table of accuracy per domain, not one overall percentage — the overall figure hides the only information that changes your plan.
 
 | Result on a 10-item domain set | Verdict | Next action |
@@ -81,7 +85,7 @@ Tag every item by domain before you answer. After marking, you want a table of a
 | 5–6 | weak | Rebuild from the primary documentation, then re-test |
 | 0–4 | effectively unlearned | Study before testing again; more questions will not help yet |
 
-A worked re-weighting shows why this beats chasing a total. Suppose you sit 18 Applications items and score 55%, then spend six hours lifting that to 80%. That is roughly four and a half extra items on a 53-item paper — over 8% of the raw total, from one domain. The same six hours spread evenly across all eight domains would move almost nothing.
+A worked example of re-weighting shows why this beats chasing a total. Suppose you sit 18 Applications items and score 55%, then spend six hours lifting that to 80%. That is roughly four and a half extra items on a 53-item paper — over 8% of the raw total, from one domain. The same six hours spread evenly across all eight domains would move almost nothing.
 
 ## The day before
 
