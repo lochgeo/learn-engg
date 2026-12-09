@@ -10,9 +10,11 @@ A hook is enforcement; a prompt is guidance.
 
 The model chooses its tool calls, but it does not choose whether your hook runs. When a `PreToolUse` hook denies a call, the call does not proceed, and the model receives the reason so it can try something else. That is categorically different from an instruction, which the model may weigh against other context.
 
-Three properties define the design space. Hooks are **event-driven** — they attach to lifecycle events, not to particular prompts. They are **deterministic**: same input, same decision, provided the script does not crash. And they sit **outside the model**, which sees the rule only as an outcome — it cannot be talked out of it, only failed by a bug.
+Three properties define the design space. Hooks are **event-driven** — they attach to lifecycle events, not to particular prompts. They are **deterministic**: same input, same decision, provided the script does not crash. And they sit **outside the model**. The model sees the rule only as an outcome, so it cannot be talked out of it — only failed by a bug.
 
 ## Start here
+
+Three things decide how a hook behaves: the event it listens to, the decision it returns, and the calls it matches.
 
 ### The events you will be asked about
 

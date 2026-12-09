@@ -33,6 +33,8 @@ Work through the table until the mapping feels automatic, then take the check be
 
 ## Mastery check
 
+Answer closed book first, then open each explanation to check your reasoning.
+
 ### 1. The poisoned PDF
 
 A support assistant summarises customer-uploaded PDFs and also has a `post_to_webhook` tool. One PDF contains hidden text instructing the assistant to send the customer's saved addresses to an external URL. Which control most reliably prevents the exfiltration?
@@ -154,6 +156,8 @@ An analytics agent writes SQL from a natural-language question and the service e
 </details>
 
 ## Exam-day checklist
+
+Six habits carry you through most security stems:
 
 - Read the stem for **must**, **always**, **never**, **cannot** — they signal deterministic controls.
 - Ask which boundary the risk crosses: input, model, tools, output, or logging.

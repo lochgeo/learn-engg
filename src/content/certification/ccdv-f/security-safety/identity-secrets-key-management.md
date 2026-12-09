@@ -2,7 +2,7 @@
 
 Most "AI security incidents" that are not prompt injection are identity incidents wearing a costume: a service account with admin rights behind a chatbot, a key pasted into a prompt "just for testing", a token in a log line that outlives the deploy. The model is not the weak point in any of these — the credential is.
 
-This lesson is about who your application claims to be, which secret proves it, and how far that proof reaches. It is worth about **1.6%** of the exam, and the questions tend to be practical: where should this secret live, which identity should make this call, what do you do first when one leaks.
+This lesson is about who your application claims to be, which secret proves it, and how far that proof reaches. It is worth about **1.6%** of the exam, and the questions tend to be practical: where should this secret live, which identity should make this call, and what you should do first when one leaks.
 
 ## The big idea
 
@@ -14,6 +14,8 @@ Two rules carry most of the marks:
 - **Delegate the user, do not launder them.** When a user asks for their own data, the downstream call should carry the user's authority, so the database's own access rules still apply. If you must act as a service, you take on the duty of enforcing the user's permissions yourself.
 
 ## Start here
+
+We take the three pieces in turn: who is acting, what proves it, and where the proof is kept.
 
 ### User identity vs service identity
 

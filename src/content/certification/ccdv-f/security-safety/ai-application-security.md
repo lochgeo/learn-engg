@@ -1,6 +1,6 @@
 ## A prompt is not a security boundary
 
-An application built on Claude has an unusual shape: the part that decides what to do next is also the part most exposed to text nobody has vetted. A support assistant reads a customer email; a coding agent reads a repository; a research tool reads a web page. In each case the text that arrives may have been written by someone who wants the assistant to do something quite different from what you intended.
+An application built on Claude has an unusual shape: the part that decides what to do next is also the part most exposed to text nobody has vetted. A support assistant reads a customer email; a coding agent reads a repository; a research tool reads a web page. In each case, the text may have been written by someone who wants the assistant to do something quite different from what you intended. So the useful question is not whether the model can be tricked — it can — but what it can still do once it has been.
 
 This lesson covers the threats that appear once a model sits inside a real application, and the controls that contain them. The exam gives this sub-skill about **3.2%** of the paper — roughly one or two questions, usually phrased as "what should the developer do?" rather than "name the attack".
 
@@ -8,7 +8,7 @@ This lesson covers the threats that appear once a model sits inside a real appli
 
 Treat Claude as a **confused deputy**, not as a security principal.
 
-A confused deputy is a program with real authority that can be talked into using it on someone else's behalf. The model has no identity of its own worth trusting and no reliable way to tell your instructions from an attacker's instructions, because both arrive as tokens in the same context window. Anything that reaches the context — a user turn, a retrieved document, a tool result, a file, a web page — can influence the next action.
+A confused deputy is a program with real authority that can be talked into using it on someone else's behalf. The model has no identity of its own worth trusting, and no reliable way to tell your instructions from an attacker's. Both arrive as tokens in the same context window. Anything that reaches the context — a user turn, a retrieved document, a tool result, a file, a web page — can influence the next action.
 
 So the security question is never "how do I stop the model being fooled?" That is unwinnable. The question is: **if the model is fooled, what can it actually reach?** Every control in this lesson limits blast radius — the damage a fooled model can still do — rather than trying to change its intent.
 
@@ -18,6 +18,8 @@ Two consequences follow, and they carry most of the marks:
 - **Boundaries are where data changes hands.** Draw them explicitly, then decide what may cross each one in each direction.
 
 ## Start here
+
+Two maps come first: the threats you will be asked to name, and the boundaries where they cross.
 
 ### The threat list, and where it comes from
 

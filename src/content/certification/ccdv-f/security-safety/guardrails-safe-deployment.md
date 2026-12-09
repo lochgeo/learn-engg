@@ -18,6 +18,8 @@ The layered design also tells you what to do on failure. If a request fails the 
 
 ## Start here
 
+Most guardrail questions reduce to one choice: which layer should hold this risk. Start with the four layers.
+
 ### The four layers
 
 | Layer | Typical controls | Catches | Blind spot |
@@ -27,12 +29,14 @@ The layered design also tells you what to do on failure. If a request fails the 
 | **Tools** | permissions, allowlists, sandboxing, approval gates, argument validation against the user's rights | unauthorised or over-broad actions | a permitted action used for a harmful purpose |
 | **Output** | structured-output schema validation, groundedness and citation checks, PII and secret scanning, HTML/markdown sanitising, disclaimer policy | malformed, unsupported or leaky answers | subtle misinformation that passes every check |
 
-Two habits worth memorising:
+Whichever layer you are working in, two habits pay off again and again:
 
 - **Validate structure with code, not prose.** If you need JSON, use a schema (tool inputs, structured outputs, or a validator) rather than asking politely for valid JSON and hoping.
 - **Bound consumption.** Max tokens per call, max tool steps per turn, a timeout, and a per-tenant daily budget. Without these, a loop is a billing incident.
 
 ### Block, retry, or escalate
+
+When a check fails, the response should match the kind of failure.
 
 | Situation | Response | Why |
 | --- | --- | --- |
