@@ -88,7 +88,7 @@ Extended thinking improves hard reasoning; it does not fix a vague task, missing
 
 ## Ambiguity: ask, assume, or flag
 
-Pick deliberately. **Ask** when a wrong guess is expensive and a short question is cheap (destructive operations, legal wording). **Assume and flag** when a sensible default exists: "If no currency is given, assume GBP and list it under assumptions." **Proceed silently** only when every reasonable interpretation gives the same answer.
+When a request is underspecified, you have three deliberate options. **Ask** when a wrong guess is expensive and a short question is cheap (destructive operations, legal wording). **Assume and flag** when a sensible default exists: "If no currency is given, assume GBP and list it under assumptions." **Proceed silently** only when every reasonable interpretation gives the same answer.
 
 The failure mode is a prompt that neither asks nor states a default, so the model chooses quietly and the choice is invisible downstream.
 
@@ -109,7 +109,7 @@ This reduces accidental instruction-following. It is **not** a security boundary
 
 ## Iterate against a test set, not a vibe
 
-Keep a versioned prompt, a small set of inputs with expected behaviour, and a grader. Change one variable per run. Score exact-match fields exactly, use a rubric for judgement, and read failures rather than only counting them. An LLM judge scales review but must be spot-checked; it shares the biases of its model family.
+Finally, treat the prompt like code rather than a one-off message. Keep a versioned prompt, a small set of inputs with expected behaviour, and a grader. Change one variable per run. Score exact-match fields exactly, use a rubric for judgement, and read failures rather than only counting them. An LLM judge scales review but must be spot-checked; it shares the biases of its model family.
 
 <learning-block type="check" title="On the exam">
 

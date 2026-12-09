@@ -34,7 +34,7 @@ Most questions describe a failure; name it first, and the fix usually follows. U
 
 ## Mastery check
 
-Try each without looking first. For multiple-response questions, select every correct option.
+Try each without looking first. For multiple-response questions, select every correct option. Each item names a symptom, so decide what failure it points to before choosing a fix.
 
 ### 1. Ordering a long-document prompt
 
@@ -150,6 +150,8 @@ E. Authorise and validate the tool call on the server before acting.
 </details>
 
 ## Exam-day checklist
+
+Run these checks in order when a scenario question feels ambiguous.
 
 - Separate what the scenario **observes** from what it **asks**; the fix must address the stated failure.
 - When "more context" appears as an option, check for dilution, ordering and contradictions first.

@@ -40,7 +40,7 @@ Repeating a critical rule at the end is not redundancy; it is placement. Instruc
 
 ## Keep the prefix stable for caching
 
-Prompt caching reuses the processed prefix of a request. It hits only when the prefix is byte-for-byte identical, and the order is tools, then system prompt, then messages. So put stable material first and volatile material last.
+Prompt caching is the main lever on cost and latency when many requests share the same opening. It reuses the processed prefix of a request, but only when that prefix is byte-for-byte identical; the order is tools, then system prompt, then messages. So put stable material first and volatile material last.
 
 A greeting such as "Good morning, Priya — it is 09:41 on Tuesday" at the top of the system prompt invalidates the cache every minute. Move it to the final user turn. Mark the end of the cached prefix with `cache_control`; check the current docs for breakpoint limits and minimum cacheable length, which are version-sensitive.
 
@@ -68,7 +68,7 @@ Stuffing every document into the prompt is the expensive default. **Just-in-time
 | Retrieve top-k per turn | focused, cheap | may miss the document that mattered |
 | Just-in-time tools | model chooses; scales to large corpora | extra turns, latency, needs good tool descriptions |
 
-The trade-off is turns against tokens. For one question over five short pages, pre-load. For a repository, pre-loading is impossible and identifiers plus tools are the only honest option.
+The trade-off is turns against tokens, so match the strategy to the size of the corpus. For one question over five short pages, pre-load. For a repository, pre-loading is impossible and identifiers plus tools are the only honest option.
 
 ## Worked example: a lean, cacheable request
 

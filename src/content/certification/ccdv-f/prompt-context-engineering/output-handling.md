@@ -26,7 +26,7 @@ Tool use is the portable route. The `input` of a `tool_use` block matches your `
 
 ## Parse at the boundary, once
 
-Treat model output like an HTTP body from an untrusted server: validate at the edge, then pass typed objects inward.
+Treat model output like an HTTP body from an untrusted server: validate at the edge, then pass typed objects inward. Validate once, in one place, so no raw model string travels further than it must.
 
 ```python
 from typing import Literal
@@ -96,6 +96,8 @@ async function extract(raw: string): Promise<Invoice> {
 Three rules make this safe: a hard attempt cap, the validation error fed back in compact form, and a distinct exception for refusal and truncation so they are not retried as malformed JSON. Log the raw reply on failure — without it you cannot tell a prompt bug from a schema bug.
 
 ## Streaming, citations, and partial data
+
+Three related details trip up production parsers.
 
 - **Streaming**: text arrives as `text_delta` events; tool arguments arrive as `input_json_delta` fragments that form valid JSON only at the end. Accumulate, parse once, and never validate mid-stream. Show a skeleton rather than parsing fractions.
 - **Citations**: with citations enabled on document blocks, text blocks carry a `citations` array with `cited_text` and character indices. Verify each cited span exists in the source; a citation proves provenance, not correctness.
