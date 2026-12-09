@@ -8,6 +8,8 @@ You are billed per token, and not all input tokens cost the same. Uncached input
 
 ## Start here
 
+Start with where the money actually goes, then work through the levers that cut it.
+
 ### The four buckets
 
 Almost every invoice line comes from one of four buckets:
@@ -84,7 +86,7 @@ A cheap model at 1 unit per attempt with a 70% success rate costs about 1.43 uni
 
 ## Worked example
 
-A support assistant sends a 40,000-token policy document with 1,000 questions a day, gets 300-token answers, and adds 200 tokens of question and instructions. Treat $p_{in} = 1$ unit and $p_{out} = 5$ units: illustrative units, not prices.
+Put the buckets and multipliers to work. A support assistant sends a 40,000-token policy document with 1,000 questions a day, gets 300-token answers, and adds 200 tokens of question and instructions. Treat $p_{in} = 1$ unit and $p_{out} = 5$ units: illustrative units, not prices.
 
 **No caching.** Each request is $40{,}200$ input units plus $300 \times 5 = 1{,}500$ output units, so $41{,}700$ units. For the day: $41{,}700{,}000$ units.
 

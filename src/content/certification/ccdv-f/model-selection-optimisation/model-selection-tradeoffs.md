@@ -14,6 +14,8 @@ Capability, latency and cost trade against each other, but not smoothly: the exp
 
 ## Start here
 
+Selection starts with the tier, then narrows by task difficulty, context and latency.
+
 ### The three tiers
 
 Three tiers cover almost every workload:
@@ -56,6 +58,8 @@ The strongest model is fit for the task only if it also fits the latency, contex
 
 ### Cascades and fallbacks
 
+Two routing patterns stretch a chosen tier further.
+
 A **cascade** sends every request to a cheap model first, checks confidence or a grader, and escalates only the doubtful ones. A **fallback** handles failure — overload, refusal, timeout — by trying another model or tier. They solve different problems and are often confused.
 
 If the cheap call costs $C_c$, the strong call costs $C_s$, and a fraction $r$ of traffic escalates, the average is:
@@ -85,6 +89,8 @@ Pin model IDs in configuration, never in scattered code. Before an upgrade, read
 Then run shadow traffic against the new model, compare on your eval set, and canary a small percentage before switching. Keep the previous model available as a fallback, and track retirement dates. Prompts tuned for one model often need re-tuning for the next, including a fresh effort sweep.
 
 ## Worked example: three workloads, three answers
+
+The same three questions, applied to three realistic workloads, produce three different answers.
 
 | Workload | Binding constraints | Choice | Reasoning |
 | --- | --- | --- | --- |

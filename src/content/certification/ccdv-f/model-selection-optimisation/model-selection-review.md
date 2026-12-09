@@ -27,6 +27,8 @@ When a scenario question appears, scan it for the deciding clue before comparing
 
 ## Mastery check
 
+Work through the nine questions in order. Each one targets a confusion covered earlier in this domain.
+
 ### 1. The shared budget
 
 A request sends 180,000 input tokens and asks for a 30,000-token report on a model with a 200,000-token context window. What happens?

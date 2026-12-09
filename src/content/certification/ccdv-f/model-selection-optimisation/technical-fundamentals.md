@@ -17,6 +17,8 @@ Model tiers follow the same logic: **Opus** is the most capable, **Sonnet** bala
 
 ## Start here
 
+Each subsection takes one dial in turn, starting with the thinking controls that cause the most confusion.
+
 ### Thinking: adaptive is the default direction
 
 - **Adaptive** (`{"type": "adaptive"}`) lets the model decide when and how deeply to think. On current models this is the default direction, and `effort` is the recommended control.
@@ -55,6 +57,8 @@ Independent calls — several documents, several classification batches — can 
 
 ### Counting, prefill and stop sequences
 
+Three smaller controls decide how much input you send and when generation stops.
+
 - `client.messages.count_tokens(...)` returns the **input** token count for a proposed request, including system prompt and tools. There is no endpoint that counts output; measure that from `usage` after the call.
 - **Prefill** means ending the request with a partial assistant turn to steer format. Claude 4.6 and later models reject last-assistant-turn prefill with an error, so use a system instruction or structured outputs instead.
 - **Stop sequences** end generation when produced. The stop sequence is excluded from the output, `stop_reason` is `"stop_sequence"`, and whitespace-only sequences are a poor choice because they trigger almost immediately.
@@ -71,7 +75,7 @@ The default lifetime is five minutes, and a one-hour TTL is available at higher 
 
 ## Worked example
 
-A policy assistant streams its answer, thinks adaptively, and caches the policy document.
+The example below ties these dials together: a policy assistant that streams its answer, thinks adaptively, and caches the policy document.
 
 ```python
 import os

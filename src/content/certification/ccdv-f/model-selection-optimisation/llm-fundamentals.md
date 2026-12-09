@@ -22,6 +22,8 @@ The model maps a token sequence to a distribution over the next token; text is p
 
 ## Start here
 
+The rest of this lesson unpacks that loop into the four things you actually control: tokens, context, sampling and latency.
+
 ### Tokens are not words
 
 Text is split into **tokens** — the units the model actually reads and generates — by a tokeniser. Common English words are often one token; rarer words, code, JSON punctuation and non-Latin scripts split into several. For planning, ordinary English prose is roughly **four characters per token**, or about **three-quarters of a word per token**. Treat that as an estimate, never a guarantee.
@@ -55,6 +57,8 @@ Design for variation instead of fighting it: validate against a schema, retry wi
 
 ### Zero-, single- and multi-shot prompting
 
+The prompt itself is another lever: how many worked examples you attach sets the pattern the model copies.
+
 | Pattern | What you send | Good for | Cost |
 | --- | --- | --- | --- |
 | Zero-shot | Instructions only | Simple, well-specified tasks | Cheapest input |
@@ -85,7 +89,7 @@ Streaming does not make a response finish sooner. It moves the wait from "nothin
 
 ## Worked example
 
-A support assistant answers questions against a fixed policy document. Measure the input before sending, then estimate the wait.
+Consider a support assistant that answers questions against a fixed policy document. The job is to measure the input before sending, then estimate the wait.
 
 ```python
 import os
