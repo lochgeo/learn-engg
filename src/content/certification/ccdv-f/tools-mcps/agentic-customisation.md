@@ -10,6 +10,8 @@ Two questions sort almost every option: **who triggers it**, and **does it chang
 
 ## Start here
 
+The table below is the map; the subsections after it explain the boundaries that cause the most confusion in practice.
+
 | Mechanism | Trigger | Where it lives | Best for |
 | --- | --- | --- | --- |
 | `CLAUDE.md` | Always, every session | Repository file | Stable project facts: build and test commands, layout, conventions |
@@ -38,7 +40,9 @@ A skill is a folder, not a prompt:
   scripts/check_versions.py
 ```
 
-`SKILL.md` opens with front matter — `name` and `description` — then the procedure itself. Loading happens in three stages: the **description is always available** because it is the trigger surface; the **body loads when the skill is invoked**; **bundled files load only when the skill tells the model to read them**.
+`SKILL.md` opens with front matter — `name` and `description` — then the procedure itself.
+
+Loading happens in three stages: the **description is always available** because it is the trigger surface; the **body loads when the skill is invoked**; **bundled files load only when the skill tells the model to read them**.
 
 That is progressive disclosure, and it is why the description must state both when to use the skill and when not to, while the body stays short and points at references instead of inlining them.
 

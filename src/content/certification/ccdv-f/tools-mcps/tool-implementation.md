@@ -22,7 +22,7 @@ So every design question reduces to three:
 
 ## Start here
 
-Every tool definition has the same three parts.
+Every tool definition has the same three parts. Read the table as a checklist: each row is a way a definition can fail.
 
 | Field | What it is for | What breaks without it |
 | --- | --- | --- |
@@ -44,7 +44,9 @@ The description is the highest-leverage text in the integration. A good one cove
 
 Scope is the next lever: one tool that does five things forces the model to encode a mode into an argument, and a mode is exactly the field models get wrong. Split it: `get_order`, `cancel_order`, `refund_order`. Narrow tools also give you narrow permissions and readable logs.
 
-Idempotency is the other half of the design, and it matters most for writes. If a call times out, the model's reasonable next move is to retry. A tool that creates a *second* refund on retry is a production incident. Accept an idempotency key, or design the operation to be naturally repeatable ("set status to shipped" rather than "advance status").
+Idempotency is the other half of the design, and it matters most for writes. If a call times out, the model's reasonable next move is to retry. A tool that creates a *second* refund on retry is a production incident.
+
+Accept an idempotency key, or design the operation to be naturally repeatable ("set status to shipped" rather than "advance status").
 
 <learning-block type="mistake" title="The retry that duplicates a payment">
 

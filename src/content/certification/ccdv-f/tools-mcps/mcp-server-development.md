@@ -10,6 +10,8 @@ The model never talks to your server. The **host** (the application the user run
 
 ## Start here
 
+Three roles carry every MCP conversation. Keep them separate and most scenario questions become easier to place.
+
 | Role | Responsibility | Examples |
 | --- | --- | --- |
 | Host | Runs the model and UI, enforces consent, chooses servers | Claude Code, a desktop client, your Agent SDK app |
@@ -20,7 +22,9 @@ The model never talks to your server. The **host** (the application the user run
 
 With the roles in place, the messages themselves are plain JSON-RPC 2.0.
 
-Every message is a request (has `id`, expects a response), a notification (no `id`, never answered), or a response carrying either `result` or `error`. Errors carry a numeric `code`, a `message` and optional `data`; reserved codes cover method-not-found and invalid params. MCP defines methods and payloads; the envelope is stock JSON-RPC 2.0.
+Every message is a request (has `id`, expects a response), a notification (no `id`, never answered), or a response carrying either `result` or `error`.
+
+Errors carry a numeric `code`, a `message` and optional `data`; reserved codes cover method-not-found and invalid params. MCP defines methods and payloads; the envelope is stock JSON-RPC 2.0.
 
 ### Two transports
 
@@ -50,7 +54,7 @@ Remote servers need a real authorisation story; local ones need a smaller one.
 - **Remote:** the host brokers an OAuth-style flow and holds the access token for that server. The token is scoped to the server's job, not to everything the user can reach.
 - **Local:** a stdio server runs as the user, so it inherits their file permissions. That is a floor, not a permission model — still validate paths and arguments.
 - **Per call:** authorise each operation against the caller's scope. Connecting successfully must not imply access to every resource.
-- **Never forward the token** to an upstream API as if it were yours; that is the confused-deputy failure.
+- **Never forward the token** to an upstream API as if it were yours; that is the confused-deputy failure, where your server acts with authority it was never granted.
 
 ### Lifecycle and capabilities
 
@@ -96,7 +100,7 @@ Bad arguments are a JSON-RPC error at this layer. A tool that ran and found no s
 A server that works is not yet a safe server.
 
 - **Scope tokens to the server's job.** A ticketing server gets ticket scopes, not a tenant-wide admin token.
-- **Never pass the client's token upstream.** Forwarding it makes your server a confused deputy acting with borrowed authority.
+- **Never pass the client's token upstream.** Forwarding it makes your server a confused deputy, acting with borrowed authority.
 - **Treat everything a server returns as untrusted input.** A resource can carry injected instructions; the host must not promote it to system-level trust.
 - **Confine paths and commands.** Validate, resolve, and stay inside an allow-listed root.
 - **Consent is per server and visible.** The user should know which server was added and what it can reach.

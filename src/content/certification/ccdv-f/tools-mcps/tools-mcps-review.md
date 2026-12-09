@@ -15,6 +15,8 @@ About **100 minutes**, with a short break after the second block:
 
 ## First choose the tool
 
+Most of these questions reduce to one decision: which mechanism or layer owns the job. Use this table as the quick reference before the mastery check.
+
 | The need | The choice |
 | --- | --- |
 | The model needs data or an action it cannot reach | A tool, with a JSON Schema input |
