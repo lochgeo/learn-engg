@@ -15,7 +15,7 @@ Budget about **100 minutes**, in four passes:
 
 ## First choose the tool
 
-Most exam scenarios hand you a symptom and ask for the next move. Use this table to go from the clue in the question to the right starting point:
+Most exam scenarios hand you a symptom and ask for the next move rather than a definition. Use this table to go from the clue in the question to the right starting point:
 
 | Clue in the question | Start with |
 | --- | --- |
@@ -33,7 +33,7 @@ Most exam scenarios hand you a symptom and ask for the next move. Use this table
 
 ## Mastery check
 
-Answer from memory first, then open each reveal to check the reasoning — a question you get right by reading the options is not yet learned.
+Answer from memory first, then open each reveal to check the reasoning — a question you get right by reading the options is not yet learned. Work through them in order; each one reuses the distinctions from the questions before it.
 
 ### 1. Choosing the measure
 

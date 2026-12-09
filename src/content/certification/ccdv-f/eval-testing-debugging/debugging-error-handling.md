@@ -66,7 +66,7 @@ Rewording the instruction is tempting. But if `stop_reason` is `max_tokens`, or 
 
 ## Worked example
 
-Consider a support assistant that calls an order-lookup tool. One request in twenty crashes instead of answering, and the fix is a boundary check:
+Here is that four-step loop applied to a real failure. Consider a support assistant that calls an order-lookup tool. One request in twenty crashes instead of answering, and the fix is a boundary check:
 
 ```python
 class OrderArgs(BaseModel):
@@ -102,7 +102,9 @@ tool=lookup_order latency_ms=1180 cache_read=0 retries=0
 
 <learning-block type="example" title="Retries and fallbacks, chosen by cause">
 
-Retry only what can succeed again: 429 (rate limited), 408 (request timeout), 409 (conflict), 5xx (server faults), and network timeouts. The official SDKs retry a small number of times by default with exponential backoff — check the current defaults rather than assuming them. Add jitter, cap attempts, use idempotency keys for writes, and open a circuit breaker after repeated failure. A fallback model is a product decision; one that silently changes quality is a trap.
+Retry only what can succeed again: 429 (rate limited), 408 (request timeout), 409 (conflict), 5xx (server faults), and network timeouts. The official SDKs retry a small number of times by default with exponential backoff — check the current defaults rather than assuming them.
+
+Add jitter, cap attempts, use idempotency keys for writes, and open a circuit breaker after repeated failure. A fallback model is a product decision; one that silently changes quality is a trap.
 
 </learning-block>
 
